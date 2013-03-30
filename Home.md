@@ -8,6 +8,8 @@ The way JAS works is by assigning a _LivingHandler_ to every type of entity in m
 
 Most of these settings are world specific and are stored under the WorldSettings directory in the JAS forge config folder. There is a Master directory within which is used to generate default value on every world load to the world specific config.
 
+## Important Questions
+
 ### How do I add Spawns?
 You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. LivingHandlers generate for any valid entity in minecraft. LivingSpawnEntries, however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero.
 
