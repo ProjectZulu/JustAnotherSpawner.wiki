@@ -26,3 +26,9 @@ Obviously the first problem with a parallel system is that the other one is stil
 Disabling via external tools such as MSC is not preferred to disabling via "goMobSpawning". This is because in order for JAS to import settings (biome spawn wieghts most imporantly) they must be declared in the vanilla system.
 
 JAS spawns can be disabled by setting "doCustomMobSpawning" to false.
+
+## How do I stop Vanilla From Spawning?
+1. Install Forge
+2. Drop in Mods Folder
+3. [Dance](http://www.youtube.com/watch?feature=player_detailpage&v=zlcED2cnhBY#t=12s)
+4. Enjoy
