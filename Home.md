@@ -6,7 +6,7 @@ Since it runs in parallel, by default, JAS will not do anything. It will import 
 
 The way JAS works is by assigning a _LivingHandler_ to every type of entity in minecraft. This controls what creature type it belonds to, if it should use the default mod location check, if it should spawn at all, or even if it should be forced to despawn. For each LivingHandler their are multiple _SpawnListEntries_ which controls biome specific settings: which biomes to spawn in, the relative spawn chance, spawn pack size, and chunk pack size.
 
-Most of these settings are world specific and are stored under the WorldSettings directory in the JAS forge config folder. There is a Master directory within which is used to generate default value on every world load to the world specific configs.
+Most of these settings are world specific and are stored under the WorldSettings directory in the JAS forge config folder. There is a Master directory within which is used to generate default value on every world load to the world specific config.
 
 ### How do I add Spawns?
 You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. LivingHandlers generate for any valid entity in minecraft. LivingSpawnEntries, however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero.
