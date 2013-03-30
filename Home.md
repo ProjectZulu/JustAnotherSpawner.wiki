@@ -8,6 +8,11 @@ The way JAS works is by assigning a _LivingHandler_ to every type of entity in m
 
 Most of these settings are world specific and are stored under the WorldSettings directory in the JAS forge config folder. There is a Master directory within which is used to generate default value on every world load to the world specific config.
 
+### [I still don't know anything, tell me more?](#questions)
+### [Okay, How do I install it?](#install)
+### [Can I include this in modpacks, What license is this under?](#license)
+
+<a name="questions"></a>
 ## Important Questions
 
 ### How do I add Spawns?
@@ -29,8 +34,17 @@ Disabling via external tools such as MSC is not preferred to disabling via "goMo
 
 JAS spawns can be disabled by setting "doCustomMobSpawning" to false.
 
+<a name="install"></a>
 ## How do I stop Vanilla From Spawning?
 1. Install Forge
 2. Drop in Mods Folder
 3. [Dance](http://www.youtube.com/watch?feature=player_detailpage&v=zlcED2cnhBY#t=12s)
 4. Enjoy
+
+<a name="license"></a>
+## What License is this under?
+License / Legal Stuff Copyright 2012 Tarion Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
