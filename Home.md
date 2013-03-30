@@ -9,9 +9,16 @@ The way JAS works is by assigning a _LivingHandler_ to every type of entity in m
 Most of these settings are world specific and are stored under the WorldSettings directory in the JAS forge config folder. There is a Master directory within which is used to generate default value on every world load to the world specific configs.
 
 ### How do I add Spawns?
-You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world.
+You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. LivingHandlers generate for any valid entity in minecraft. LivingSpawnEntries, however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero.
 
 ### Where are What do each of these Config Files do?
-Looking into the Config directory you'll three 'types' of file: GlobalProperties.cfg, CreatureType.cfg, and [modID].cfg. GlobalProperties does, as its name implies, 
+Looking into the Config directory you'll three 'types' of file: GlobalProperties.cfg, CreatureType.cfg, and [modID].cfg. 
+
+GlobalProperties does, as its name implies, hold global variables constant across all worlds: Debug Mode, Sort Creature By Biome, and Spawner Tick Spacing. Debug Mode toggles additional log printing options that may help troubleshoot problems for the end-user or for the developer.
+
+CreatureType.cfg contains the configurable properties for the JAS equivalent to Minecraft EnumCreature types Monster, Creature, Ambient, and WaterCreature. JAS contains equivalents to this types with the same names. Creatures are auto-assigned to the aforementioned JAS equivalents by default. These settings are world specific and are along the lines of the spawn cap, whether they should populate newly generate chunks, and how often they should spawn. JAS also contains two additional categories, Underground and Opensky which enforce a canSeeSky check for spawning which have the same cap as Creatures.
+
+The [modID].cfg, are where the LivingHandler and SpawnListEntry settings are stored. These are world specific and control creature specific properties. LivingHandler is to item what SpawnListEntry is to ItemStacks. LivingHandler applies to all of the given creature type (i.e. Bat) while the SpawnListEntry controls individual biome spawn list properties.
 
 ### How do I stop Vanilla From Spawning?
+Obviously the first problem with a parallel system is that the other one is still running. This may be your desire, but if not, the easiest way to disable it would be to set the gamerule "doMobSpawning" to false. This will not prevent Creatures from spawning with the chunk. But that is a relatively rare occurance anyway. You could use a mod such as [MSC](http://www.minecraftforum.net/topic/1553186-151forgemodloader-mob-spawn-controls-control-spawning-increase-spawncaps-spawn-attempts-mocreaturesextrabiomes-support-updated/) or [Spawn Rules](http://www.minecraftforum.net/topic/1513469-147forge-spawn-rules-adjust-the-spawnrates-of-your-mobs-per-biome/page__st__40). 
