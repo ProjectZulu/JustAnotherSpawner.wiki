@@ -17,3 +17,10 @@ The vanilla spawning system has 4 categories; Monster, Creature, Ambient, and wa
 <br> On a multiplayer server, it counts all chunks loaded by all players. Each chunk, however, is only counted once. If mulitple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
 * Spawn Rate
 <br>The Spawn rate sets how often the spawn cycle is processed for the given category.
+
+Categories   | Spawn Factor| Spawn Rate [Every X Ticks] |
+-------------|-------------|----------------------------|
+Monster      | 70          | 20 Ticks per Second        |
+Creature     | 10          | Every 400 Ticks            |
+Ambient      | 15          | 20 Ticks per Second        |
+waterCreatrue| 5           | ?                          |
