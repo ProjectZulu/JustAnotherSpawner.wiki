@@ -38,7 +38,7 @@ Disabling via external tools such as MSC is not preferred to disabling via "goMo
 JAS spawns can be disabled by setting "doCustomMobSpawning" to false.
 
 <a name="install"></a>
-## Installation Instructions?
+## Installation Instructions
 1. Install Forge
 2. Drop in Mods Folder
 3. [Dance](http://www.youtube.com/watch?feature=player_detailpage&v=zlcED2cnhBY#t=12s)
