@@ -34,10 +34,16 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 4. Check if creature thinks location is valid
 5. If Number of This creature that have been spawned in this cycle are less than max pack size, try to spawn another of this creature.
 
-###Properties
+### Properties
 * Max Pack Size
 <br> As hinted at above, this property sets the maximum amount of entity that will spawn in a single passive spawn pass. This effectively means that it controls the density of the spawned entities.
 
+## Chunk Spawning
+Less prevalent that Passive Spawning and not to be ignored are spawns that are generated along with a new chunk. In vanilla these only occur for the Creature Spawn type. The idea is that Creatures are persistant (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not emtpy some creatures are placed into the world on creation. 
+
+### Properties
+* Min and Max Chunk Pack Size
+<br> As with Passive spawning, this pair of properties sets the minimum and maximum amount of the entity that will spawn in a single chunk spawn pass. This effectively means that it controls the density of the spawned entities. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of iterations are performed it is not unlikely.
 
 ## Persistence & Despawning
 Most Entities in Minecraft after a certain period of time, have a chance to cease to exist: despawn. This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
