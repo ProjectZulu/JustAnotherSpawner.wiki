@@ -15,6 +15,9 @@ Most of these settings are world specific and are stored under the WorldSettings
 <a name="questions"></a>
 ## Important Questions
 
+### Tell me more, Tell me more
+Please read [[JAS Spawner]]. If you are not all familiar with minecraft spawning reading [[Spawning 101]] is a good prerequisite.
+
 ### How do I add Spawns?
 You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. LivingHandlers generate for any valid entity in minecraft. LivingSpawnEntries, however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero, thus zero is the 'off switch' for a biome.
 
