@@ -32,3 +32,6 @@ The UseModLocationCheck config option enables the overriding of the default crea
         }
     }
 ```
+
+##SpawnListEntry
+The JAS SpawnListEntry is the equivalent of the Minecraft SpawnListEntry. Their names are identical as their functionality; they control the biome speciifc spawn list settings such as spawn weight min and max chunks spawns. The only difference the two is that the JAS SpawnListEntry also contains the passive pack size which in vanilla is only hidden inside the entity itself.
