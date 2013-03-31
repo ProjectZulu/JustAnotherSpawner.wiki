@@ -33,7 +33,7 @@ The [modID].cfg, are where the LivingHandler and SpawnListEntry settings are sto
 ### How do I stop Vanilla From Spawning?
 Obviously the first problem with a parallel system is that the other one is still running. This may be your desire, but if not, the easiest way to disable it would be to set the gamerule "doMobSpawning" to false. This will not prevent Creatures from spawning with the chunk. But that is a relatively rare occurance anyway. You could also use a mod such as [MSC](http://www.minecraftforum.net/topic/1553186-151forgemodloader-mob-spawn-controls-control-spawning-increase-spawncaps-spawn-attempts-mocreaturesextrabiomes-support-updated/) or [Spawn Rules](http://www.minecraftforum.net/topic/1513469-147forge-spawn-rules-adjust-the-spawnrates-of-your-mobs-per-biome/page__st__40). 
 
-Disabling via external tools such as MSC is not preferred to disabling via "goMobSpawning". This is because in order for JAS to import settings (biome spawn wieghts most imporantly) they must be declared in the vanilla system.
+Disabling via external tools such as MSC is not preferred to disabling via "doMobSpawning". This is because in order for JAS to import settings (biome spawn wieghts most imporantly) they must be declared in the vanilla system.
 
 JAS spawns can be disabled by setting "doCustomMobSpawning" to false.
 
