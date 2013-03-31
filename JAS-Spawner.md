@@ -15,7 +15,7 @@ Underground  | 10          | 20 Ticks per Second        | Fail with LOS with Sky
 Opensky      | 10          | 20 Ticks per Second        | Fails without LOS with Sky |
 
 ##LivingHandler
-The living handler is an internal concept for the properties typically responsible for the entity class; such as despawning and a location check.
+The living handler is an internal concept for the properties that are typically the responsibility of the entity to be spawned; such as despawning and the location check.
 
 ###ForceDespawn
 Some entities by modders are designed not to despawn, whether maybe they are used as bosses or as persistence animals. If the user places the non-despawning entity on a spawning list that involves creatures that do despawn, undesirable effects occur: eventually the only entity to be found will be the non-despawning entities. Some modders expose this as a configuration option for their own and if so that option should be used. If the modder does not provide such a toggle a manual forcedespawn loop then the JAS force despawn option can perform a periodic check to manually despawn the entity in the same manner mentioned in [[Spawning 101]].
