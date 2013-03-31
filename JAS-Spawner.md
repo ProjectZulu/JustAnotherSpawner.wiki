@@ -1,2 +1,34 @@
 This assumes you are vanilla familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]].
 
+The system _works_ fundamentally the same as the one mentioned in [[Spawning 101]] with the primary difference  being the behind the scenes implementation. JAS is designed to significantly more configurable with an emphasis on end users.
+
+## Categories
+The four vanilla categories are recreated under JAS with identical naming; Monster, Ambien, Creature, and WaterCreature. It additionally adds two categories: Underground and Opensky.
+
+Categories   | Spawn Factor| Spawn Rate [Every X Ticks] | Special Condition          |
+-------------|-------------|----------------------------|----------------------------|
+Monster      | 70          | 20 Ticks per Second        |                            |
+Creature     | 10          | Every 400 Ticks            | Fails without LOS with Sky |
+Ambient      | 15          | 20 Ticks per Second        |                            |
+waterCreature| 5           | ?                          |                            |
+Underground  | 10          | 20 Ticks per Second        | Fail with LOS with Sky     |
+Opensky      | 10          | 20 Ticks per Second        | Fails without LOS with Sky |
+
+##LivingHandler
+The living handler is an internal concept for the properties typically responsible for the entity class; such as despawning and a location check.
+
+###ForceDespawn
+Some entities by modders are designed not to despawn, whether maybe they are used as bosses or as persistence animals. If the user places the non-despawning entity on a spawning list that involves creatures that do despawn, undesirable effects occur: eventually the only entity to be found will be the non-despawning entities. Some modders expose this as a configuration option for their own and if so that option should be used. If the modder does not provide such a toggle a manual forcedespawn loop then the JAS force despawn option can perform a periodic check to manually despawn the entity in the same manner mentioned in [[Spawning 101]].
+
+###Use Mod Location Check
+The UseModLocationCheck config option enables the overriding of the default creature location check. Typically such a check includes whether the light levle is valid, or if the entity can see the sky. This defaults to true for compatability. If it is determined that the mod config is using undesirable conditions it can be overrided to use a minimal location check which essentially makes sure the entity bounding box is clear (that it is not colliding with anything).
+
+```
+    public final boolean getCanSpawnHere(EntityLiving entity, CreatureType spawnType) {
+        if (useModLocationCheck) {
+            return isValidLocation(entity, spawnType);
+        } else {
+            return isValidLocation(entity);
+        }
+    }
+```
