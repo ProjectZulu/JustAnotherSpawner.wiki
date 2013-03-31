@@ -6,8 +6,13 @@ When talking about spawning, we need to be clear what spawning we are talking ab
 
 The spawning system has two modes: Passive spawning and Chunk Spawning. Passive spawning occurs every so many ticks; this is what is responsible for the majority of spawning in Minecraft. For example, this is responsible for spawning zombies at night or bats underground. Chunk spawning is only done when the first time a chunk is generated.
 
-The spawning system works by dividing entities into categories with their own spawn cap and spawn rate. Then each attempt to spawn creatures within
+The spawning system works by creating a list in each biome for every spawn category. Then placed entities into each of these lists with their relative spawn rates (chance to spawn). For each category spawn cycle, the biome at the location is called and an entity chosen from the list for that category is attempted to be spawned.
+* [Spawning Categories](#categories)
+* [Passive Spawning](#passive)
+* [Chunk Spawning](#chunk)
+* [Despawning](#despawning)
 
+<a name="categories"></a>
 ## Creature Categories
 The vanilla spawning system has 4 categories; Monster, Creature, Ambient, and waterCreature. It is possible for entities to not belong to any creature category.
 ###Properties
@@ -25,6 +30,7 @@ Creature     | 10          | Every 400 Ticks            |
 Ambient      | 15          | 20 Ticks per Second        |
 waterCreatrue| 5           | ?                          |
 
+<a name="passive"></a>
 ## Passive Spawning
 Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawning spawning is:
 
@@ -38,6 +44,7 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 * Max Pack Size
 <br> As hinted at above, this property sets the maximum amount of entity that will spawn in a single passive spawn pass. This effectively means that it controls the density of the spawned entities.
 
+<a name="chunk"></a>
 ## Chunk Spawning
 Less prevalent that Passive Spawning and not to be ignored are spawns that are generated along with a new chunk. In vanilla these only occur for the Creature Spawn type. The idea is that Creatures are persistant (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not emtpy some creatures are placed into the world on creation. 
 
@@ -45,6 +52,7 @@ Less prevalent that Passive Spawning and not to be ignored are spawns that are g
 * Min and Max Chunk Pack Size
 <br> As with Passive spawning, this pair of properties sets the minimum and maximum amount of the entity that will spawn in a single chunk spawn pass. This effectively means that it controls the density of the spawned entities. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of iterations are performed it is not unlikely.
 
+<a name="despawning"></a>
 ## Persistence & Despawning
 Most Entities in Minecraft after a certain period of time, have a chance to cease to exist: despawn. This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
 
