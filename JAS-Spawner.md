@@ -5,7 +5,7 @@ The system _works_ fundamentally the same as the one mentioned in [[Spawning 101
 ## Categories
 The four vanilla categories are recreated under JAS with identical naming; Monster, Ambien, Creature, and WaterCreature. It additionally adds two categories: Underground and Opensky.
 
-Categories   | Spawn Factor| Spawn Rate [Every X Ticks] | Special Condition          |
+Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] | Special Condition          |
 -------------|-------------|----------------------------|----------------------------|
 Monster      | 70          | 20 Ticks per Second        |                            |
 Creature     | 10          | Every 400 Ticks            | Fails without LOS with Sky |
