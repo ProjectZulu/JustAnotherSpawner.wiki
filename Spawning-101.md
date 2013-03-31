@@ -13,7 +13,7 @@ The spawning system works by creating a list in each biome for every spawn categ
 * [Despawning](#despawning)
 
 <a name="categories"></a>
-## Creature Categories
+## Entity Categories
 The vanilla spawning system has 4 categories; Monster, Creature, Ambient, and waterCreature. It is possible for entities to not belong to any creature category.
 ###Properties
 * Spawn Cap
