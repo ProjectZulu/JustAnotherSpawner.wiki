@@ -23,7 +23,7 @@ The vanilla spawning system has 4 categories; Monster, Creature, Ambient, and wa
 * Spawn Rate
 <br>The Spawn rate sets how often the spawn cycle is processed for the given category.
 
-Categories   | Spawn Factor| Spawn Rate [Every X Ticks] |
+Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] |
 -------------|-------------|----------------------------|
 Monster      | 70          | 20 Ticks per Second        |
 Creature     | 10          | Every 400 Ticks            |
