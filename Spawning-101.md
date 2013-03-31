@@ -36,4 +36,8 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 ###Properties
 * Max Pack Size
-<br>
+<br> As hinted at above, this property sets the maximum amount of entity that will spawn in a single passive spawn pass. This effectively means that it controls the density of the spawned entities.
+
+
+## Persistence & Despawning
+In order to allow for a 
