@@ -40,4 +40,17 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 
 ## Persistence & Despawning
-In order to allow for a 
+Most Entities in Minecraft after a certain period of time, have a chance to cease to exist: despawn. This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
+
+### Persistence
+There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method.
+
+### Despawning
+Assuming an Entity is allowed to despawn at all, its ability to do so is based on each age and distance to any player. Essentially, when an entity gets old (age > 600 ticks), and is farther than 32 blocks away, there is a 1 in 800 chance it will despawn. If the entity is within 32 blocks of a player, its age is set to 0.
+```
+if (this.entityAge > 600 && this.rand.nextInt(800) == 0 && distanceSQ > 1024.0D && this.canDespawn()) {
+   this.setDead();
+} else if (distanceSQ < 1024.0D) {
+   this.entityAge = 0;
+}
+```
