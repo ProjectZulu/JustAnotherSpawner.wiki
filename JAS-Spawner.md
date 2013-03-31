@@ -1,6 +1,6 @@
 This assumes you are vanilla familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]].
 
-The system _works_ fundamentally the same as the one mentioned in [[Spawning 101]] with the primary difference  being the behind the scenes implementation. JAS is designed to significantly more configurable with an emphasis on end users.
+The system _works_ fundamentally the same as the one mentioned in [[Spawning 101]] with the primary difference  being the behind the scenes implementation. JAS is designed to be significantly more configurable with an emphasis on end users configuration.
 
 ## Categories
 The four vanilla categories are recreated under JAS with identical naming; Monster, Ambien, Creature, and WaterCreature. It additionally adds two categories: Underground and Opensky.
