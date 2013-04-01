@@ -19,8 +19,9 @@ Most of these settings are world specific and are stored under the WorldSettings
 Please read [[JAS Spawner]] for the underlying principles. If you are not at all familiar with minecraft spawning reading [[Spawning 101]] is a good prerequisite.
 
 ### How do I add Spawns?
-You'll need at the look into the <modID> Config files under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. [[LivingHandlers | JAS-Spawner#livinghandler]] generate for any valid entity in minecraft. [[LivingSpawnEntries | JAS-Spawner#spawnlistentry]], however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero, thus zero is the 'off switch' for a biome.
+You'll need at the look into the <modID> [Config files](#cofigfiles) under `WorldSettings/<WorldName>/ModEntitySettings/`. Remember that the configuration files that hold world generation files only generate when you join a world. [[LivingHandlers | JAS-Spawner#livinghandler]] generate for any valid entity in minecraft. [[LivingSpawnEntries | JAS-Spawner#spawnlistentry]], however, only generate for LivingHandler which have had their shouldSpawn property to true. It should also be noted, while obvious, that LivingSpawnEntries in the Config are only added to biomes if their spawn chance is greater than zero, thus zero is the 'off switch' for a biome.
 
+<a name="cofigfiles"></a>
 ### What do each of these Config Files do?
 Looking into the Config directory you'll three 'types' of file: GlobalProperties.cfg, CreatureType.cfg, and [modID].cfg. See [[Configuration Breakdown]] for more detailed details.
 
