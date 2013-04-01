@@ -10,7 +10,7 @@ The category config allows for altering the category settings on a per world bas
 * Do Chunk Spawning - Toggles whether these entities should populate newly generated chunks. See [[Spawning-101#chunk-spawning]] section on Chunk Spawning.
 * Spawn Rate - Changes the rate of [[Passive Spawning | Spawning-101#passive-spawning]].
 
-## Entity Settings: Vanilla.cfg & <modID>.cfg
+## Entity Settings: Vanilla.cfg & `<modID>`.cfg
 The Entity specific configs that hold the [[LivingHandler| JAS-Spawner#livinghandler]] and biome data are split by modID of the entities. Any Entities that are not mod specific entities are placed inside Vanilla.cfg.
 For the living handler section, each entities has a string of the form:
 ```
