@@ -19,7 +19,7 @@ For the living handler section, each entities has a string of the form:
 As with other Forge configuration files, the string on the left of the equals sign cannot be edited.
 
 * Creature Type {This by default is interpreted from the vanilla entity type} - Controls what spawnlist this entity is spawned from and counts towards that categories cap. Valid values are: Monster, Ambient, Creature, WaterCreature, Underground, and Opensky. They are not case-sensitive.
-* Should Spawn {Defaults to false} - Sets if Spawnlist entries, to set biomes for it to spawn in, should be generated in the config for this entity. If this is false it will not spawn through JAS.
+* Should Spawn {Defaults to false} - Sets if Spawnlist entries, which allow customizaion of biomes to spawn in, should be generated in the config for this entity. If this is false it will not spawn through JAS.
 * ForceDespawn {Defaults to false} - If true this entity will be forced to despawn using the normal minecraft despawning algorithm. The only exception is that it does not respect the persistence Required NBT tag. See also [[ JAS Spawner | JAS-Spawner#forcedespawn]].
 * UseModLocationCheck {Defaults to true} - Toggles between using the modder set getCanSpawnHere for a location check or if a simpler check that only accounts for the bounding box should be used. See also [[ JAS Spawner | JAS-Spawner#use-mod-location-check]].
 
