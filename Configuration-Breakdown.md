@@ -23,6 +23,16 @@ As with other Forge configuration files, the string on the left of the equals si
 * ForceDespawn {Defaults to false} - If true this entity will be forced to despawn using the normal minecraft despawning algorithm. The only exception is that it does not respect the persistence Required NBT tag. See also [[ JAS Spawner | JAS-Spawner#forcedespawn]].
 * UseModLocationCheck {Defaults to true} - Toggles between using the modder set getCanSpawnHere for a location check or if a simpler check that only accounts for the bounding box should be used. See also [[ JAS Spawner | JAS-Spawner#use-mod-location-check]].
 
+## Entity Structure Spawn Overrides: StructureSpawns.cfg
+The Structure spawn configuration files allows for customizing what entities and the relative amount are spawned in special structures that [[override the biome spawn list| Structure-Spawns]].
+* `<StructureName>`: {Defaults Vary By Structure}
+There is one spawn entry for every structure with a custom spawn list. A string as the value is simply the entities to be spawns separated by a comma. There should be no spaces or other special characters unless it is part of the entity's names. Example:
+```
+S:NetherBridge=Blaze,PigZombie,Skeleton,LavaSlime
+```
+* `<structureID>`:SpawnListEntry
+Every structure has its own category consisting of spawn list enties. These only generate if the entity is enabled to spawn in JAS. Identical behaviour for spawn list entries generated for passive and chunk spawning. These contain the same values as well, controlling spawn wieght, max passive pack, min chunk pack, and max chunk pack.
+
 ## Configuration locations: Directory Structure
 ```
 Forge Config Directory / JustAnotherSpawner / GlobalProperties.cfg
