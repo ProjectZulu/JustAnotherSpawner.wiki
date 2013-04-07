@@ -1,4 +1,4 @@
-Be sure to follow the [Official Thread](http://www.minecraftforum.net/topic/1468127-151forgebuffarmor-bar-mods-project-zulu-better-overworld-v1020-extrabiomesxl-support-update-gui-mob-spawner/) for Changelogs.
+Be sure to follow the [Official Thread](http://www.minecraftforum.net/topic/1753435-14715-just-another-spawner-jas-v020/#entry21740139) for Changelogs.
 * [Most Recent 1.5.1](http://adf.ly/LwJ2A)
 * [Most Recent 1.4.7](http://adf.ly/LwJ6M)
 * [Archive](http://adf.ly/Lximw)
