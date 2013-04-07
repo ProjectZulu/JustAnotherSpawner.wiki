@@ -36,10 +36,12 @@ Every structure has its own category consisting of spawn list enties. These only
 ## Configuration locations: Directory Structure
 ```
 Forge Config Directory / JustAnotherSpawner / GlobalProperties.cfg
-                                            / WorldSettings        / Master      / CreatureType.cfg    
+                                            / WorldSettings        / Master      / CreatureType.cfg 
+                                                                                 / StructureSpawns.cfg    
                                                                                  / ModEntitySettings / Vanilla.cfg
                                                                                                      / <modID>.cfg  
                                                                    / <WorldName> / CreatureType.cfg    
+                                                                                 / StructureSpawns.cfg
                                                                                  / ModEntitySettings / Vanilla.cfg
                                                                                                      / <modID>.cfg
 ```
