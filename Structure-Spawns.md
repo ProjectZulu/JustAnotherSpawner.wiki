@@ -9,7 +9,7 @@ In vanilla during [[Passive Spawning | Spawning-101#passive-spawning]] there are
 ## JAS's Implementation
 JAS replaces this injection using an internal concept called BiomeInterpreters. These interface are parsed using a handler to generate a configurable setup from the `StructureSpawns.cfg` inside the world specific configuration folder.
 
-It is divided into two parts, the spawnList and the spawnListEntries. A spawn list is a string generated for each structure that lists all entities that can be spawned. The format is simple, entity names separated by commas.If no entities are lists, the regular biome spawns are used. For every entity in every structure a spawnListEntry is generated below upon which, like regular spawning, sets the relative chance, min and max spawn groupings.
+It is divided into two parts, the spawnList and the spawnListEntries. A spawn list is a string generated for each structure that lists all entities that can be spawned. The format is simple, entity names separated by commas.If no entities are listed, the regular biome spawns are used. For every entity in every structure a spawnListEntry is generated below upon which, like regular spawning, sets the relative chance, min and max spawn groupings.
 
 ## Noteworthy Differences
 Unlike vanilla, Structure Spawning in JAS occurs for both Passive and Chunk spawning (as opposed to only Passive spawning in vanilla). Also, Mineshaft and Strongholds may have their own spawnlists. By default they are empty and rely on the biome spawn lists, as in vanilla.
