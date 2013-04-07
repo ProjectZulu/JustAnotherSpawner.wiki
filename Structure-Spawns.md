@@ -1,5 +1,5 @@
 ```
-This Page Describes Features as of JASv0.2.0. It may not be released yet.
+This Page Describes Features as of JASv0.2.0.
 ```
 
 ## Vanilla Structure Spawning
