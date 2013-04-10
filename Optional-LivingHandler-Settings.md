@@ -21,12 +21,12 @@ There are currently two tags. Spawn controls the spawn condition of the entity. 
 ### Spawn Tag
 If this tag is present the default getCanSpawnHere Check for the entity will be skipped. In its place simple bounding box check will be performed. There are two property tags to further restrict the desired spawning location: Light, and Block.
 
-**Light**
-<br>Restricts the valid spawning location to be between min and max light level, inclusively.
+#### Light
+Restricts the valid spawning location to be between min and max light level, inclusively.
 <br>The Format requries two values in the simple form of `{:minLightLevel,maxLightLevel}`.
 
-**Block**
-<br>Restricts the Blocks that the entity is allowed to spawn on.
+#### Block
+Restricts the Blocks that the entity is allowed to spawn on.
 <br>The format is variable. `-`
 <br>Block with Meta `:1-2`
 <br>Block Without Meta (assumes 0) `:1`
