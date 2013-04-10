@@ -5,6 +5,18 @@ As noted the [[Living Handler | JAS-Spawner#livinghandler]] is an internal conce
 
 There are additional properties that can be toggled. These can be used to control the spawning and despawning behavior.
 
+## Auto-Conversion
+Previous Version of JAS used the format:
+`creatureType-shouldSpawn-forceDespawn-useModLocation`
+which as of JASv0.3.0 is outdated. Any entity encountered in game with this format will be converted to the optional format. Since the default values for forceDespawn and useModLocation are used if no optional paramters are provided, if they are defaults (false, true respectively) then no optional tags are added. The table below illustrates the conversion.
+
+JAS v0.2.0 Format         | JAS v0.3.0 Format
+--------------------------|---------------------------------
+`MONSTER-true-false-true` | `MONSTER-true`
+`MONSTER-true-true-false` | `MONSTER-true{despawn}`
+`MONSTER-true-false-true` | `MONSTER-true{spawn}`
+`MONSTER-true-false-true` | `MONSTER-true{spawn}{despawn}`
+
 ## Adding Extra Parameters
 The typical format for livingHandlers is: `CreatureType-shouldSpawn` additional properties are added using a 
 "tag" system. Simply add `{tagName}` to the end of the regular format string to enable the property. Additional properties unique to the tag are added by placing `:` after the tag name. For Example
