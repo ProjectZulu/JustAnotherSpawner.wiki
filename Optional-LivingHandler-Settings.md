@@ -16,12 +16,10 @@ For the a given tag format the "tagName" must come first. The order of the prope
 <br>`(2)  {spawn:block,2>4-4:light,0,2}`
 
 ## Tag
-There are currently two tags
-* Spawn
-* Despawn
+There are currently two tags. Spawn controls the spawn condition of the entity. While despawn specifies the despawn conditions.
 
 ### Spawn Tag
-If this tag is present the default getCanCreatureCheck for the entity will be skipped. In its place simple bounding box check will be performed. There are two property tags to further restrict the desired spawning location: Light, and Block.
+If this tag is present the default getCanSpawnHere Check for the entity will be skipped. In its place simple bounding box check will be performed. There are two property tags to further restrict the desired spawning location: Light, and Block.
 
 **Light**
 <br>Restricts the valid spawning location to be between min and max light level, inclusively.
