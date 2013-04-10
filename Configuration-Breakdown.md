@@ -12,6 +12,9 @@ The category config allows for altering the category settings on a per world bas
 
 ## Entity Settings: Vanilla.cfg & `<modID>`.cfg
 The Entity specific configs that hold the [[LivingHandler| JAS-Spawner#livinghandler]] and biome data are split by modID of the entities. Any Entities that are not mod specific entities are placed inside Vanilla.cfg.
+
+As of JAS 3.0, ForceDespawn and UseModLocation are optional strings. For configuring these properties see [[Optional LivingHandler Settings | Optional-LivingHandler-Settings]]. Creature Type and Should Spawn remain unchanged.
+
 For the living handler section, each entities has a string of the form:
 ```
 <EntityName> = "CreatureType-ShouldSpawn-ForceDespawn-UseModLocationCheck"
