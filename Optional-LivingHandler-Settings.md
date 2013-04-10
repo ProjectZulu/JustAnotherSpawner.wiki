@@ -45,9 +45,9 @@ The format is variable.
 ',' sperates multiple entries.
 <br>Block with Meta `:1-2`
 <br>Block Without Meta (assumes 0) `:1`
-<br>Range of BlockIDS (inclusive) (every block meta 2) `:1>20`
-<br>Range of BlockIDS (inclusive) (every block meta 2) `:1>20-2`
-<br>Range of BlockIDS (inclusive) (every block meta 2-4) `:1>20-2>4`
+<br>Range of BlockIDS (inclusive) (every block meta is 0) `:1>20`
+<br>Range of BlockIDS (inclusive) (every block meta is 2) `:1>20-2`
+<br>Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:1>20-2>3`
 <br>Multiple Block-Meta Range `:1>20-2>4,30-1,30-3>4,25`
 
 #### BlockRange
