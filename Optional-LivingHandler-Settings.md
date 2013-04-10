@@ -11,9 +11,9 @@ The typical format for livingHandlers is: `CreatureType-shouldSpawn` additional 
 ```
 CreatureType-shouldSpawn{tagName:tagProp,propVal0:tagProp,propVal1,propVal2}
 ```
-The "tagName" must come first. Afterwards order doesn't matter. (1) and (2) below are equivalent.
-{spawn:light,0,2:block,2>4-4}
-{spawn:block,2>4-4:tagProp,propVal1,propVal2}
+For the a given tag format the "tagName" must come first. The order of the property tags, on the other hand, doesn't matter. For example, the two below spawn strings are equivalent.
+<br>`(1)  {spawn:light,0,2:block,2>4-4}`
+<br>`(2)  {spawn:block,2>4-4:light,0,2}`
 
 ## Tag
 There are currently two tags
