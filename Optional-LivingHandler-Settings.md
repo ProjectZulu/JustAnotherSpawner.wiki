@@ -5,7 +5,7 @@ As noted the [[Living Handler | JAS-Spawner#livinghandler]] is an internal conce
 
 There are additional properties that can be toggled. These can be used to control the spawning and despawning behavior.
 
-## Auto-Conversion
+## Auto-Converting Old Configuration Files
 Previous Version of JAS used the format:
 `creatureType-shouldSpawn-forceDespawn-useModLocation`
 which as of JASv0.3.0 is outdated. Any entity encountered in game with this format will be converted to the optional format. Since the default values for forceDespawn and useModLocation are used if no optional paramters are provided, if they are defaults (false, true respectively) then no optional tags are added. The table below illustrates the conversion.
