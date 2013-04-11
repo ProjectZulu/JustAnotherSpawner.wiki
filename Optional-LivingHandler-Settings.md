@@ -1,5 +1,5 @@
 ```
-This page describes features added in JASv0.3.0. They may not be available yet.
+This page describes features added in JASv0.3.0.
 ```
 As noted the [[Living Handler | JAS-Spawner#livinghandler]] is an internal concept that represents properties unique to a given entity. By default the only options in the configuration file are the entity [[Category | JAS-Spawner#categories]] and a global toggle for whether the entity should spawn.
 
