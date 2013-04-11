@@ -15,7 +15,7 @@ JAS v0.2.0 Format         | JAS v0.3.0 Format
 `MONSTER-true-false-true` | `MONSTER-true`
 `MONSTER-true-true-false` | `MONSTER-true{despawn}`
 `MONSTER-true-false-true` | `MONSTER-true{spawn}`
-`MONSTER-true-false-true` | `MONSTER-true{spawn}{despawn}`
+`MONSTER-true-true-false` | `MONSTER-true{spawn}{despawn}`
 
 ## Adding Extra Parameters
 The typical format for livingHandlers is: `CreatureType-shouldSpawn` additional properties are added using a 
