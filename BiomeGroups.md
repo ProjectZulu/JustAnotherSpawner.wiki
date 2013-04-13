@@ -9,7 +9,10 @@ BiomeGroups.cfgcontains three categories: referenceBiomes, allGroups, and biomel
 This is simply a list of all valid biome names in the game that can be used as arguments for BiomeGroup lists. Biome names are in package + BiomeName to avoid conflicts between biomeNames.
 
 ### All Groups
-This is a simply string that is parsed for all biome groups. 
+This is a simple string that is parsed for all biome groups. Each biome group name is seperated by a comma. Any valid java string can be a group, but they are not case sensitive, and duplicates will override themselves.
+
+### BiomeList
+Each Biome group has an entry in which biome names can be added (see )
 
 
 
