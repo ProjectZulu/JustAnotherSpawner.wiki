@@ -31,18 +31,25 @@ For the a given tag format the "tagName" must come first. The order of the prope
 There are currently two tags. Spawn controls the spawn condition of the entity. While despawn specifies the despawn conditions.
 
 ### Spawn Tag
-If this tag is present the default getCanSpawnHere Check for the entity will be skipped. In its place simple bounding box check will be performed. There are two property tags to further restrict the desired spawning location: Light, and Block.
+If this tag is present the default getCanSpawnHere Check for the entity will be skipped. In its place simple bounding box check will be performed. There are two property tags to further restrict the desired spawning location: Light, and Block. As of JASv0.4 the spawn tag is invertible by marking it with a quotation mark (`!spawn`). Instead assuming entity can spawn, and using properties tags to mark when it cannot the entity location is assumed to be invalid and properties specify when it valid. Note that in either case a clear bounding box will be required to spawn.
 
 * Light: Restricts the valid spawning location to be between min and max light level, inclusively.
 * Block: Restricts the Blocks that the entity is allowed to spawn on.
 
+`Following tags are JASv0.4.0`
+* Sky: Restricts by forcing entity to need sky. Invertable with !sky.
+
 ### Despawn Tag
-Restricts the conditions for despawning. Any entity with this tag has its persistenceRequired NBT tag set to override regular despawning. The entity is polled every 60 ticks to attempt to despawn. The following property tags restrict the conditions for despawning.
+Restricts the conditions for despawning. Any entity with this tag has its persistenceRequired NBT tag set to override regular despawning. The entity is polled every 60 ticks to attempt to despawn. The following property tags restrict the conditions for despawning. As of JASv0.4 the Despawn tag is invertible by marking it with a quotation mark (`!despawn`). Instead despawning, and using properties tags to mark when to be persistent the entity will be persistent and sub-properties will tell it when to despawn. Note persistence entities do not despawn at any range.
 
 * Light: Valid light level such that the entity does not despawn.
 * Block: Valid block and meta to ensure the entity does not despawn.
 * BlockRange: The range of blocks nearby that should be searched. Has two formations: format 1,
 * SpawnRate: Determines the propbability that the entity will despawn. Quantity approximatly represents the number of ticks the entity will take to despawn once other conditions are met.
+
+`Following tags are JASv0.4.0`
+* Sky: Restricts by forcing entity to need sky. Invertible with !sky.
+* SpawnRage: Marks the minimum distance an entity will be eligible for despawning.
 
 ## Property Tags
 While the Individual property tags may be interpreted differently for a given tag their format is identical to reduce confusion.
