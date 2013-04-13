@@ -49,7 +49,7 @@ Restricts the conditions for despawning. Any entity with this tag has its persis
 
 `Following tags are JASv0.4.0`
 * Sky: Restricts by forcing entity to need sky. Invertible with !sky.
-* SpawnRage: Marks the minimum distance an entity will be eligible for despawning.
+* SpawnRange: Marks the minimum distance an entity will be eligible for despawning.
 
 ## Property Tags
 While the Individual property tags may be interpreted differently for a given tag their format is identical to reduce confusion.
