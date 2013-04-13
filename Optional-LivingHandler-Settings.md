@@ -48,7 +48,7 @@ Restricts the conditions for despawning. Any entity with this tag has its persis
 While the Individual property tags may be interpreted differently for a given tag their format is identical to reduce confusion.
 
 #### Light
-Format: `{:minLightLevel,maxLightLevel}`.
+Format: `{:light,minLightLevel,maxLightLevel}`.
 
 #### Block
 The format is variable. 
@@ -56,15 +56,23 @@ The format is variable.
 '>' seperates min and max range of ids.
 ',' sperates multiple entries.
 <br>Block with Meta `:1-2`
-<br>Block Without Meta (assumes 0) `:1`
-<br>Range of BlockIDS (inclusive) (every block meta is 0) `:1>20`
-<br>Range of BlockIDS (inclusive) (every block meta is 2) `:1>20-2`
-<br>Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:1>20-2>3`
-<br>Multiple Block-Meta Range `:1>20-2>4,30-1,30-3>4,25`
+<br>Block Without Meta (assumes 0) `:block,1`
+<br>Range of BlockIDS (inclusive) (every block meta is 0) `:block,1>20`
+<br>Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
+<br>Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
+<br>Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
 
 #### BlockRange
-Format 1 (assumes isotropic): `:range`
-<br>Format 2: `:rangeX, rangeY, rangeZ`
+Format 1 (assumes isotropic): `:blockRange,range`
+<br>Format 2: `:blockRange,rangeX, rangeY, rangeZ`
 
 #### Spawnrate
-Format: `:ticks`
+Format: `:spawnRate,ticks`
+
+`The Following were introduced in JASv0.4.0`
+
+#### spawnRange
+Format: `:spawnRange,range`
+
+#### Need/No Sky
+Format: `:sky` or `:!sky`
