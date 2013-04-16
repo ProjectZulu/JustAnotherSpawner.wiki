@@ -39,6 +39,7 @@ The UseModLocationCheck config option enables the overriding of the default crea
 The JAS SpawnListEntry is the equivalent of the Minecraft SpawnListEntry. Their names are identical as their functionality; they control the biome speciifc spawn list settings such as spawn weight min and max chunks spawns. The only difference the two is that the JAS SpawnListEntry also contains the passive pack size which in vanilla is only hidden inside the entity itself.
 
 ##Entity Spawn Caps
+`This Feature is Present as of JASv0.5.0`
 Entity Spawn Caps are fundamentally the same as the Category Spawn caps. Entity caps are checked during a spawn cycle after an entity is selected but before the pack is attempted to spawn. They are counted identically to Category caps by periodically counting all loaded entities, and then incrementing whenever an entity is spawned.
 
 Entity Caps can be set as a world specified global property via the WorldGlobalProperties.cfg or may be set on the entity level by attaching the "entityCap" property to the spawn tag.
