@@ -5,7 +5,7 @@ The system _works_ fundamentally the same as the one mentioned in [[Spawning 101
 Also see: [[Strucure Spawns | Structure-Spawns]], [[Biome Groups | BiomeGroups]], [[Configuration Breakdown | Configuration-Breakdown]]
 
 ## Categories
-The four vanilla categories are recreated under JAS with identical naming; Monster, Ambien, Creature, and WaterCreature. It additionally adds two categories: Underground and Opensky.
+The four vanilla categories are recreated under JAS with identical naming; Monster, Ambien, Creature, and WaterCreature. It additionally adds two categories: Underground and Opensky. Spawncaps for each category are counted identically to the vanilla system with the exception that they are also counted as each entity is spawned; preventing runaway entity spawns. They will not stop an entire pack from spawning, as they are only checked at the beginning of the cycle and after an entity has been selected for spawning. Chunk spawned entities as normal do not check the caps ever.
 
 Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] | Special Condition          |
 -------------|-------------|----------------------------|----------------------------|
