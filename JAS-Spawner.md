@@ -40,6 +40,8 @@ The JAS SpawnListEntry is the equivalent of the Minecraft SpawnListEntry. Their 
 
 ##Entity Spawn Caps
 `This Feature is Present as of JASv0.5.0`
-<br>Entity Spawn Caps are fundamentally the same as the Category Spawn caps. Entity caps are checked during a spawn cycle after an entity is selected but before the pack is attempted to spawn. They are counted identically to Category caps by periodically counting all loaded entities, and then incrementing whenever an entity is spawned.
+<br>Entity Spawn Caps are fundamentally the same as the Category Spawn caps. When comparing the two caps, Category or Entity, the lowest is respected and represents the limiting reagent. The default cap, 0, means there is no cap and will spawn until the category cap is reached. 
+
+Entity caps are checked during a spawn cycle after an entity is selected but before the pack is attempted to spawn. They are counted identically to Category caps by periodically counting all loaded entities, and then incrementing whenever an entity is spawned.
 
 Entity Caps can be set as a world specified global property via the WorldGlobalProperties.cfg or may be set on the entity level by attaching the "entityCap" property to the spawn tag.
