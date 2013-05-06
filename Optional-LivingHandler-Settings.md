@@ -80,3 +80,10 @@ Format: `:spawnRange,range`
 
 #### Need/No Sky
 Format: `:sky` or `:!sky`
+
+#### Entity Cap
+Format: `:cap,maximumAmountNum`
+
+#### SpawnHeight
+Format: `:minSpawnHeight, minHeightNum`
+Format: `:maxSpawnHeight, maxHeightNum`
