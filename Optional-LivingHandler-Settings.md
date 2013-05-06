@@ -86,4 +86,4 @@ Format: `:cap,maximumAmountNum`
 
 #### SpawnHeight
 Format: `:minSpawnHeight, minHeightNum`
-Format: `:maxSpawnHeight, maxHeightNum`
+<br>Format: `:maxSpawnHeight, maxHeightNum`
