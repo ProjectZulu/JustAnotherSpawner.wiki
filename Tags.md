@@ -6,9 +6,34 @@ Each parent tag is alone enclosed by `{spawn}` on either side. Property tags are
 
 There are only two JAS entries that accept tags; entity Categories (such as ambient or Monster) and entity Living Handlers (such as Bat or Zombie).
 
-Entity Category
+## Valid Tags
+Not all tags are valid for all combinations of category and parent tags. For example, entity categories do not accept the `{despawn}` tag. Also, while it accepts the `{spawn}` tag it does not accept `:cap` while living handler `{spawn}` would.
+
+### Entity Category
+{Spawn} Tag | Description   |
+------------|---------------|
+light       | Restricts the valid spawning location to be between min and max light level, inclusively
+block       | Restricts the Blocks that the entity is allowed to spawn on.
+
+### Living Handler
+
 Valid Parent:
+
 Valid Parent Tags | Valid Property |
 ------------------|----------------|
-Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
+Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill |
+
+### Property Tags
+Tag         | Format & Description                   |
+------------|----------------------------------------|
+light       | Restricts the valid spawning location to be between min and max light level, inclusively
+            | `{:light,minLightLevel,maxLightLevel}`
+block       | Restricts the valid spawning location to be between min and max light level, inclusively
+            | `-` separates blockID from Meta. `>` separates min and max range of ids. `,` separates multiple entries.
+            | Block with Meta `:1-2`
+            | Block Without Meta (assumes 0) `:block,1`
+            | Range of BlockIDS (inclusive) (every block meta is 0) `:block,1>20`           
+            | Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
+            | Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
+            | Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
 
