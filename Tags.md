@@ -26,17 +26,17 @@ Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHei
 ### Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
 
-Tag           | Format & Description                   |
---------------|----------------------------------------|
-light `[&]`   |  Restricts the valid spawning location to be between min and max light level, inclusively
-              | `{:light,minLightLevel,maxLightLevel}`
-block `[&]`   | Restricts the valid spawning location to be between min and max light level, inclusively
-              | `-` separates blockID from Meta. `>` separates min and max range of ids. `,` separates multiple entries.
-              | Block with Meta `:1-2`
-              | Block Without Meta (assumes 0) `:block,1`
-              | Range of BlockIDS (inclusive) (every block meta is 0) `:block,1>20`           
-              | Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
-              | Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
-              | Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
-light         | Restricts the valid spawning location to be between min and max light level, inclusively
-              | `{:light,minLightLevel,maxLightLevel}`
+Tag           |         |Format & Description                   |
+--------------|---------|----------------------------------------|
+light         |`[&][!]`|Restricts the valid spawning location to be between min and max light level, inclusively
+              |        | `{:light,minLightLevel,maxLightLevel}`
+block         |`[&] [!]`| Restricts the valid spawning location to be between min and max light level, inclusively
+              |        |  `-` separates blockID from Meta. `>` separates min and max range of ids. `,` separates multiple entries.
+              |        | Block with Meta `:1-2`
+              |        | Block Without Meta (assumes 0) `:block,1`
+              |        | Range of BlockIDS (inclusive) (every block meta is 0) `:block,1>20`           
+              |        | Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
+              |        | Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
+              |        | Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
+light         |        | Restricts the valid spawning location to be between min and max light level, inclusively
+              |        | `{:light,minLightLevel,maxLightLevel}`
