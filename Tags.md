@@ -28,7 +28,7 @@ Property tag formats and descriptions. Chaninable tags are appended with a `[&]`
 
 Tag           | Modifiers |Format & Description                   |
 --------------|-----------|----------------------------------------|
-light         |`[&]``[!]`|Restricts the valid spawning location to be between min and max light level, inclusively
+light         |`[|]``[&]``[!]`|Restricts the valid spawning location to be between min and max light level, inclusively
               |        | `{:light,minLightLevel,maxLightLevel}`
 block         |`[&] [!]`| Restricts the valid spawning location to be between min and max light level, inclusively
               |        |  `-` separates blockID from Meta. `>` separates min and max range of ids. `,` separates multiple entries.
