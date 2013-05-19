@@ -69,25 +69,25 @@ minSpawnHeight|`[&]`      | Checks that the height is above the provided value.
               |           | `:minSpawnHeight,height`
 maxSpawnHeight|`[&]`      | Checks that the height is below the provided value.
               |           | `:maxSpawnHeight,height`
-normal        |`[&]``[!]` | Checks that the block(s) is(are) a NormalCube. This is an advanced tag typically not needed by end-users.
+normal        |`[&]``[!]` | Checks that the block(s) is(are) a NormalCube.
               |           | general form `:normal,searchRange,searchOffset`
               |           | searchOffset is optional, assumed to be 0 unless specified `:normal,searchRange`
               |           | searchRange can be isotropic by providing a single parameter i.e. `:normal,1`
               |           | Individual directions for each are provided by seperating using `/`
               |           | i.e. Search range of 2 from two block below `:normal,2,0/-2/0`
-liquid        |`[&]``[!]` | Checks that the block(s) is(are) a liquid. This is an advanced tag typically not needed by end-users.
+liquid        |`[&]``[!]` | Checks that the block(s) is(are) a liquid.
               |           | general form `:liquid,searchRange,searchOffset`
               |           | searchOffset is optional, assumed to be 0 unless specified `:liquid,searchRange`
               |           | searchRange can be isotropic by providing a single parameter i.e. `:liquid,1`
               |           | Individual directions for each are provided by seperating using `/`
               |           | i.e. Search range of 2 from two block below `:liquid,2,0/-2/0`
-opaque        |`[&]``[!]` | Checks that the block(s) is(are) opaque. This is an advanced tag typically not needed by end-users.
+opaque        |`[&]``[!]` | Checks that the block(s) is(are) opaque.
               |           | general form `:opaque,searchRange,searchOffset`
               |           | searchOffset is optional, assumed to be 0 unless specified `:opaque,searchRange`
               |           | searchRange can be isotropic by providing a single parameter i.e. `:opaque,1`
               |           | Individual directions for each are provided by seperating using `/`
               |           | i.e. Search range of 2 from two block below `:opaque,2,0/-2/0`
-solidSide     |`[&]``[!]` | Checks that the block(s) is(are) solid on the side provided. There are six sides to a cube. This is an advanced tag typically not needed by end-users.
+solidSide     |`[&]``[!]` | Checks that the block(s) is(are) solid on the side provided. There are six sides to a cube.
               |           | general form `:solidside,side,searchRange,searchOffset`
               |           | searchOffset is optional, assumed to be 0 unless specified `:solidside,side,searchRange`
               |           | searchRange can be isotropic by providing a single parameter i.e. `:solidside,0,1`
