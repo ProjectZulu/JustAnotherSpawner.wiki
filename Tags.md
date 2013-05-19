@@ -1,4 +1,4 @@
-`This Article was Written with JAS 0.7.0.`
+`This Article is Written to be compliant with JAS 0.7.0.`
 
 JAS uses a Tag system to allow end users to customize their spawns. There are two types of tags: parent and property. A property tag is always attached to a single parent tag which interprets how its to be used.
 
