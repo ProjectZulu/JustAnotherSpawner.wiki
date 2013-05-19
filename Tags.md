@@ -30,9 +30,7 @@ Tag           | Modifiers |Format & Description                    |
 --------------|-----------|----------------------------------------|
 sky           |`[&]``[!]` | Uses the height map to check if the current entity height is greater than the top block
               |           | `:sky` or `:!sky`
-light         |`[&]`      |Restricts the valid spawning location to be between min and max light level, inclusively
-              |           | `{:light,minLightLevel,maxLightLevel}`
-block         |`[&]`      | Restricts the valid spawning location to be between min and max light level, inclusively
+block         |`[&]`      | Searches nearby area for block, default range is 3. Can be customized with blockRange tag
               |           |  `-` separates blockID from Meta. `>` separates min and max range of ids. `,` separates multiple entries.
               |           | Block with Meta `:1-2`
               |           | Block Without Meta (assumes 0) `:block,1`
@@ -40,3 +38,9 @@ block         |`[&]`      | Restricts the valid spawning location to be between 
               |           | Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
               |           | Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
               |           | Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
+blockFoot     |`[&]`      | Checks the block the entity is standing on
+              |           | Identical to block tag, substituting blockfoot for block
+light         |`[&]`      | Checks the current light level
+              |           | `{:light,minLightLevel,maxLightLevel}`
+entityCap     |`[&]`      | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
+              |           | `{entitycap,maxNumber}`
