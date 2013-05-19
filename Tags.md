@@ -25,7 +25,6 @@ Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHei
 
 ### Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
-
 Tag           | Modifiers |Format & Description                    |
 --------------|-----------|----------------------------------------|
 sky           |`[&]``[!]` | Uses the height map to check if the current entity height is greater than the top block
@@ -38,11 +37,44 @@ block         |`[&]`      | Searches nearby area for block, default range is 3. 
               |           | Range of BlockIDS (inclusive) (every block meta is 2) `:block,1>20-2`
               |           | Range of BlockIDS (inclusive) (every block meta is 2 and 3) `:block,1>20-2>3`
               |           | Multiple Block-Meta Range `:block,1>20-2>4,30-1,30-3>4,25`
+blockRange    |           | Specifies the range used by the block tag.
+              |           | `:blockRange,isotropicRange`
+              |           | `:blockRange,rangeX, rangeY, rangeZ`
 blockFoot     |`[&]`      | Checks the block the entity is standing on
               |           | Identical to block tag, substituting blockfoot for block
-light         |`[&]`      | Checks the current light level
-              |           | `{:light,minLightLevel,maxLightLevel}`
-entityCap     |`[&]`      | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
-              |           | `{entitycap,maxNumber}`
-maxSpawnRange |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
-              |           | `{entitycap,maxNumber}`
+light         |`[&]`      | Checks the current light level. Light is minecraft varies from 0 to 15.
+              |           | `:light,minLightLevel,maxLightLevel`
+entityCap     |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
+              |           | `:entitycap,maxNumber`
+spawnRange    |           | Marks the minimum distance an entity will be eligible for despawning. Entities within minimum will never despawn.
+              |           | `:spawnRange,range`
+maxSpawnRange |           | Marks the maximum distance an entity will be eligible for despawning. Entities outside maximum is istant despawning.
+              |           | `:maxSpawnRange,range`
+despawnAge    |           | Marks the minimum age an entity is elibible for despawning. Age is in ticks.
+              |           | `:despawnAge,ageInTicks`
+spawnRate     |           | Marks the minimum age an entity is elibible for despawning.
+              |           | `:spawnRange,range`
+spawnRate     |           | Marks the minimum age an entity is elibible for despawning.
+              |           | `:spawnRange,range`
+minSpawnHeight|`[&]`      | Checks that the height is above the provided value.
+              |           | `:minSpawnHeight,height`
+maxSpawnHeight|`[&]`      | Checks that the height is below the provided value.
+              |           | `:maxSpawnHeight,height`
+normal        |`[&]``[!]` | Checks that the block(s) is a NormalCube. This is an advanced tag typically not needed by end-users.
+              |           | general form `:normal,searchRange,searchOffset`
+              |           | searchOffset is optional, assumed to be 0 unless specified `:normal,searchRange`
+              |           | searchRange can be isotropic by providing a single parameter i.e. `:normal,1`
+              |           | Individual directions for each are provided by seperating using `/`
+              |           | i.e. Search range of 2 from two block below `:normal,2,0/-2/0`
+liquid        |`[&]``[!]` | Checks that the block(s) is a liquid. This is an advanced tag typically not needed by end-users.
+              |           | general form `:liquid,searchRange,searchOffset`
+              |           | searchOffset is optional, assumed to be 0 unless specified `:liquid,searchRange`
+              |           | searchRange can be isotropic by providing a single parameter i.e. `:liquid,1`
+              |           | Individual directions for each are provided by seperating using `/`
+              |           | i.e. Search range of 2 from two block below `:liquid,2,0/-2/0`
+opaque        |`[&]``[!]` | Checks that the block(s) is a opaque. This is an advanced tag typically not needed by end-users.
+              |           | general form `:opaque,searchRange,searchOffset`
+              |           | searchOffset is optional, assumed to be 0 unless specified `:opaque,searchRange`
+              |           | searchRange can be isotropic by providing a single parameter i.e. `:opaque,1`
+              |           | Individual directions for each are provided by seperating using `/`
+              |           | i.e. Search range of 2 from two block below `:opaque,2,0/-2/0`
