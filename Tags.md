@@ -44,3 +44,5 @@ light         |`[&]`      | Checks the current light level
               |           | `{:light,minLightLevel,maxLightLevel}`
 entityCap     |`[&]`      | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
               |           | `{entitycap,maxNumber}`
+maxSpawnRange |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
+              |           | `{entitycap,maxNumber}`
