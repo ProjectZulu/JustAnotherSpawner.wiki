@@ -25,6 +25,7 @@ Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHei
 
 ### Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
+
 Tag           | Modifiers |Format & Description                    |
 --------------|-----------|----------------------------------------|
 sky           |`[&]``[!]` | Uses the height map to check if the current entity height is greater than the top block
