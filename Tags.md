@@ -10,12 +10,6 @@ There are only two JAS entries that accept tags; entity Categories (such as ambi
 Not all tags are valid for all combinations of category and parent tags. For example, entity categories do not accept the `{despawn}` tag. Also, while it accepts the `{spawn}` tag it does not accept `:cap` while living handler `{spawn}` would.
 
 ### Entity Category
-{Spawn} Tag | Description   |
-------------|---------------|
-light       | Restricts the valid spawning location to be between min and max light level, inclusively
-block       | Restricts the Blocks that the entity is allowed to spawn on.
-
-### Entity Category
 
 |Tags              | Living Handler |
 |:----------------:|----------------|
