@@ -24,6 +24,25 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 |Spawn Tags        | light, block, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
 |Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
 
+## Tags Modifiers 
+
+### Invertible Tags
+
+### Chainable Tags
+Tags that are Chainable take the previous tags into account during evaluation. They "link" with the previous tag by either a Boolean operators AND or OR. Tags are formatted identically as before, except they can be prefixed by `|` or `&` to set their behaviour. By default all tags are parsed as OR if no explicit operator is detected.
+
+Chainable tags are parsed left to right, irrespective of the any non-chainable tags inbetween. There is no practival limit to the number of chainable tags.
+
+#### Examples
+
+|#   |Example Tag                    | Interpretation |
+|:--:|-------------------------------|----------------|
+|1   |{!spawn:sky:block,12}          | Don't Spawn this entity unless it can see sky OR it is on a sand block. So this will spawn on the surface anywhere (such as plains), and anywhere there is sand (such as deserts, possibly underground if sand is there)
+|2   |{!spawn:sky:&block,12}         | Don't Spawn this entity unless it can see sky OR it is on a sand block. So this will spawn on the surface anywhere (such as plains), and anywhere there is sand (such as deserts, possibly underground if sand is there)
+|2   |{!spawn:sky:|block,12}         | Equivalent to 2
+|3   |{!spawn:sky:cap,10:&block,12}  | Equivalent to 2 but with entity cap of 10.
+|4   |{!spawn:sky:&block,2:block,87} | This entity has two valid cases it will spawn. First, if it is on sand and can see sky. The Second is if it on netherack.
+
 ## Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
 
