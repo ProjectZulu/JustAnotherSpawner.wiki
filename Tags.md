@@ -4,6 +4,8 @@ JAS uses a Tag system to allow end users to customize their spawns. There are tw
 
 Each parent tag is alone enclosed by `{spawn}` on either side. Property tags are added by suffixing them to the parent tag and prefixing the property tag with a `:`. This can be done indefinitely. Though needlessly large checks will impact performance. Each property tag has its own format, but each starts with a `:tagName` where additional values are provided as necessary such as a minHeight tag providing the value `:minSpawnHeight,61`. Certain tags can be prefixed with `&`, `|`, or `!` to specify additional interpretations (such as inverting). These should be done after the `:` (or `{` in case or parent tags) but before the tag name. They are discussed in detail below.
 
+The property tags should be read as a restriction of the parent tag. As an example, the tag string `{spawn}` simple means the entity should spawn with no restrictions. By attaching the `:sky` tag `{spawn:sky}` we restrict spawning by saying "spawn with no interruptions unless you see sky, then don't". The entity should now only spawn "underground".
+
 There are only two JAS entries that accept tags; entity Categories (such as ambient or Monster) and entity Living Handlers (such as Bat or Zombie).
 
 ## Valid Tags
