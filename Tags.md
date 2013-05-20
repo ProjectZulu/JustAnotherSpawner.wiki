@@ -15,15 +15,22 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 light       | Restricts the valid spawning location to be between min and max light level, inclusively
 block       | Restricts the Blocks that the entity is allowed to spawn on.
 
+### Entity Category
+
+|Tags              | Living Handler |
+|:----------------:|----------------|
+|Parent Tags       | spawn
+|Spawn Tags        | light, block, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
+
 ### Living Handler
 
-Valid Parent:
+|Tags              | Living Handler |
+|:----------------:|----------------|
+|Parent Tags       | spawn, despawn
+|Spawn Tags        | light, block, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
+|Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
 
-Valid Parent Tags | Valid Property |
-------------------|----------------|
-Spawn             | spawn, light, block, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill |
-
-### Property Tags
+## Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
 
 Tag           | Modifiers |Format & Description                    |
