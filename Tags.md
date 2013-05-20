@@ -25,8 +25,18 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 |Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
 
 ## Tags Modifiers 
+There are currently two types of tag modifiers; inverters and chaining. 
 
 ### Invertible Tags
+Invertible tags are the simplest modifier. As their names imply they reverse the output. They are formatted by prefixing the relevent tag with a `!`. See property tags below for invertible tags.
+
+|#   |Example Tag     | Interpretation |
+|:--:|----------------|----------------|
+|1   |{spawn}         | Entity should spawn.
+|2   |{!spawn}        | Entity should not spawn.
+|3   |{spawn:sky}     | Entity should spawn unless it can see sky.
+|4   |{spawn:!sky}    | Entity should spawn unless it can see not sky.
+|5   |{!spawn:sky}    | Entity should not spawn unless it can see the sky.
 
 ### Chainable Tags
 Tags that are Chainable take the previous tags into account during evaluation. They "link" with the previous tag by either a Boolean operators AND or OR. Tags are formatted identically as before, except they can be prefixed by `|` or `&` to set their behaviour. By default all tags are parsed as OR if no explicit operator is detected.
