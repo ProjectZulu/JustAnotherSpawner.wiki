@@ -1,3 +1,5 @@
+_This is wiki is for the community, and as such is editable by the community. Feel free to contribute._
+
 Just Another Spawner (JAS) is a Minecraft Mod aimed at providing an alternative entity spawning system for Minecraft. 
 
 JAS adds an entity spawning system that runs in parallel with the vanilla system. By design, it fundamentally works the same as its vanilla counterpart, but allows for greater customization by exposing and consolidating many of the properties that are involved.
