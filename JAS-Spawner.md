@@ -16,32 +16,46 @@ waterCreature| 5           | ?                          |                       
 Underground  | 10          | 20 Ticks per Second        | Fail with LOS with Sky     |
 Opensky      | 10          | 20 Ticks per Second        | Fails without LOS with Sky |
 
-##LivingHandler
-The living handler is an internal concept for the properties that are typically the responsibility of the entity to be spawned; such as despawning and the location check.
-
-###ForceDespawn
-Some entities by modders are designed not to despawn, whether maybe they are used as bosses or as persistence animals. If the user places the non-despawning entity on a spawning list that involves creatures that do despawn, undesirable effects occur: eventually the only entity to be found will be the non-despawning entities. Some modders expose this as a configuration option for their own and if so that option should be used. If the modder does not provide such a toggle a manual forcedespawn loop then the JAS force despawn option can perform a periodic check to manually despawn the entity in the same manner mentioned in [[Spawning 101]].
-
-###Use Mod Location Check
-The UseModLocationCheck config option enables the overriding of the default creature location check. Typically such a check includes whether the light levle is valid, or if the entity can see the sky. This defaults to true for compatability. If it is determined that the mod config is using undesirable conditions it can be overrided to use a minimal location check which essentially makes sure the entity bounding box is clear (that it is not colliding with anything).
+### Customizing Categories 
+Living Categories can be customized via the CreatureType CFG located in `JustAnotherSpawner\WorldSettings\<saveName>\`. Each propery (spawn cap, chunk spoawning, and spawnrate) has its own line under the category name, as below. There is also the option to add [[tags | Tags]] to customize the experience further. See the [[Tags| Tags#entity-category]] page for a list of valid tags and how to use them.
 
 ```
-    public final boolean getCanSpawnHere(EntityLiving entity, CreatureType spawnType) {
-        if (useModLocationCheck) {
-            return isValidLocation(entity, spawnType);
-        } else {
-            return isValidLocation(entity);
-        }
-    }
+####################
+# opensky
+####################
+
+opensky {
+    I:"Creature Spawn Cap"=10
+    B:"Do Chunk Spawning"=false
+    S:"Optional Tags"={spawn:!solidside,1,0,[0/-1/0]:liquid,0:normal,0:normal,0,[0/1/0]:!opaque,0,[0/-1/0]:!sky}
+    I:"Spawn Rate"=1
+}
 ```
 
-##SpawnListEntry
-The JAS SpawnListEntry is the equivalent of the Minecraft SpawnListEntry. Their names are identical as their functionality; they control the biome speciifc spawn list settings such as spawn weight min and max chunks spawns. The only difference the two is that the JAS SpawnListEntry also contains the passive pack size which in vanilla is only hidden inside the entity itself.
+### Adding Extra Categories
+Extra categories are added by simply concating names, seperated by commas, together on the addition line. Upon config regeneration any groups not made will be added to the config.
 
-##Entity Spawn Caps
+```
+####################
+# extra categories
+####################
+
+"extra categories" {
+    # Format: category name seperated by commas i.e. <CategoryName1>,<CategoryName2>
+    S:Additions=
+}
+```
+
+## LivingHandler
+The living handler is an internal concept for the properties that are typically the responsibility of the entity to be spawned. LivingHandler entries have 2 default values: entity category and should spawn. Entity category controls the living category the entity will belong to (see above). Should spawns functions as a global toggle for spawning. To be eligible for spawning, the entity category must set to anything but NONE and should spawn set to true. Living handler also supports adding additional tags. See the [[Tags| Tags#living-handler]] page for a list of valid tags and how to use them.
+
+### Entity Spawn Caps
 `This Feature is Present as of JASv0.5.0`
 <br>Entity Spawn Caps are fundamentally the same as the Category Spawn caps. When comparing the two caps, Category or Entity, the lowest is respected and represents the limiting reagent. The default cap, 0, means there is no cap and will spawn until the category cap is reached. 
 
 Entity caps are checked during a spawn cycle after an entity is selected but before the pack is attempted to spawn. They are counted identically to Category caps by periodically counting all loaded entities, and then incrementing whenever an entity is spawned.
 
 Entity Caps can be set as a world specified global property via the WorldGlobalProperties.cfg or may be set on the entity level by attaching the "entityCap" property to the spawn tag.
+
+## SpawnListEntry
+The JAS SpawnListEntry is the equivalent of the Minecraft SpawnListEntry. Their names are as identical as their functionality; they control the biome speciifc spawn list settings such as spawn weight min and max chunks spawns. The only difference the two is that the JAS SpawnListEntry also contains the passive pack size which in vanilla is hidden inside the entity itself. SpawnListEntries also support tags in the same manner as living handlers and categories. See [[Tags| Tags#valid-tags]].
