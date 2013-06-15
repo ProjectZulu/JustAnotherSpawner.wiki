@@ -1,30 +1,35 @@
-`This Article is Written to be compliant with JAS 0.7.0.`
-
 JAS uses a Tag system to allow end users to customize their spawns. There are two types of tags: parent and property. A property tag is always attached to a single parent tag which interprets how its to be used.
 
 Each parent tag is alone enclosed by `{spawn}` on either side. Property tags are added by suffixing them to the parent tag and prefixing the property tag with a `:`. This can be done indefinitely. Though needlessly large checks will impact performance. Each property tag has its own format, but each starts with a `:tagName` where additional values are provided as necessary such as a minHeight tag providing the value `:minSpawnHeight,61`. Certain tags can be prefixed with `&`, `|`, or `!` to specify additional interpretations (such as inverting). These should be done after the `:` (or `{` in case or parent tags) but before the tag name. They are discussed in detail below.
 
 The property tags should be read as a restriction of the parent tag. As an example, the tag string `{spawn}` simple means the entity should spawn with no restrictions. By attaching the `:sky` tag `{spawn:sky}` we restrict spawning by saying "spawn with no interruptions unless you see sky, then don't". The entity should now only spawn "underground".
 
-There are only two JAS entries that accept tags; entity Categories (such as ambient or Monster) and entity Living Handlers (such as Bat or Zombie).
+There are three JAS entries that accept tags; entity Categories (such as ambient or Monster), entity Living Handlers (such as Bat or Zombie), and spawn list entries(entity biome pairs).
 
 ## Valid Tags
 Not all tags are valid for all combinations of category and parent tags. For example, entity categories do not accept the `{despawn}` tag. Also, while it accepts the `{spawn}` tag it does not accept `:cap` while living handler `{spawn}` would.
 
 ### Entity Category
 
-|Tags              | Living Handler |
-|:----------------:|----------------|
+|Tags              | Entity Category |
+|:----------------:|-----------------|
 |Parent Tags       | spawn
-|Spawn Tags        | light, block, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
+|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, random
 
 ### Living Handler
 
-|Tags              | Living Handler |
-|:----------------:|----------------|
+|Tags              |  Living Handler  |
+|:----------------:|------------------|
 |Parent Tags       | spawn, despawn
-|Spawn Tags        | light, block, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
-|Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill
+|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, random, writenbt
+|Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, random
+
+### Spawn List Entry
+
+|Tags              | Spawn List Entry |
+|:----------------:|------------------|
+|Parent Tags       | spawn
+|Spawn Tags        | spawn, light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, random, writenbt
 
 ## Tags Modifiers 
 There are currently two types of tag modifiers; inverters and chaining. 
@@ -81,9 +86,9 @@ block         |`[&]`      | Searches nearby area for block, default range is 3. 
 blockRange    |           | Specifies the range used by the block tag.
               |           | `:blockRange,isotropicRange`
               |           | `:blockRange,rangeX, rangeY, rangeZ`
-light         |`[&]`      | Checks the current light level. Light is minecraft varies from 0 to 15.
+light         |`[&]``[!]` | Checks the current light level. Light is minecraft varies from 0 to 15.
               |           | `:light,minLightLevel,maxLightLevel`
-torchLight    |`[&]`      | Checks the current light level ignoring time of day. Light is minecraft varies from 0 to 15.
+torchLight    |`[&]``[!]` | Checks the current light level ignoring time of day. Light is minecraft varies from 0 to 15.
               |           | `:torchLight,minLightLevel,maxLightLevel`
 entityCap     |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
               |           | `:entitycap,maxNumber`
@@ -101,6 +106,14 @@ minSpawnHeight|`[&]`      | Checks that the height is above the provided value.
               |           | `:minSpawnHeight,height`
 maxSpawnHeight|`[&]`      | Checks that the height is below the provided value.
               |           | `:maxSpawnHeight,height`
+modSpawn      |`[&]``[!]` | Checks using the default entities getCanSpawnHere method.
+              |           | `:modSpawn`
+origin        |`[&]``[!]` | Checks if distance to spawn is within range.
+              |           | `:origin,minRange,maxRange`
+players       |`[&]``[!]` | Checks if the specified number of players are withing the specified distance.
+              |           | `:player,minSearch,maxSearch,min#,max#`
+entities      |`[&]``[!]` | Checks if the specified number of entities with provided name are withing the specified distance.
+              |           | `:entities,searchName,minSearch,maxSearch,min#,max#`
 normal        |`[&]``[!]` | Checks that the block(s) is(are) a NormalCube.
               |           | general form `:normal,searchRange,searchOffset`
               |           | searchOffset is optional, assumed to be 0 unless specified `:normal,searchRange`
@@ -125,3 +138,8 @@ solidSide     |`[&]``[!]` | Checks that the block(s) is(are) solid on the side p
               |           | searchRange can be isotropic by providing a single parameter i.e. `:solidside,0,1`
               |           | Individual directions for each are provided by seperating using `/`
               |           | i.e. Search range of 2 from two block below `:solidside,0,2,0/-2/0`
+writeNBT      |`[&]`      | Attempts to getOrSet a tag. Cotnainer tags getOrSet the specified child tag. Value tags set the target tag.
+              |           | Format is as many tag operations as desired seperated by ','
+              |           | container tag operation format `targetTag/targetTagID`
+              |           | value tag operation format `targetTag/targetTagID/value`
+              |           | array value tag operation format `targetTag/targetTagID/value1/value2/value3/...`
