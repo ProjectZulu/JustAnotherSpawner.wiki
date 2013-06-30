@@ -1,32 +1,35 @@
-`This page describes features as of JASv0.4.0. It may not be available yet.`
+`This page describes features as of JASv0.9.0.`
 
-Biome Groups are defined in the World Specific BiomeGroups.cfg. A Biome Group is defined by a name and a list of biomes that correspond to it. 
+Biome Groups are, by definition, simply a list of biomes used to spawn entities. The user is allowed to define this list using a combination two constructs; biome mappings and/or biome attributes. All of these are defined in the World Specific BiomeGroups.cfg.
 
-## Default Implementation
+* [Biome Groups](#biomegroup)
+* [Attribute Groups](#attributegroup)
+* [Biome Mappings](#biomemapping)
+
+<a name="biomegroup"></a>
+# Biome Groups
 The default BiomeGroups created correspond to a 1:1 to spawnable biomes. Thus a BiomeGroup "Forest" will be created for the biome "Forest" containing the Biome "Forest" as its biome list.
 
-## SpawnListEntries
+To determine the biomes that are applicable for a biome a string is parsed for each group. These can be biomemappings or attribute names, seperated by commas. Attribute names must be prexied by `A|` to be parsed apprriately. By default, each entry is added to the list. By prefixing the entry by a negative sign ('-') the entry will instead be subtracted. The addition operator ('+') is also supported if desired. Processing proceds from left to right and biomes are not able to "go negative": attempting to remove a biome not in the list simply has no effect and will not throw an error.
 
-### Defaults
-SpawnListEntries for entities are done on a per biome group basis. To import default entity properties, a biome group will scan through each of its declared biomes and select the first entry of that entity it comes across. The order it scans is not guaranteed behavior.
+### SpawnListEntries
+Each biome group appears in the entity cfgs allowing for entities to be added. This combination of biomegroup and entity is referred to as a spawnlistentry. The properties of the various spawnlistentries defines the spawning behaviour in the biome group biomes. SpawnListEntries for entities are done on a per biome group basis. To import default entity properties, a biome group will scan through each of its declared biomes and select the first entry of that entity it comes across. The order it scans is not guaranteed behavior.
 
-### Colliding SpawnLists
+#### Colliding SpawnLists
 When spawning is done in a biome, the spawnlist of every BiomeGroup containing aforementioned biome is joined without removing duplicates. If an entity is in multiple groups, then the resulting list will contain both entries. As a practical advantage, this would allow multiple configurations per entity: large packs with low chance spawning with small packs with high chance.
 
-### Inheritance
-BiomeGroup Inheritance is not supported at this time. A Group's biome list is solely defined in terms of Biome package names.
+<a name="attributegroup"></a>
+## Attribute Groups
+Attribute groups are fundamentally the same as biome groups with two important differences. First, they do not appear in the entity.cfg. This allows certain groups of biomes to made, such as ALL_BIOMES that one wouldn't want to clutter up the entity cfgs, but would be useful to put into other groups (such as ALL_BIOMES - ALL_FORESTS + Taiga). Second, they are decalred and processed before biome groups; meaning they can be used in biome-group biome-arithmetic.
 
-## Configuration
-BiomeGroups.cfgcontains three categories: referenceBiomes, allGroups, and biomelists.
+Custom groups can be added by using the property "Custom Group Names" under the category biomegroups.customattributes. To determine the biomes that are applicable for a attribute group a string is parsed for each group. These can only be biomemappings, seperated by commas.
 
-### Reference Biomes
-This is simply a list of all valid biome names in the game that can be used as arguments for BiomeGroup lists. Biome names are in package + BiomeName to avoid conflicts between biomeNames.
+### Default Implementation
+The default atribute groups that are generated are based on the Forge BiomeDictionary. Each of the groups in the biome dictionary (FOREST, PLAINS, MOUNTAIN, HILLS, SWAMP, WATER, DESERT, FROZEN, JUNGLE, WASTELAND, BEACH, NETHER, END, MUSHROOM, MAGICAL) are represented by an attribute group with the same name.
 
-### All Groups
-This is a simple string that is parsed for all biome groups. Each biome group name is seperated by a comma. Any valid java string can be a group, but they are not case sensitive, and duplicates will override themselves.
+<a name="biomemapping"></a>
+## Biome Mappings
+Defined in the biomegroups.packagenamemappings category. For every valid biome in minecraft, their exists a mapping from the unique package name to a user defined string which is by default the biome name. Each must be unique.
 
-### BiomeList
-Each Biome group has an entry in which biome names can be added (see [[Reference Biomes Above | BiomeGroups#reference-biomes]]). Names need to be in package form and should be separated by commas. No spacing or special characters should be inserted unless it part of the biome name.
-
-
-
+### Conflict
+Each mapping must be unique. In the event of a conflict (most commonly beach or glacier) one of the mappings need to be changed.
