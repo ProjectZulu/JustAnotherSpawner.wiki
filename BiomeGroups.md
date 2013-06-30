@@ -1,4 +1,4 @@
-`This page describes features as of JASv0.9.0.`
+`This page was updated for changes made in JASv0.9.0.`
 
 Biome Groups are, by definition, simply a list of biomes used to spawn entities. The user is allowed to define this list using a combination two constructs; biome mappings and/or biome attributes. All of these are defined in the World Specific BiomeGroups.cfg.
 
