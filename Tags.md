@@ -143,3 +143,12 @@ writeNBT      |`[&]`      | Attempts to getOrSet a tag. Cotnainer tags getOrSet 
               |           | container tag operation format `targetTag/targetTagID`
               |           | value tag operation format `targetTag/targetTagID/value`
               |           | array value tag operation format `targetTag/targetTagID/value1/value2/value3/...`
+isTamed       |`[&]``[!]` | Checks if entity is tamed
+              |           | `:isTamed`
+              |           | Compatible with entities that extend the vanilla class hierarchy. Other entities may implement the jas.api.ITameable interface.
+isTameable    |`[&]``[!]` | Checks if entity is tameable
+              |           | `:isTameable`
+              |           | Compatible with entities that extend the vanilla class hierarchy. Other entities may implement the jas.api.ITameable interface.
+location      |`[&]``[!]` | Evalutes if spawn location is within target bound.
+              |           | `:location,targetX,targetY,targetZ,varX,varY,varZ`
+              |           | Note that the range in along a coordinate specifiecd by a target and variance is from (min = targetX - varX -to-> max = targetX + varX)
