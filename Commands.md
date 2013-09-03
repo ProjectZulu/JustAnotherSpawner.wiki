@@ -18,6 +18,17 @@ There are several commands with the express purposes of providing information us
 |                  | `/jas listspawns <targetPlayer / biome / structure> <EntityType> [3]`
 |                  | `/jas listspawns <EntityType> [1]`
 |                  | `/jas listspawns [1][2]`
+|canspawnhere      | Sends chat messege to player with whether chosen entity could spawn at players location (neglecting players collision box)
+|                  | `/jas canspawnhere <targetPlayer> <EntityName>`
+|                  | `/jas canspawnhere <EntityName> [1]`
+|composition      | Sends chat messege to player number of loaded entities of specified type as well as percentage that will despawn
+|                  | `/jas composition <targetPlayer> <EntityName>`
+|                  | `/jas composition <EntityName> [1]`
+|                  | `/jas composition [1][2]`
+|locate            | Sends message to player stating location of entities with the provided name or in the provided group. Displayed name is green if it can despawn, red if it cannot in its current state / location.
+|                  | `/jas locate <targetPlayer> <EntityName / Entity Tyep>`
+|                  | `/jas locate <EntityName / Entity Tyep> [1]`
+|                  | `/jas locate [1][2]`
 
 
 [1]: Command sender is target player
