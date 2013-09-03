@@ -14,3 +14,7 @@ There are several commands with the express purposes of providing information us
 |                  | `/jas countcap <targetPlayer / DimensionID> <EntityType>` |
 |                  | `/jas countcap <EntityType>` |  Command sender is target player.
 |                  | `/jas countcap` | Command sender is target player. EntityType is wildcard '*'.
+|listspawns        | Sends chat message to player with spawnlists of EntityType requested |
+|                  | `/jas listspawns <targetPlayer / biome / structure> <EntityType>` | Biome is package name
+|                  | `/jas listspawns <EntityType>` |  Command sender is target player.
+|                  | `/jas listspawns` | Command sender is target player. EntityType is wildcard '*'.
