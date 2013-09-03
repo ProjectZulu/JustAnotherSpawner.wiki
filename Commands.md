@@ -21,5 +21,5 @@ There are several commands with the express purposes of providing information us
 
 
 [1]: Command sender is target player
-[2]: Entity type is wildcard '*' meaning all.
-[2]: Biome is package name
+<br>[2]: Entity type is wildcard '*' meaning all.
+<br>[3]: Biome name must be package name
