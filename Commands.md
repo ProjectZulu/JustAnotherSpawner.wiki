@@ -4,6 +4,13 @@ JAS commands are triggered via a single command: /jas. Each individual command i
 |:----------------:|-----------------|
 |saveconfig        | Saves the currently loaded world settings to the configuration files overwriting any data present. If the files were deleted, they will be created
 |loadconfig        | Loads the world settigns from the configuration files disregarding the currently loaded world settings.
+|killall           | Kills all loaded entities matching the criteria. Sends message to player with number killed.
+|                  | **Warning: kills entities indiscriminately, including bosses such as the EnderDragon which will not despawn **
+|                  | Entities of type NONE are included in wildcard entity type if they extend EntityLiving
+|                  | `/jas killall <targetPlayer> <EntityType> <string filter> [4]`
+|                  | `/jas killall <targetPlayer> <EntityType>`
+|                  | `/jas killall <EntityType> [1]`
+|                  | `/jas killall [1][2]`
 
 ## Analytics Commands
 There are several commands with the express purposes of providing information useful for debugging. 
@@ -29,8 +36,10 @@ There are several commands with the express purposes of providing information us
 |                  | `/jas locate <targetPlayer> <EntityName / Entity Tyep>`
 |                  | `/jas locate <EntityName / Entity Tyep> [1]`
 |                  | `/jas locate [1][2]`
-
+|entitypackage     | Sends message to player stating location of entities with the provided name or in the provided group. Displayed name is green if it can despawn, red if it cannot in its current state / location.
+|                  | `/jas entitypackage <EntityName>`
 
 [1]: Command sender is target player
 <br>[2]: Entity type is wildcard '*' meaning all.
-<br>[3]: Biome name must be package name
+<br>[3]: Biome name must be package name.
+<br>[4]: Checks if the target contains the provided string.
