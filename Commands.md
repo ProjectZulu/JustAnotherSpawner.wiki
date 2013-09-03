@@ -10,14 +10,14 @@ There are several commands with the express purposes of providing information us
 
 |Analytics Commands| Use / Notes     |
 |:----------------:|-----------------|
-|countcap          | Sends chat message to player with count relative to entity cap of EntityType requested |
-|                  | `/jas countcap <targetPlayer / DimensionID> <EntityType>` |
-|                  | `/jas countcap <EntityType>` [1] |
-|                  | `/jas countcap` [1][2]
-|listspawns        | Sends chat message to player with spawnlists of EntityType requested |
-|                  | `/jas listspawns <targetPlayer / biome / structure> <EntityType>` [3] |
-|                  | `/jas listspawns <EntityType>` [1] |
-|                  | `/jas listspawns` [1][2] |
+|countcap          | Sends chat message to player with count relative to entity cap of EntityType requested
+|                  | `/jas countcap <targetPlayer / DimensionID> <EntityType>`
+|                  | `/jas countcap <EntityType> [1]`
+|                  | `/jas countcap [1][2]`
+|listspawns        | Sends chat message to player with spawnlists of EntityType requested
+|                  | `/jas listspawns <targetPlayer / biome / structure> <EntityType> [3]`
+|                  | `/jas listspawns <EntityType> [1]`
+|                  | `/jas listspawns [1][2]`
 
 
 [1]: Command sender is target player
