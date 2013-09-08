@@ -102,9 +102,9 @@ spawnRate     |           | Marks the minimum age an entity is elibible for desp
               |           | `:spawnRange,range`
 spawnRate     |           | Marks the minimum age an entity is elibible for despawning.
               |           | `:spawnRange,range`
-minSpawnHeight|`[&]`      | Checks that the height is above the provided value.
+minSpawnHeight|`[&]``[!]` | Checks that the height is above the provided value.
               |           | `:minSpawnHeight,height`
-maxSpawnHeight|`[&]`      | Checks that the height is below the provided value.
+maxSpawnHeight|`[&]``[!]` | Checks that the height is below the provided value.
               |           | `:maxSpawnHeight,height`
 modSpawn      |`[&]``[!]` | Checks using the default entities getCanSpawnHere method.
               |           | `:modSpawn`
