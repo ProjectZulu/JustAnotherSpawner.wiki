@@ -2,7 +2,7 @@
 
 Living Groups are, by definition, simply a list of entities. The user is allowed to define this list using a combination three constructs; mappings and/or attributes and/or groups. All of these are defined in the World Specific LivingGroups.cfg.
 
-* [Composition Rules](rules)
+* [Composition Rules](#rules)
 * [Living Mappings](#mapping)
 * [Living Groups](#group)
 * [Attribute Groups](#group)
