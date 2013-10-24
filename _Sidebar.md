@@ -7,4 +7,5 @@
 * [[ Tags | Tags]]
 * [[ Commands | Commands]]
 * [[ Biome Groupings | BiomeGroups]]
+* [[ Living Grouping | LivingGroups]]
 * [[ Download]]
