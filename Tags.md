@@ -14,22 +14,22 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 |Tags              | Entity Category |
 |:----------------:|-----------------|
 |Parent Tags       | spawn
-|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, random
+|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, dimension, random
 
 ### Living Handler
 
 |Tags              |  Living Handler  |
 |:----------------:|------------------|
 |Parent Tags       | spawn, despawn
-|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, random, writenbt
-|Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, random
+|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
+|Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, dimension, random
 
 ### Spawn List Entry
 
 |Tags              | Spawn List Entry |
 |:----------------:|------------------|
 |Parent Tags       | spawn
-|Spawn Tags        | spawn, light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, random, writenbt
+|Spawn Tags        | spawn, light, block, blockRange, blockFoot, spawnRange, sky, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
 
 ## Tags Modifiers 
 There are currently two types of tag modifiers; inverters and chaining. 
@@ -152,3 +152,5 @@ isTameable    |`[&]``[!]` | Checks if entity is tameable
 location      |`[&]``[!]` | Evalutes if spawn location is within target bound.
               |           | `:location,targetX,targetY,targetZ,varX,varY,varZ`
               |           | Note that the range in along a coordinate specifiecd by a target and variance is from (min = targetX - varX -to-> max = targetX + varX)
+dim           |`[&]``[!]` | Evaluates if the current dimensionID matched the one provided.
+              |           | `:dim,interger_of_desired_dimensionID`
