@@ -154,3 +154,5 @@ location      |`[&]``[!]` | Evalutes if spawn location is within target bound.
               |           | Note that the range in along a coordinate specifiecd by a target and variance is from (min = targetX - varX -to-> max = targetX + varX)
 dim           |`[&]``[!]` | Evaluates if the current dimensionID matched the one provided.
               |           | `:dim,interger_of_desired_dimensionID`
+random        |`[&]``[!]` | Restricts when (random number + offset) <= maxValue
+              |           | `:random,range,offset,maxvalue `
