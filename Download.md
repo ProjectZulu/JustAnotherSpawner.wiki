@@ -1,6 +1,7 @@
-Be sure to follow the [Official Thread](http://www.minecraftforum.net/topic/1753435-14715-just-another-spawner-jas-v020/#entry21740139) for Changelogs.
-* [Most Recent 1.5.1](http://adf.ly/LwJ2A)
-* [Most Recent 1.4.7](http://adf.ly/LwJ6M)
+Be sure to check the [[Changelog]].
+* [Most Recent 1.6 - v13.0](http://adf.ly/SNspD)
+* [Most Recent 1.5 - v13.0](http://adf.ly/LwJ2A)
+* [Most Recent 1.4.7 - v0.9.4](http://adf.ly/LwJ6M)
 * [Archive](http://adf.ly/Lximw)
 
 Feel free to Donate:
