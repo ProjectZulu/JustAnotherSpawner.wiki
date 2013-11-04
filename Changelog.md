@@ -1,3 +1,12 @@
+* [[v0.12 | Changelog#just-another-spawner-v012]]
+* [[v0.11 | Changelog#just-another-spawner-v011]]
+* [[v0.8 | Changelog#just-another-spawner-v08]]
+* [[v0.7 | Changelog#just-another-spawner-v07]]
+* [[v0.6 | Changelog#just-another-spawner-v06]]
+* [[v0.5 | Changelog#just-another-spawner-v05]]
+* [[v0.3 | Changelog#just-another-spawner-v03]]
+* [[v0.2 | Changelog#just-another-spawner-v02]]
+
 # Just Another Spawner v0.12
 UPDATE 02/11/2013: Just Another Spawner v0.12.9
 * Fixup spawnlistentries not saving optional parameters
