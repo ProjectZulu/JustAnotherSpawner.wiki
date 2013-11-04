@@ -11,7 +11,7 @@
 # Just Another Spawner v0.13
 UPDATE 03/11/2013: JustAnotherSpawnv0.13.0
 
-Biome Caps
+**Biome Caps**
 <br>Biome Chunk Caps are a per creature type entity cap method. They work by similar to regular caps except they count entities in a small localized area (currently 2 chunk radius). They are enabled by settings the "Default Biome Cap" to greater than -1. Specific biome caps can be changed by speciied by adding the appropriate biome mapping (see BiomeGroups) tot he biome caps category.
 Example:
 ```
