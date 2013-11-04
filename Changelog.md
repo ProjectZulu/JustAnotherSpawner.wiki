@@ -1,3 +1,4 @@
+* [[v0.13 | Changelog#just-another-spawner-v013]]
 * [[v0.12 | Changelog#just-another-spawner-v012]]
 * [[v0.11 | Changelog#just-another-spawner-v011]]
 * [[v0.8 | Changelog#just-another-spawner-v08]]
@@ -6,6 +7,45 @@
 * [[v0.5 | Changelog#just-another-spawner-v05]]
 * [[v0.3 | Changelog#just-another-spawner-v03]]
 * [[v0.2 | Changelog#just-another-spawner-v02]]
+
+# Just Another Spawner v0.13
+UPDATE 03/11/2013: JustAnotherSpawnv0.13.0
+
+Biome Caps
+<br>Biome Chunk Caps are a per creature type entity cap method. They work by similar to regular caps except they count entities in a small localized area (currently 2 chunk radius). They are enabled by settings the "Default Biome Cap" to greater than -1. Specific biome caps can be changed by speciied by adding the appropriate biome mapping (see BiomeGroups) tot he biome caps category.
+Example:
+```
+####################
+# biomecaps
+#===================
+# Format biomeMapping=Cap. See BiomeGroups.cfg for BiomeMappings.
+####################
+
+biomecaps {
+	Plains=2
+}
+```
+
+**PostSpawn Parent Tag**
+<br>Add 'postspawn' parent tag. Called after entity intialization during spawning. Identical to 'spawn' parent tag in terms of valid child tags.
+Can be attached to LivingHandler or SpawnListEntry
+As it occurs after the entity has spawned, 'restricting' or not has no effect on the entity. Pretty much only useful for NBT writing.
+
+**Biome Tag**
+<br>Add Biome Tag. Format is similar to liquid.
+```
+:Biome,Range,Offset,BiomeMapping
+:Biome,Range,BiomeMapping (Offset is assumed 0)
+:Biome,BiomeMapping (Range & Offset are assumed 0)
+```
+Range can be singular value for isometric range, can specify `x/y/z`. Y is optional. Values cannot be negative.
+<br>Offset can be specified by` x/y/z`. Y is optional. Values can be negative.
+
+**Instant Despawn Distance**
+<br>Expose the default/global instant despawn distance via configuration.
+
+**JAS CanDespawnHere**
+<br>Format identical to CanSpawnHere. Reports, as its name implies, if the specified entity is capable of despawning at the location of the player.
 
 # Just Another Spawner v0.12
 UPDATE 02/11/2013: Just Another Spawner v0.12.9
