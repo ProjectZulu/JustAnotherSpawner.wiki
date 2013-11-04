@@ -1,0 +1,271 @@
+# Just Another Spawner v0.12
+UPDATE 02/11/2013: Just Another Spawner v0.12.9
+* Fixup spawnlistentries not saving optional parameters
+
+UPDATE 31/10/2013: Just Another Spawner v0.12.8
+* Fixup Package Name lookup to cache by BiomeID. Should incompatability issue with WrapperBiomes in Mystcraft et al.
+
+UPDATE 20/10/2013: Just Another Spawner v0.12.7
+* Fix KillAll command filter not filtering.
+
+UPDATE 18/10/2013: Just Another Spawner v0.12.6
+* Add Chunk Spawn Chance variable to each creature type. Controls how oftren this entity will chunks spawn, if at all. 0 == never, 1.0 == always.
+
+UPDATE 18/10/2013: Just Another Spawner v0.12.5
+* Expose Entity chunk spawn distance in GlobalProperties. Must be >= 1.
+* Create Entity chunk count distance parameter which limits the number of chunks away from a player entities must be within to be counted. Setting to <=0 will impose no  limit and use all currently loaded chunks. Exposed via GlobalProperties. Default is 8 chunks.
+* Commands Composition, Locate and CountCap are all determined within the bound of EntityChunkCountDistance.
+
+UPDATE 16/10/2013: Just Another Spawner v0.12.4
+* Fix bug in despawning where non-despawning entities were still eligible for instant-despawning.
+
+UPDATE 12/10/2013: Just Another Spawner v0.12.3 (1.5/1.6)
+* Correct issue in random selection of entities from groups being off by one
+
+UPDATE 10/10/2013: Just Another Spawner v0.12.2 (1.5/1.6)
+* Fix issue with biome groups being incorrectly composed
+
+UPDATE 10/10/2013: Just Another Spawner v0.12.1 (1.5/1.6)
+* Fix biome not regenerating when empty.
+* Tweak entity to generate groups for new entity mapping identical to biomes.
+
+UPDATE 08/10/2013: Just Another Spawner v0.12.0 (1.5/1.6)
+[The configuration files in this update are not backwards compatible. Make backups before updating. The biome format has changed, it will read biomeList= entries and *duplicate* them. Upon which time they should be deleted. See [2].]
+* Entity Groups. Groups are set via LivingGroups.cfg. Each unique group appears in the EntityCFGs in place of where entity livinghandlers used to be. See below for specific details [1].
+* Dynamic Biome Groups. Groups are read from the actual categories and a seperate line cotaining the explicit custom group names is no longer neccesary. Default groups only when the category is empty or missing. Thus, disabling groups can be done by simply deleting them in their entirety and they will not regenerate.
+* Attribute and Group support the Intersection (&amp;) operator. The result is the elements contained in both sets. i.e. Forest group &amp; Snow groups would yeild Snow Forest: All Forests that also have snow.
+* Group can contain other groups by prefixing with G| and attributes can contain other attributes. Creating circular references will provide an error an crash the game: i.e. B|Forest contains B| beach which contains B|Forest.
+
+[1]: Entity Groups Detail
+Entity Groups are set via the LivingGroups.cfg. The CFG is setup similarly to BiomeGroups: customentityname allows setting the JASName mapping from the vanilla name, livinggroups allows grouping entities into a single unit. Technically attribtues are also supported, but none generate by default. Simple create an &#39;attributegroups&#39; category and create groups there if desired.
+
+Custom entity names are specified as:
+```
+customentityname {
+S:Bat=Bat
+S:Blaze=MoC.Blaze
+}
+```
+
+```
+livinggroups {
+	S:Bat=Bat
+	moc {
+		S:MoC.Bat=MoC.Bat
+	}
+}
+```
+Note that the first term before the &#39;.&#39; represents the &#39;modID&#39; though it can be user specified to allow corrections or groupings in seperate files as desired. The above also demonstrates the default generation. If desired they can be moved easily and still function i.e.
+```
+livinggroups {
+	S:Bat=Bat
+	S:MoC.Bat=MoC.Bat
+}
+```
+This ability applied to biome groups (and attributes) as well.
+
+[2]:
+i.e. somthing like this
+```
+####################
+# foresthills
+####################
+
+foresthills {
+	S:BiomeList=ForestHills
+}
+```
+
+becomes
+```
+####################
+# foresthills
+####################
+
+foresthills {
+	S:BiomeList=ForestHills
+	S:foresthills=ForestHills
+}
+```
+
+which should be edited to
+```
+####################
+# foresthills
+####################
+
+foresthills {
+S:foresthills=ForestHills
+}
+```
+
+# Just Another Spawner v0.11
+UPDATE 27/09/2013: Just Another Spawner v0.11.9 Released for (1.5/1.6)
+* Add dim tag. Format :dim,integer;. Compares current dimension id for equality. Invertible and chainable.
+
+UPDATE 14/09/2013: Just Another Spawner v0.11.8 Released for (1.5/1.6)
+* Fix killall command error when specifying TYPE without player.
+* Change chunk spawner random from world random() to the chunk random() instance.
+
+UPDATE 14/09/2013: Just Another Spawner v0.11.7 Released for (1.5/1.6)
+* Fix location bug conditioning to be validX, validY, validZ.
+* Tweak /canspawnhere color codes for absnet biome tags and absent spawnlist.
+* Fix sneaky logger lieing about spawning biome.
+
+UPDATE 11/09/2013: Just Another Spawner v0.11.6 Released for (1.5/1.6)
+* Additional Spawn logging options in GlobalProperties.
+   * SPAWNING, as it has before, controls whether a spawn message is logged.
+   * SPAWNING_NAME toggles appending the entity name.
+   * SPAWNING_TYPE toggles appending the creature type.
+   * SPAWNING_POS toggles appending the entity position.
+   * SPAWNING_BIOME toggles appending the biome at position.
+
+[b]UPDATE 10/09/2013[/b]
+Just Another Spawner v0.11.5 Released for (1.5/1.6)
+* Fix location tag parameter parsing being off by 1.
+
+UPDATE 08/09/2013: Just Another Spawner v0.11.4 Released for (1.5/1.6)
+* Fixed crash when saving after changing save configuration
+* SaveConfig sortByBiome correctly inherits from GlobalProperties.
+* Fix bug in maxHeight and minHeight tag where they were evaluated backwards. They are now also invertible.
+
+UPDATE 07/09/2013: Just Another Spawner v0.11.3 
+Released for 1.5
+
+UPDATE 07/09/2013: Just Another Spawner v0.11.3
+* Fix NPE when creating accessing world settings when creating new worlds.
+
+UPDATE 05/09/2013: Just Another Spawner v0.11.2
+* Fix critical error in determining entity age. 1.6 causes persistenceRequired to set age to 0. Circumvented by using seperate entity age counter.
+
+UPDATE 05/09/2013: Just Another Spawner v0.11.1
+* Fix buildscript not including Compatability module.
+* Fix ClassNotFoundException when using KillAll and Locate on a dedicated server.
+* Fix bug with Entities Tag which consulted the localized name. It instead uses the registration name. It is not case sensitive.
+
+UPDATE 03/09/2013" Just Another Spawner v0.11.0 (1.6 only until a port is made)
+* Mods List will list an additional mod JASCompatability. It is still only one download.
+* Twilight Forest structure support if back.
+
+JAS Commands
+JAS Wiki: http://minecraft.gamepedia.com/NBT_format for valid tag IDs. It helps to think of it as folders, telling the system to dig down until you find the tag you want to set and then providing a value. Container tags (TAG_Compound and TAG_List) do not have values, they merely move you along the hierarchy. The operations are get or set; meaning if a tag is called that does not exist, it is created.
+
+The name of tags are case sensitive. To figure out what tags you need an NBT editor is recommended. The Project Zulu limited mob spawner allows you to explore the NBT tree graphically and test adding/removing tags to see their effects.
+
+Value tags are typically just one value, setting a short would be done like &#39;id/2/30&#39;. For arrays such as byte array, keep including values for as long as you want the array to be; i.e. &#39;myArray/7/20/30/40/2/254&#39;. As you may have noticed already, all tags fetch using name (with one exception). Thus the first value is a string of the name. The exception is TAG_List, which uses an index instead.
+
+Example, make an entity hold glass block in hand. &quot;:writenbt,Equipment/9,0/10,id/2/20,Damage/2/0,Count/1/1&quot;.
+
+=== Biome Attributes ===
+Biome Attributes are an interesting addition to biome groups. Functionally, they are identical with the exception that they do not show up in your entity CFG reducing clutter. By default there is an attribute group for each entry in the biome dictionary and on representing all biomes. They can be added to biome groups in the same way biome mappings are, with the exception that they must be prefixed by an A|.
+
+An additional feature introduced with attributes is the ability to add and subtract them and mappings by placing a &#39;+&#39; or &#39;-&#39; in front of their names. They are parsed left to right. Biomes cannot be added twice, and will simply &#39;overwrite&#39; the other if tried.
+
+# Just Another Spawner v0.8
+UPDATE 10/06/2013: JASv0.8.4 
+* (Hopefully) fix the NPE when accessing entity name for logging after spawning.
+
+UPDATE 09/06/2013: JASv0.8.3 
+* Added default Save_name property in Save CFG.
+
+UPDATE 07/06/2013: JASv0.8.2 
+* Fix bug with accessing entity name before initializing entity
+
+UPDATE 05/06/2013: JASv0.8.1 
+* Fix recursive issue
+
+UPDATE 04/06/2013: JAS v0.8.0
+============== BiomeGroups ==============
+BiomeGroup files prior to v0.8.0 are no longer valid. The groups themselves can be with minor changes.
+
+The referencebiomes list is gone, replaced with packagenamemappings. Allowing you to map the complex packages names to a shorter version. Instead of writing &quot;net.minecraft.world.biome.BiomeGenBeach.Beach&quot; you can write &quot;Beach&quot;. The mapped name can be changed to any valid string, duplicated are ignored. They are case sensitive.
+
+The allgroups property is gone and replaced with customgroups. The main change is that the default biomegroups (1 for each unique biome name) are always created. They can still be disabled by removing all biomes from the group; any group with no biomes will not be declared and will not show up in the entity CFGs.
+
+============== World Save Configurations ==============
+The World-Master configuration pattern is abandoned. Instead the SaveConfig.cfg in WorldSettings contains a Save_Name propertry for each world which controls where it looks for and saves settings. Defaults to world name. Multiple worlds can use one folder by setting the save nam eto the same. There is also an import name option, which is used only when the Save_Name folder is missing. It will COPY the files from the import name to the Save_Name folder. This pattern should be more user friendly.
+
+============== Tags ==============
+* ModSpawn Tag. Valid only got livinghandler {spawn} parent tag. Calls default entity spawn method. Chainable and invertable.
+* Light and Torchlight tags are now invertable.
+* Fixed issue in range Calculation for cases where min&gt;max. When max&gt;min, range is min-&gt;max. When min&gt;max, range is max-&gt;+INF &amp; -INF-&gt;min.
+* Add Origin Range Tag. Invertable and chainable. Checks if distance to spawn is within range. Format identical to light or torchlight. Limited to integers.
+* Add nearby player tag. Format :player,minSearch,maxSearch,min#,max#. Chainable, invertible.
+
+============== Miscellaneous ==============
+* JAS should alwasy now load last. This should resolve issues with JAS not clearing certain mods spawnlists.
+* Fix issue where blockRange was not considered valid tag for spawning.
+
+# Just Another Spawner v0.7
+UPDATE 23/05/2013: JASv0.7.2
+* Fixed bug with maxSpawnRange tag
+
+UPDATE 23/05/2013: JASv0.7.1
+* Remove forced living handler isInLiquid check for all entities using {spawn}
+
+UPDATE 20/05/2013: JASv0.7.0
+==== Major Changes ====
+* Categories now allow tags to cutomize output, default tags are auto-generated to provide identical functionality. Entering an empty string (or unreadable) instead of tags will result in pre-0.7.0 behaviour to be used.
+* Custom Entity Categories can be added by entering their names in the extra categories section of CreatureType.cfg
+
+==== Tags ====
+* Change Sky tag to strict can see sky check (calls to heightmap).
+* Ground tag (&quot;ground&quot;): Gets top block and iterates downward, ignoring leaves, wood, foliage, and blocks the player can move through.
+* Torch Light tag (&quot;torchLight&quot;): Identical to light tag but ignores time of day.
+* Difficulty tag (&quot;difficulty&quot;): 0-3 to
+* Added tags represented block functions: Liquid, Normal, Opaque, and solidSide.
+* Top Biome Block Tag (&quot;top&quot;): Check if entity is on the &quot;top block&quot; of the biome it is standing in.
+* Filler Biome Block Tag (&quot;fill&quot;): Check if entity is on the &quot;filler block&quot; of the biome it is standing in.
+
+==== Misc. Changes ====
+* Allow toggling Spawn logging independent of debug logging. Debug logging still functions as master switch.
+
+# Just Another Spawner v0.6
+UPDATE: Just Another Spawner v0.6.0 (1.4.7/1.5+)
+* Can see sky check was tweaked to check if higher than highest non-opaque block.
+* Two new tags: minSpawnHeight, and maxSpawnHeight. Function as their names imply, identical to the light tag with the exception that min and max are their own tags.
+* Chainable Tags. These are tags that are parsed with either an AND or OR status. Chainable tags are block, light, sky, minSpawnHeight, and maxSpawnHeight. Tags are formatted identically as before, except they can be prefixed by | or &amp; to set their behaviour. Previous versions parsed all tags as OR and this is still the default behaviour.
+
+On Chainable Tags. This is the most exciting feature of the update. The importance is best illustrated with an example.
+Tag: {!spawn:sky:block,12}
+What this means: Don&#39;t Spawn this entity unless it can see sky OR it is on a sand block. So this will spawn on the surface anywhere (such as plains), and anywhere there is sand (such as deserts, possibly underground if sand is there).
+
+As mentioned previously, the default behaviour for chainable tags is to OR them. The above is equivalent to {!spawn:sky:|block,12}. Note how the &#39;:&#39; is still required even if &#39;|&#39; or &#39;&amp;&#39; are present. If we change the tag to an &#39;&amp;&#39; the restrictions are only activated if both restrictions are valid.
+
+Tag: {!spawn:sky:&block,12}
+What this means: Don&#39;t Spawn this entity unless it can see sky AND it is on a sand block. So this entity will only spawn on the surface with sand. (Such as surface of deserts).
+
+Chainable tags are parsed left to right and can be interrupted with non-chainable tags at will.
+Tag: {!spawn:sky:cap,10:&amp;block,12}
+What this means: Nothing has changed, sky and &amp;block are parsed as above. Except the entity also has an entity cap of 10.
+
+Chainable tags may also be inserted multiple times for complex effects.
+Tag: {!spawn:sky:&amp;block,2:block,87}
+What this means: The above entity has two valid cases it will spawn. First, if it is on sand and can see sky. The Second is if it on netherack.
+
+# Just Another Spawner v0.5
+UPDATE 24/04/2013:
+* Fix crash caused by null spawnlists
+* Fix debug mode crashing due to improperly formatted messages
+* Vanilla Spawnlists are now cleared (if enabled) at end of post-initialization and on world start. Should catch most everything.
+
+UPDATE 17/04/2013: JASv0.5.0 Changelog
+* Add MinDespawnAge as global paramaters with despawn property tag &quot;despawnAge&quot;
+* Add MaxDespawnDist (for instant despawn) as global paramaters with despawn property tag &quot;maxSpawnRange&quot;
+* Entity extended counting is now done at the pack level
+* Fix Monster Spawn Lists triggering during peaceful
+* Entity Specific Caps: Relevent Wiki
+
+# Just Another Spawner v0.3
+UPDATE 11/04/2013: JAS v0.3.0 Changelog
+* Spawnlist entries generated independently of shouldSpawn toggle. Still won&#39;t be added to spawnList if false.
+* Twilight Forest Structure Support Added
+* Add Config options to disable doMobSpawning gamerule on server start. False by default.
+* Add Config options to empty vanilla spawnLists on server start. False by default.
+* LivingHandler Format Change. Adds many additional settings for Spawning and Despoawning conditions. See: Wiki Page
+
+# Just Another Spawner v0.2
+UPDATE 07/04/2013: JAS v0.2.0
+* Structure spawning is now supported for vanilla structures; Swamp - Witch, Nether - NetherFortress.
+* Additional options are present for users to add Structure Spawns to Mineshafts and Strongholds.
+* Fixed bug where setting UseModLocationCheck to false did nothing
