@@ -1,6 +1,6 @@
 Be sure to check the [[Changelog]].
-* [Most Recent 1.6 - v13.0](http://adf.ly/SNspD)
-* [Most Recent 1.5 - v13.0](http://adf.ly/LwJ2A)
+* [Most Recent 1.6   - v13.0](http://adf.ly/SNspD)
+* [Most Recent 1.5   - v13.0](http://adf.ly/LwJ2A)
 * [Most Recent 1.4.7 - v0.9.4](http://adf.ly/LwJ6M)
 * [Archive](http://adf.ly/Lximw)
 
