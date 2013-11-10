@@ -9,6 +9,10 @@
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
 # Just Another Spawner v0.13
+
+UPDATE 10/11/2013: Just Another Spawner v0.13.1
+* Fix issue with Custom Entity Categories not saving 
+
 UPDATE 03/11/2013: JustAnotherSpawnv0.13.0
 
 **Biome Caps**
