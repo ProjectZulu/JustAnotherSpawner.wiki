@@ -9,6 +9,8 @@
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
 # Just Another Spawner v0.13
+UPDATE 14/11/2013: Just Another Spawner v0.13.2
+* Extend BiomeTag functionality to allow BiomeAttributes or BiomeGroups by prefixing with A| or G| repsectively.
 
 UPDATE 10/11/2013: Just Another Spawner v0.13.1
 * Fix issue with Custom Entity Categories not saving 
