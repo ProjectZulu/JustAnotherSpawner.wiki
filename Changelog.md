@@ -9,6 +9,9 @@
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
 # Just Another Spawner v0.13
+UPDATE 19/11/2013: Just Another Spawner v0.13.3
+* Fix biomegroups not sorting groups with operators properly.
+
 UPDATE 14/11/2013: Just Another Spawner v0.13.2
 * Extend BiomeTag functionality to allow BiomeAttributes or BiomeGroups by prefixing with A| or G| repsectively.
 
