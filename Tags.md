@@ -21,7 +21,7 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 |Tags              |  Living Handler  |
 |:----------------:|------------------|
 |Parent Tags       | spawn, despawn
-|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, entityCap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
+|Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, cap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
 |Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, dimension, random
 
 ### Spawn List Entry
@@ -90,7 +90,7 @@ light         |`[&]``[!]` | Checks the current light level. Light is minecraft v
               |           | `:light,minLightLevel,maxLightLevel`
 torchLight    |`[&]``[!]` | Checks the current light level ignoring time of day. Light is minecraft varies from 0 to 15.
               |           | `:torchLight,minLightLevel,maxLightLevel`
-entityCap     |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
+cap           |           | Restricts the maximum number of the entity that can exist. Zero is interpreted as no cap.
               |           | `:entitycap,maxNumber`
 spawnRange    |           | Marks the minimum distance an entity will be eligible for despawning. Entities within minimum will never despawn.
               |           | `:spawnRange,range`
