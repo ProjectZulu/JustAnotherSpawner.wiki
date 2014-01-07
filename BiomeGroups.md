@@ -15,7 +15,9 @@ Each mapping must be unique. In the event of a conflict (most commonly beach or 
 
 <a name="biomegroup"></a>
 # Biome Groups
-Every time a new Biome Mapping is created, a corresponding biome group is created. Thus a BiomeGroup "Forest" will be created for the biome "Forest" containing the Biome "Forest" as its biome list. Deleting a mapping and allowing it to regenerate will cause that particular biome group to be regenerated, if it is absent.
+Biome Groups are, in their simplest form, simply a list of biomes used to spawn entities. Specifying each biome specifically can be tedious, so BiomeGroups can be specified using a combination of BiomeMappings, AttributeGroups, and other BiomeGroups. Note that when specifying AttributeGroup or BiomeGroup names as part of the list of biomes they will need to be prefixed by an A| or B| respectively. BiomeMappings, AttributeGroups, and BiomeGroups are allowed to have the same name.
+
+By default a new BiomeGroup is generated every time a new BiomeMapping is added. The BiomeGroup will have the same name as the mapping and the only biome in its list will that mapping. Consider if a new biome called 'Forest' is added. The mapping may by default be 'net.minecraft.Forest=Forest'. Auto-magically, a BiomeGroup called 'Forest' will be created. Its biomelist will contain the biomemapping 'Forest'. Deleting a mapping and allowing it to regenerate will cause that particular biome group to be regenerated, if it is absent.
 
 To determine the biomes that are applicable for a biome a string is parsed for each group. These can be biomemappings or attribute names or biome groups seperated by commas. Attribute group names must be prexied by `A|` to be parsed apprriately. Biome group names must be prexied by `G|` to be parsed apprriately. 
 
