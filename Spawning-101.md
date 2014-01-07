@@ -2,7 +2,7 @@
 
 "Spawning refers to players and mobs being created and placed in the game world." - Minecraft Forum Wiki
 
-When talking about spawning, we need to be clear what spawning we are talking about. Spawning can refer to a wide variety of vanilla activity i.e. spawn eggs, item drops, slime's splitting, etc. What we refer to as the spawn system is that part of Minecraft that spawns entities without interaction; not through blocks, items, players, or other entities.
+When talking about spawning, we need to be clear what spawning we are talking about. Spawning can refer to a wide variety of vanilla activity i.e. spawn eggs, item drops, slimes splitting, etc. What we refer to as the spawn system is that part of Minecraft that spawns entities without interaction; not through blocks, items, players, or other entities.
 
 The spawning system has two modes: Passive spawning and Chunk Spawning. Passive spawning occurs every so many ticks; this is what is responsible for the majority of spawning in Minecraft. For example, this is responsible for spawning zombies at night or bats underground. Chunk spawning is only done when the first time a chunk is generated.
 
@@ -28,7 +28,7 @@ Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] |
 Monster      | 70          | 20 Ticks per Second        |
 Creature     | 10          | Every 400 Ticks            |
 Ambient      | 15          | 20 Ticks per Second        |
-waterCreatrue| 5           | ?                          |
+waterCreature| 5           | ?                          |
 
 <a name="passive"></a>
 ## Passive Spawning
