@@ -8,6 +8,7 @@
 * [[v0.3 | Changelog#just-another-spawner-v03]]
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
+# Minecraft Version Support
 * Minecraft 1.6 is supported from v0.9.4
 * Minecraft 1.5 was supported from v0.1.0 to v0.13.3
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
