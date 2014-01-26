@@ -8,6 +8,10 @@
 * [[v0.3 | Changelog#just-another-spawner-v03]]
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
+* Minecraft 1.6 is supported from v0.9.4
+* Minecraft 1.5 was supported from v0.1.0 to v0.13.3
+* Minecraft 1.4 was supported from v0.1.0 to v0.9.4
+
 # Just Another Spawner v0.13
 UPDATE 01/26/2014: Just Another Spawner v0.13.4
 * Added errorhandling to generating Fml->Jas name mappings. Conflicting mappigns will not be added, but are documented with either A or B depending on if it occurs during reading config or generating entries not in the config. 
