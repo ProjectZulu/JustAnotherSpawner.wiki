@@ -9,7 +9,7 @@
 * [[v0.2 | Changelog#just-another-spawner-v02]]
 
 # Just Another Spawner v0.13
-UPDATE 01/26/2014: Just Another Spawner v0.13.3
+UPDATE 01/26/2014: Just Another Spawner v0.13.4
 * Added errorhandling to generating Fml->Jas name mappings. Conflicting mappigns will not be added, but are documented with either A or B depending on if it occurs during reading config or generating entries not in the config. 
 
   * A: 'Duplicate entity class detected. Ignoring FML,JasName pair [{FmlName},{JasName}] for class, class {JavaClass}' or
