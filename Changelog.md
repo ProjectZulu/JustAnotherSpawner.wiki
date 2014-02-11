@@ -14,6 +14,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.13
+UPDATE 02/11/2014: Just Another Spawner v0.13.5
+* Fix off by one error when selecting entities to spawn. Essentially, the first entity on a spawnlist was receiving +1 to spawn weight while the last entity was receiving -1.
+
 UPDATE 01/26/2014: Just Another Spawner v0.13.4
 * Added errorhandling to generating Fml->Jas name mappings. Conflicting mappigns will not be added, but are documented with either A or B depending on if it occurs during reading config or generating entries not in the config. 
 
