@@ -1,4 +1,4 @@
-_This is wiki is for the community, and as such is editable by the community. Feel free to contribute._
+_This wiki is for the community, and as such is editable by the community. Feel free to contribute._
 
 _The wiki is for the most part updated to be v0.12.0 compatible. If you notice anything amiss, please correct it._
 
