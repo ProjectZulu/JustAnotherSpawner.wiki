@@ -13,6 +13,28 @@
 * Minecraft 1.5 was supported from v0.1.0 to v0.13.3
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
+# Just Another Spawner v0.14
+UPDATE 04/12/2014: Just Another Spawner v0.14.1
+
+**Major Changes**
+* Ported to 1.7
+* TF compatability split into seperate module, JustAnotherSpawnerCompatability Addon (JASCA).
+* Configuration files ported to JSON. This means saving and reading are completely decoupled. That combines with each file containing a version number should allow any future changes to be backwards compatible: no more config breakings.
+
+**Notable config changes**
+* Blacklist were moved to its own file at /JustAnotherSpawner/BiomeBlacklist.cfg
+* Logging settings were moved to its own file at /JustAnotherSpawner/LoggingProperties.cfg
+* SaveConfigGson.cfg now used a DefaultProfile to set all worlds. A world specific configuration may be created by adding the world name under worldprofiles but it is not created automatically. This should save space and be easier to use with multiple worlds.
+* ModEntitySettings folder was split into two: EntityHandlers and SpawnListEntries containing their namesakes.
+* Tags are no longer appened to "Type-Enabled": "MONSTER-true" in the "MONSTER-true{spawn}" fashion. They are added as a seperate element "Type-Enabled": "MONSTER-true", "Tags": "{spawn}". If the tag is empty "Tags": "" the serializer will be omitted, saving space. This is also true for spawn list entries.
+* As part of Read-Write decoupling the CFGs are rewritten on each run. Iinvalid entries that cannot be read will - generally - not be written: effectively being deleted. This has the advantage/disadvantage of removing entries to mods that are no longer present. Setting files to Read-Only should prevent this if desired.
+* Blacklist were moved to its own file at /JustAnotherSpawner/BiomeBlacklist.cfg
+* Logging settings were moved to its own file at /JustAnotherSpawner/LoggingProperties.cfg
+* SaveConfigGson.cfg now used a DefaultProfile to set all worlds. A world specific configuration may be created by adding the world name under worldprofiles but it is not created automatically. This should save space and be easier to use with multiple worlds.
+* ModEntitySettings folder was split into two: EntityHandlers and SpawnListEntries containing their namesakes.
+* Tags are no longer appened to "Type-Enabled": "MONSTER-true" in the "MONSTER-true{spawn}" fashion. They are added as a seperate element "Type-Enabled": "MONSTER-true", "Tags": "{spawn}". If the tag is empty "Tags": "" the serializer will be omitted, saving space. This is also true for spawn list entries.
+* As part of Read-Write decoupling the CFGs are rewritten on each run. Iinvalid entries that cannot be read will - generally - not be written: effectively being deleted. This has the advantage/disadvantage of removing entries to mods that are no longer present. Setting files to Read-Only should prevent this if desired.
+
 # Just Another Spawner v0.13
 UPDATE 03/19/2014: Just Another Spawner v0.13.6
 * Fix Water Creature Type issue not properly building the correct spawn medium
