@@ -15,6 +15,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 04/14/2014: Just Another Spawner v0.14.3
+* Only Cancel chunkspawning for non-blacklisted biomes. Also, create a toggle in global properties.
+
 UPDATE 04/13/2014: Just Another Spawner v0.14.2
 * PopulateChunkEvent.Populate event should set result not be cancelled
 
