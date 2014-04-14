@@ -15,6 +15,11 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 04/14/2014: Just Another Spawner v0.14.4
+* Fix livingroup parsing issue with multiple entity modids
+* Fix saveworld error trying to delete already deleted files
+* Attempt to handle null biome names
+
 UPDATE 04/14/2014: Just Another Spawner v0.14.3
 * Only Cancel chunkspawning for non-blacklisted biomes. Also, create a toggle in global properties.
 
