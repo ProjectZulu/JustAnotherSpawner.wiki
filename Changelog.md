@@ -15,6 +15,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 04/15/2014: Just Another Spawner v0.14.5
+* Use isNormalCube() and not isBlockNormalCube() as one is randomly client side only for no raisin.
+
 UPDATE 04/14/2014: Just Another Spawner v0.14.4
 * Fix livingroup parsing issue with multiple entity modids
 * Fix saveworld error trying to delete already deleted files
