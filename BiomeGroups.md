@@ -23,6 +23,8 @@ To determine the biomes that are applicable for a biome a string is parsed for e
 
 There are three valid operators which can be used to alter how the groups are combines: Addition ('+'), Subtraction ('-'), and Intersection('&'). If no operator is present addition is assumed. Addition and Subtraction are obvious. Intersection is the common elements contained in both sets being evaluated (See http://en.wikipedia.org/wiki/Intersection_%28set_theory%29). It should be noted that biomes cannot "go negative", but it is not an error to try: attempting to remove a biome not in the list simply has no effect and will not throw an error.
 
+A simple example of an edited BiomeGroup.cfg file for 1.7.2 can be found [here](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
+
 ### Config Generation
 Biome groups are generated under the biomegroups.biomelists category. Default generation only occurs when the biomegroups.attributebiomelists is empty or absent. Individual groups will also be generated when new mappings are created.
 
