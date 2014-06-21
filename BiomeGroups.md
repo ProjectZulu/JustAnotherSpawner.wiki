@@ -21,12 +21,12 @@ By default a new BiomeGroup is generated every time a new BiomeMapping is added.
 
 To determine the biomes that are applicable for a biome a string is parsed for each group. These can be biomemappings or attribute names or biome groups seperated by commas. Attribute group names must be prexied by `A|` to be parsed apprriately. Biome group names must be prexied by `G|` to be parsed apprriately. 
 
-There are three valid operators which can be used to alter how the groups are combines: Addition ('+'), Subtraction ('-'), and Intersection('&'). If no operator is present addition is assumed. Addition and Subtraction are obvious. Intersection is the common elements contained in both sets being evaluated (See http://en.wikipedia.org/wiki/Intersection_%28set_theory%29). It should be noted that biomes cannot "go negative", but it is not an error to try: attempting to remove a biome not in the list simply has no effect and will not throw an error.
+There are three valid operators which can be used to alter how the groups are combined: Addition ('+'), Subtraction ('-'), and Intersection('&'). If no operator is present, addition is assumed. Addition and Subtraction are obvious. Intersection is the common elements contained in both sets being evaluated (See http://en.wikipedia.org/wiki/Intersection_%28set_theory%29). It should be noted that biomes cannot "go negative", but it is not an error to try: attempting to remove a biome not in the list simply has no effect and will not throw an error.
 
 A simple example of an edited BiomeGroup.cfg file for 1.7.2 can be found [here](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
 
 ### Config Generation
-Biome groups are generated under the biomegroups.biomelists category. Default generation only occurs when the biomegroups.attributebiomelists is empty or absent. Individual groups will also be generated when new mappings are created.
+Biome groups are generated under the biomegroups.biomelists category. Default generation only occurs when the biomegroups.attributebiomelists is empty or absent. Individual groups will also be generated when new mappings are created. That is to say that every time a new biome is added, a new biome group will also be added that contains that biome only. 
 
 ### SpawnListEntries
 Each biome group appears in the entity cfgs allowing for entities to be added. This combination of biomegroup and entity is referred to as a spawnlistentry. The properties of the various spawnlistentries defines the spawning behaviour in the biome group biomes. SpawnListEntries for entities are done on a per biome group basis. To import default entity properties, a biome group will scan through each of its declared biomes and select the first entry of that entity it comes across. The order it scans is not guaranteed behavior.
