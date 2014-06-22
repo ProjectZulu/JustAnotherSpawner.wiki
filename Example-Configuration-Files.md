@@ -1,6 +1,6 @@
 Setting up configuration files for JAS can be time consuming and confusing for those who are new to the process. For many people, the first place they will want to start when setting up JAS is with BiomeGroups.cfg.  This is particularly true if using a mod that adds many biomes. Editing your BiomeGroups.cfg will allow you to group biomes together, drastically reducing the number of entries in each of your SpawnListEntries configuration files. 
 
-An example of an edited configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups" 
+An example of an edited configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
 # BiomeGroups.cfg
 
 ### For Just Another Spawner 0.14.5 for Minecraft 1.7.2
@@ -557,7 +557,6 @@ Further example configuration files can be found [here](https://www.dropbox.com/
           "Flower Forest",
           "Mega Spruce Taiga",
           "Mesa Plateau F M",
-          "Magical Forest",
           "Twilight Lake",
           "Twilight Forest",
           "Dense Twilight Forest",
@@ -592,10 +591,11 @@ Further example configuration files can be found [here](https://www.dropbox.com/
       },
       "HILLS": {
         "contents": [
-          "Canyon",
-          "Canyon Ravine",
-          "Glacier",
-          "Highland"
+          "Extreme Hills",
+          "Extreme Hills Edge",
+          "Highland",
+          "Sacred Springs",
+          "Highlands"
         ]
       },
       "JUNGLE": {
@@ -624,16 +624,11 @@ Further example configuration files can be found [here](https://www.dropbox.com/
       },
       "MOUNTAIN": {
         "contents": [
-          "Extreme Hills",
-          "Extreme Hills Edge",
           "Alps",
           "Alps Forest",
           "Canyon",
           "Crag",
-          "Highland",
-          "Mountain",
-          "Sacred Springs",
-          "Highlands"
+          "Mountain"
         ]
       },
       "MUSHROOM": {
@@ -643,6 +638,16 @@ Further example configuration files can be found [here](https://www.dropbox.com/
           "Fungi Forest",
           "Mushroom Forest",
           "Deep Mushroom Forest"
+        ]
+      },
+      "NETHER": {
+        "contents": [
+          "Hell",
+          "Boneyard",
+          "Corrupted Sands",
+          "Phantasmagoric Inferno",
+          "Undergarden",
+          "Visceral Heap"
         ]
       },
       "PLAINS": {
@@ -662,8 +667,6 @@ Further example configuration files can be found [here](https://www.dropbox.com/
           "Thicket",
           "JungleEdge",
           "Origin Valley",
-          "Lush River",
-          "Dry River",
           "Sunflower Plains",
           "Tundra",
           "Twilight Clearing",
