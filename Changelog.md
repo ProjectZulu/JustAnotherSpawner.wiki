@@ -16,6 +16,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 04/15/2014: Just Another Spawner v0.14.7
+* Fix ChunkSpawnChance being read as an integer.
+
 UPDATE 04/15/2014: Just Another Spawner v0.14.6
 * Fixed a bug where newly deleted spawnlistentry files did not populate as added or re-populate themselves when removed entirely
 * Files with invalid JSON now also print the file name and path to the log along with the exception.
