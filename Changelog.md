@@ -16,6 +16,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 08/30/2014: Just Another Spawner v0.14.9
+* Fix issue with SpawnRange tag crash caused to accessing objects before construction
+
 UPDATE 08/29/2014: Just Another Spawner v0.14.8
 * Fix issue with CommandCanSpawnHere using FML instead of JAS mapping.
 
