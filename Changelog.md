@@ -16,6 +16,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 09/04/2014: Just Another Spawner v0.14.11
+*  EmptyVanillaSpawnlists also clears nether structure spawnlist
+
 UPDATE 08/31/2014: Just Another Spawner v0.14.10
 *  Fix issue with spawnrange and despawnage not being called properly
 
