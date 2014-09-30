@@ -56,9 +56,9 @@ Chainable tags are parsed left to right, irrespective of the any non-chainable t
 |:--:|-------------------------------|----------------|
 |1   |{!spawn:sky:block,12}          | Don't Spawn this entity unless it can see sky OR it is on a sand block. So this will spawn on the surface anywhere (such as plains), and anywhere there is sand (such as deserts, possibly underground if sand is there)
 |2   |{!spawn:sky:&block,12}         | Don't Spawn this entity unless it can see sky AND it is on a sand block. So this will spawn on the surface anywhere (such as plains) ONLY IF there is also sand (such as deserts)
-|2   |{!spawn:sky:|block,12}         | Equivalent to 2
-|3   |{!spawn:sky:cap,10:&block,12}  | Equivalent to 2 but with entity cap of 10.
-|4   |{!spawn:sky:&block,2:block,87} | This entity has two valid cases it will spawn. First, if it is on sand and can see sky. The Second is if it on netherack.
+|3   |{spawn:sky:light,7,15}         | The entity will spawn UNLESS it can see sky or the light level is above 7
+|4   |{!spawn:sky:cap,10:&block,12}  | Equivalent to 2 but with entity cap of 10.
+|5   |{!spawn:sky:&block,2:block,87} | This entity has two valid cases it will spawn. First, if it is on sand and can see sky. The Second is if it on netherack.
 
 ## Property Tags
 Property tag formats and descriptions. Chaninable tags are appended with a `[&]` and invertible with a `[!]`.
