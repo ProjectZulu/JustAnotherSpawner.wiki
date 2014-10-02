@@ -1,9 +1,10 @@
+Note: updated configurations for Just Another Spawner 0.14.12 for Minecraft 1.7.10 can be found [here](https://www.dropbox.com/sh/5k46qdra3m2w9gl/AADSt7ljbvY5widte8kmBiENa?dl=0). 
+
 Setting up configuration files for JAS can be time consuming and confusing for those who are new to the process. For many people, the first place they will want to start when setting up JAS is with BiomeGroups.cfg.  This is particularly true if using a mod that adds many biomes. Editing your BiomeGroups.cfg will allow you to group biomes together, drastically reducing the number of entries in each of your SpawnListEntries configuration files. 
 
 An example of an edited configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
-# BiomeGroups.cfg
 
-Note: updated configurations for Just Another Spawner 0.14.12 for Minecraft 1.7.10 can be found [here](https://www.dropbox.com/sh/5k46qdra3m2w9gl/AADSt7ljbvY5widte8kmBiENa?dl=0).
+# BiomeGroups.cfg
 
 ### For Just Another Spawner 0.14.5 for Minecraft 1.7.2
 
