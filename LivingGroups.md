@@ -8,7 +8,7 @@ Living Groups are, by definition, simply a list of entities. The user is allowed
 * [Attribute Groups](#group)
 
 <a name="rules"></a>
-## Begginer Composition Guidelines
+## Beginner Composition Guidelines
 
 There are two guidelines
 
