@@ -1,8 +1,24 @@
-Note: updated configurations for Just Another Spawner 0.14.12 for Minecraft 1.7.10 can be found [here](https://www.dropbox.com/sh/5k46qdra3m2w9gl/AADSt7ljbvY5widte8kmBiENa?dl=0). 
-
 Setting up configuration files for JAS can be time consuming and confusing for those who are new to the process. For many people, the first place they will want to start when setting up JAS is with BiomeGroups.cfg.  This is particularly true if using a mod that adds many biomes. Editing your BiomeGroups.cfg will allow you to group biomes together, drastically reducing the number of entries in each of your SpawnListEntries configuration files. 
 
-An example of an edited configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
+### Config file Downloads
+
+Examples of working, edited configuration files have been provided by the community to help make it easier to set up your spawns. You may wish to study the configs for a visual example of how to set up your own JAS configuration, or you may just want to replace your own JustAnotherSpawner config folder entirely with these. 
+
+[Dulciphi's](https://www.dropbox.com/s/uyag0m7kvyg7yy1/1.7.10%20new.zip?dl=0) -for Just Another Spawner 0.14.12 for Minecraft 1.7.10. Featuring BoP, Highlands, TwilightForest, Thaumcraft, ProjectZulu, MoCreatures, Animals+, Lycanites mobs and others. With a very reduced list of BiomeGroups divided very roughly along natural habitat lines. 
+
+[Corvias' configs](https://dl.dropboxusercontent.com/u/71268652/Corvias-JAS-Configs-v.3.zip) -for Just Another Spawner 0.14.12 for Minecraft 1.7.10. Configs for MoCreatures, Twilight Forest, Thaumacraft, and of course, vanilla. Couple other mods, too.
+* Fixes spawning of squids and water mobs from MoC. Vanilla squids heavily nerfed. They no longer appear EVERYWHERE.
+* TF mobs only show up in the TF dimension (with the exception of penguins. I wanted penguins in my overworld glaciers. And a couple squirrels here and there, too.)
+* Vanilla and BoP Biomes grouped into temperature/humidity groups with a few "special" categories (Thaumacraft Taint, Nether, End, etc).
+* MoC mobs appear roughly in the places you would expect to see them in the real world. Sorta.
+* These configs come with no promise of quality or support. Use them at your own risk, edit them as you see fit, distribute them while crediting me (I don't know who'd want to, though. They aren't that good)
+* Hopefully they'll save someone a weekend or two.
+
+[Dulciphi's old configs](https://www.dropbox.com/sh/8bk8at9vtrxn5so/AAAMFRXn3TsVxhKuh35iVTe-a)-for JAS 1.7.2. Should be roughly similar to the 1.7.10 version.
+
+If you would like to contribute your edited configs please do so on [JAS's MCForums topic](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14). All contributions are welcomed and appreciated by the community.
+ 
+An example of an edited BiomeGroups configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
 
 # BiomeGroups.cfg
 
@@ -13,8 +29,6 @@ An example of an edited configuration file is included below. Note that in this 
 * Twilight Forest
 * Thaumcraft
 * and others
-
-Further example configuration files can be found [here](https://www.dropbox.com/sh/8bk8at9vtrxn5so/AAAMFRXn3TsVxhKuh35iVTe-a)
 
 ```
 {
