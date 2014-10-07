@@ -18,7 +18,8 @@ Examples of working, edited configuration files have been provided by the commun
 
 If you would like to contribute your edited configs please do so on [JAS's MCForums topic](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14). All contributions are welcomed and appreciated by the community.
  
-An example of an edited BiomeGroups configuration file is included below. Note that in this example, the section that has been edited is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
+
+For those who prefer to edit their own configs, an example of an edited BiomeGroups configuration file is included below. Note that the section to edit is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
 
 # BiomeGroups.cfg
 
