@@ -152,9 +152,7 @@ isTameable    |`[&]``[!]` | Checks if entity is tameable
 location      |`[&]``[!]` | Evalutes if spawn location is within target bound.
               |           | `:location,targetX,targetY,targetZ,varX,varY,varZ`
               |           | Note that the range in along a coordinate specifiecd by a target and variance is from (min = targetX - varX -to-> max = targetX + varX)
-dim           |`[&]``[!]` | Evaluates if the current dimensionID matched the one provided. Works slightly
-              |           | differently to other tags. If you want pigzombies to spawn only in the nether,
-              |           | you would need {spawn:dim,-1}
+dim           |`[&]``[!]` | Evaluates if the current dimensionID matched the one provided. Overworld=0, Nether=-1, End=1
               |           | `:dim,interger_of_desired_dimensionID`
 random        |`[&]``[!]` | Restricts when (random number + offset) <= maxValue
               |           | `:random,range,offset,maxvalue `
