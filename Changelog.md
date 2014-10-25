@@ -16,6 +16,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.14
+UPDATE 10/25/2014: Just Another Spawner v0.14.13
+*  'Fix' issue with entities that use client side classes. They will ('should') now print an error log when detected.
+
 UPDATE 09/18/2014: Just Another Spawner v0.14.12
 *  Fix issue with canspawnhere never finding matching entities in Structures
 
