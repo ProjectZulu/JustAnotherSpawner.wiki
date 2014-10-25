@@ -1,10 +1,7 @@
 * [[v0.15 | Beta#just-another-spawner-v015dev1]]
 
 # Just Another Spawner v0.15.DEV1
-UPDATE 09/18/2014: Just Another Spawner v0.14.12
-*  Fix issue with canspawnhere never finding matching entities in Structures
-
-
+UPDATE 09/06/2014: Just Another Spawner v0.15.DEV1
 This is a development version and is subject to change. Feedback/Testing Appreciated.
 Download: https://www.dropbox.com/sh/5rhhkmqkaq6bzc1/AAABN_2c49E09N3TxJeTZV5Ga?dl=0
 
