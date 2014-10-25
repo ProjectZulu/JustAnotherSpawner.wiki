@@ -1,4 +1,4 @@
-* [[v0.14 | Changelog#just-another-spawner-v0.15.DEV1]]
+* [[v0.15 | Beta#just-another-spawner-v015dev1]]
 
 # Just Another Spawner v0.15.DEV1
 UPDATE 09/18/2014: Just Another Spawner v0.14.12
