@@ -18,12 +18,13 @@
 
 # Just Another Spawner v0.15
 UPDATE 12/03/2014: Just Another Spawner v0.15.2
-Fix issue where despawn field for saving was reading from the spawn expression field. 
+* Fix issue where despawn field for saving was reading from the spawn expression field. 
 
 UPDATE 12/03/2014: Just Another Spawner v0.15.1
 * Fix issue where converter was not convtering maxspawnheigtht and minspawnheight tags properly
 
 UPDATE 12/02/2014: Just Another Spawner v0.15.0
+
 This versions significantly changes the format of multiple configuration files. All compatible changes are automatically converted. Only two previous features are however no longer supported. First, blockRange no longer exists. The new block expression function has the ability to accept range. If you were using the blockRange tag you will need to manually adjust the imported block function withe appropriate range.
 Second, LivingHandlers absorbed the functionality of LivingGroups except for the ability to reference other biomegroups. Attributes will need to be used for this. If you had LivinGroups referencing other LivingGroups you will need to correct the imported LivingHandler contents.
 
