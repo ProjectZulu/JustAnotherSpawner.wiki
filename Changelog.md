@@ -17,6 +17,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.15
+UPDATE 12/03/2014: Just Another Spawner v0.15.2
+Fix issue where despawn field for saving was reading from the spawn expression field. 
+
 UPDATE 12/03/2014: Just Another Spawner v0.15.1
 * Fix issue where converter was not convtering maxspawnheigtht and minspawnheight tags properly
 
