@@ -30,6 +30,10 @@ UPDATE 12/05/2014: Just Another Spawner v0.16.DEV1
 ### CanSpawnHere Command
 * Command CanSpawnHere now reports the probability success / # of trials of an entity to spawn in a given location, if at all. Ommitted if 100%
 
+### Add 2 Time WorldAccessor tags
+* long wrld.totalTime() // Total time for the world
+* long wrld.timeofDay() // The current world time in ticks, ranging from 0 to 23999.
+
 # Just Another Spawner v0.15.DEV1
 UPDATE 09/06/2014: Just Another Spawner v0.15.DEV1
 This is a development version and is subject to change. Feedback/Testing Appreciated.
