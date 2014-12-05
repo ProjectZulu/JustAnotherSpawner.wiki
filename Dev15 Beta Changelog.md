@@ -10,7 +10,6 @@ UPDATE 12/05/2014: Just Another Spawner v0.16.DEV1
 * Add InstanctDespawn Tag. For compatability, only works if a despawn tag is present. Value key is "InstantDespawns Tags": add to livinghandler as you would despawn tags.
 
 ### Additional Commands
-
 #### Dimension Commands
 * Reports the current dimension the player is in that can be used with the dimension tag
 
@@ -18,16 +17,15 @@ UPDATE 12/05/2014: Just Another Spawner v0.16.DEV1
 * Add Command entitystats to calculate mean/median/mode for entity density and entity distance to player
 
 ## Minor Features
-
 ### Use AllowDespawn for despawn overriding
 * Switch from PersistenceRequired hackery to using AllowDespawn forge event.
-* Should provide better compatability, also allow entities to despawn normally once JAS is uninstalled or despawn tags are no longer used by user.
+* Should provide better compatability, notably allowing entities to despawn normally once JAS is uninstalled or despawn tags are no longer used by user.
 
 ### Duplicate Map Detection
 * Fix overly sensitive duplicate entity class / mappings detection. Should now no longer report false positives
 
 ### Better MVEL crash reports
-Prepend MVEL execution block error messages to better assist debugging
+* Prepend MVEL execution block error messages to better assist debugging
 
 ### CanSpawnHere Command
 * Command CanSpawnHere now reports the probability success / # of trials of an entity to spawn in a given location, if at all. Ommitted if 100%
