@@ -18,6 +18,10 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/07/2014: Just Another Spawner v0.16.1
+* Be more explicit defining Srings for Block, BlockFoot, Entities, and WriteNBT Tag conversion. Use ' instead of " to keep GSON happy and avoid clunky escaping (\").
+* Add Expression to MVEL crash reporting.
+
 UPDATE 12/06/2014: Just Another Spawner v0.16.0
 ## Major Features
 ### InstantDespawn Parent Tag
