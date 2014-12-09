@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/09/2014: Just Another Spawner v0.16.3
+* Fix issue with BiomeSpawnList entries regenerating when they are set to not spawn (i.e. weight == 0) due to new mapping detection detecting new entities when they were already present.
+
 UPDATE 12/09/2014: Just Another Spawner v0.16.2
 * Update working version of v0.16.1 that doesn't reset SpawnListEntry config files
 
