@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/12/2014: Just Another Spawner v0.16.4
+* Fix default Creature spawn conditions: were supposed to be || but we &&.
+
 UPDATE 12/09/2014: Just Another Spawner v0.16.3
 * Fix issue with BiomeSpawnList entries regenerating when they are set to not spawn (i.e. weight == 0) due to new mapping detection detecting new entities when they were already present.
 
