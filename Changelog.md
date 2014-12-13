@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/13/2014: Just Another Spawner v0.16.7
+* Fix issue with spawnlists not regenerating under all conditions
+
 UPDATE 12/13/2014: Just Another Spawner v0.16.6
 * Fix entity duplication logic as well as logging format
 * Fix shouldspawn log printing for adding to the invalid spawnlist
