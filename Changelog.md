@@ -24,7 +24,7 @@ UPDATE 12/13/2014: Just Another Spawner v0.16.6
 
 UPDATE 12/12/2014: Just Another Spawner v0.16.5
 * Fix bug where BiomeGroups were being built without proper Attribute Map
-* Add toggle to determine if SpawnListEntries with a weight of zero are removed. True by default. Global such that it can be toggled before spawnlistentries are generated.
+* Add toggle to determine if SpawnListEntries with a weight of zero are generated. True by default. Global such that it can be toggled before spawnlistentries are generated.
 
 UPDATE 12/12/2014: Just Another Spawner v0.16.4
 * Fix default Creature spawn conditions: were supposed to be || but we &&.
