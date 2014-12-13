@@ -18,6 +18,10 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/13/2014: Just Another Spawner v0.16.6
+* Fix entity duplication logic as well as logging format
+* Fix shouldspawn log printing for adding to the invalid spawnlist
+
 UPDATE 12/12/2014: Just Another Spawner v0.16.5
 * Fix bug where BiomeGroups were being built without proper Attribute Map
 * Add toggle to determine if SpawnListEntries with a weight of zero are removed. True by default. Global such that it can be toggled before spawnlistentries are generated.
