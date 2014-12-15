@@ -18,6 +18,12 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/14/2014: Just Another Spawner v0.16.8
+* Fix biome expression issue where A| B| were being backed by the wrong map.
+* Fix LivingHandler parsing issue where despawnrate value was assigned to entity cap. despawnAge and despawnRate are now correctly set.
+* Move CreatrueType max spawn check outside spawn loop. Should reduce unnecessary checks once caps are filled.
+* Add quickexit such that entities are not counted if there are no CreatureTypes ready to process it.
+
 UPDATE 12/13/2014: Just Another Spawner v0.16.7
 * Fix issue with spawnlists not regenerating under all conditions
 
