@@ -18,6 +18,12 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/16/2014: Just Another Spawner v0.16.9
+* Update MVEL2 to 2.2.2 Final
+* Enable MVEL default ASM optimizer now that integer bug in MVEL is fixed
+* Reinstate cap check both at beggining and during spawn. i.e. Fix runaway vanilla squid spawns do to check only at begining of spawn cycle.
+* Fix Monster and Ambient using && instead of || during spawn conditiosn. Will fix the raining Zombies and Creeper issue.
+ 
 UPDATE 12/14/2014: Just Another Spawner v0.16.8
 * Fix biome expression issue where A| B| were being backed by the wrong map.
 * Fix LivingHandler parsing issue where despawnrate value was assigned to entity cap. despawnAge and despawnRate are now correctly set.
