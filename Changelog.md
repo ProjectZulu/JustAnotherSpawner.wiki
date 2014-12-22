@@ -18,6 +18,10 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/21/2014: Just Another Spawner v0.16.10
+* Tweak reflection calls to improve performance
+* Fix issue with finding the correct player when using /jas killall with optional arguments
+
 UPDATE 12/16/2014: Just Another Spawner v0.16.9
 * Update MVEL2 to 2.2.2 Final
 * Enable MVEL default ASM optimizer now that integer bug in MVEL is fixed
