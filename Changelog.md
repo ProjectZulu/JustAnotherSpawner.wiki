@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/21/2014: Just Another Spawner v0.16.11
+* Export ImportedSpawnlist to "ImportedSpawnlists.cfg"
+
 UPDATE 12/21/2014: Just Another Spawner v0.16.10
 * Tweak reflection calls to improve performance
 * Fix issue with finding the correct player when using /jas killall with optional arguments
