@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 12/23/2014: Just Another Spawner v0.16.12
+* Optimize entity count to scale better with number of players
+
 UPDATE 12/21/2014: Just Another Spawner v0.16.11
 * Export ImportedSpawnlist to "ImportedSpawnlists.cfg"
 
