@@ -18,6 +18,10 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 01/05/2015: Just Another Spawner v0.16.13
+* Greatly increase spawn loop performance
+* Fix potential off-by-one error in Command CanSpawnHere due to rounding errors when converting position from double to int
+
 UPDATE 12/23/2014: Just Another Spawner v0.16.12
 * Optimize entity count to scale better with number of players
 
