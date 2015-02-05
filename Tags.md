@@ -6,7 +6,7 @@ The property tags should be read as a restriction of the parent tag. As an examp
 
 There are three JAS entries that accept tags; entity Categories (such as ambient or Monster), entity Living Handlers (such as Bat or Zombie), and spawn list entries(entity biome pairs).
 
-## Valid Tags For Version 1.7.2 versions of JAS and Earlier.
+## Valid Tags.
 Not all tags are valid for all combinations of category and parent tags. For example, entity categories do not accept the `{despawn}` tag. Also, while it accepts the `{spawn}` tag it does not accept `:cap` while living handler `{spawn}` would.
 
 ### Entity Category
@@ -20,7 +20,8 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 
 |Tags              |  Living Handler  |
 |:----------------:|------------------|
-|Parent Tags       | spawn, despawn
+|Parent Tags 1.7.2 Or Earlier       | spawn, despawn
+|Parent Tags 1.7.10 Or Later       | "Spawn Tags", "Despawn Tags"
 |Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, cap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
 |Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, dimension, random
 
