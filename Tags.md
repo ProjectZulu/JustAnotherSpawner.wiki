@@ -6,7 +6,7 @@ The property tags should be read as a restriction of the parent tag. As an examp
 
 There are three JAS entries that accept tags; entity Categories (such as ambient or Monster), entity Living Handlers (such as Bat or Zombie), and spawn list entries(entity biome pairs).
 
-## Valid Tags
+## Valid Tags For Version 1.7.2 versions of JAS and Earlier.
 Not all tags are valid for all combinations of category and parent tags. For example, entity categories do not accept the `{despawn}` tag. Also, while it accepts the `{spawn}` tag it does not accept `:cap` while living handler `{spawn}` would.
 
 ### Entity Category
