@@ -20,8 +20,7 @@ Not all tags are valid for all combinations of category and parent tags. For exa
 
 |Tags              |  Living Handler  |
 |:----------------:|------------------|
-|Parent Tags 1.7.2 Or Earlier       | spawn, despawn
-|Parent Tags 1.7.10 Or Later       | "Spawn Tag", "Despawn Tag", "Post Spawn Tag"
+|Parent Tags       | spawn, despawn
 |Spawn Tags        | light, block, blockRange, blockFoot, spawnRange, sky, cap, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, modspawn, origin, players, entities, dimension, random, writenbt
 |Despawn Tags      | light, block, blockFoot, blockRange, spawnRange, spawnRate, sky, despawnAge, maxSpawnRange, minSpawnHeight, maxSpawnHeight, liquid, opaque, normal, solidSide, difficulty, torchLight, ground, top, fill, origin, players, entities, dimension, random
 
