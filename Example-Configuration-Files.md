@@ -21,7 +21,8 @@ If you would like to contribute your edited configs please do so on [JAS's MCFor
 
 For those who prefer to edit their own configs, an example of an edited BiomeGroups configuration file is included below. 
 **Note that the section to edit is the section below "Biome Groups". Do not try to edit the Attribute Groups section. Changes to the Attribute Groups will be overwritten.
-In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA and WET group added but there are many ways of arranging biomes into groups.
+
+In the below example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.
 
 Spawnlist entries will, for the most part, not automatically update to reflect changes to the Biomes Groups section. For this reason, I start with the BiomeGroups.cfg. Once the BiomeGroups.cfg is edited and saved, I delete any existing Spawnlist Entries and load my world to let them regenerate. This results in far fewer Spawnlist Entries to edit.
 
