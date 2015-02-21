@@ -19,15 +19,20 @@ Examples of working, edited configuration files have been provided by the commun
 If you would like to contribute your edited configs please do so on [JAS's MCForums topic](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14). All contributions are welcomed and appreciated by the community.
  
 
-For those who prefer to edit their own configs, an example of an edited BiomeGroups configuration file is included below. Note that the section to edit is the section below "Biome Groups". In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA group added but there are many ways of arranging biomes into groups.  
+For those who prefer to edit their own configs, an example of an edited BiomeGroups configuration file is included below. 
+**Note that the section to edit is the section below "Biome Groups". Do not try to edit the Attribute Groups section. Changes to the Attribute Groups will be overwritten.
+In this example, groups have been roughly based off the Attribute Groups, with a SAVANNA and WET group added but there are many ways of arranging biomes into groups.
+
+Spawnlist entries will, for the most part, not automatically update to reflect changes to the Biomes Groups section. For this reason, I start with the BiomeGroups.cfg. Once the BiomeGroups.cfg is edited and saved, I delete any existing Spawnlist Entries and load my world to let them regenerate. This results in far fewer Spawnlist Entries to edit.
+
 
 # BiomeGroups.cfg
 
-### For Just Another Spawner 0.14.5 for Minecraft 1.7.2
+### For Just Another Spawner versions from 0.14.5 to 0.16.13
 
 **Featuring** 
 * Biomes O Plenty
-* Twilight Forest
+* Highlands
 * Thaumcraft
 * and others
 
@@ -836,8 +841,7 @@ For those who prefer to edit their own configs, an example of an edited BiomeGro
       "BEACH": {
         "contents": [
           "Beach",
-          "Stone Beach",
-          "Tropics"
+          "Stone Beach"
         ]
       },
       "COLD": {
@@ -1052,11 +1056,6 @@ For those who prefer to edit their own configs, an example of an edited BiomeGro
           "Coral Reef",
           "Kelp Forest",
           "Ocean Oil Field"
-        ]
-      },
-      "Oak Savanna": {
-        "contents": [
-          "Oak Savanna"
         ]
       },
       "PLAINS": {
