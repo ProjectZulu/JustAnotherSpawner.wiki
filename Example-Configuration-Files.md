@@ -958,11 +958,6 @@ For those who prefer to edit their own configs, an example of an edited BiomeGro
           "Highlands_Woodlands"
         ]
       },
-      "Highlands": {
-        "contents": [
-          "Highlands"
-        ]
-      },
       "ICE MOUNTAIN": {
         "contents": [
           "Ice Mountains",
