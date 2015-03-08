@@ -18,6 +18,11 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 03/07/2015: Just Another Spawner v0.16.14
+* Fix issue with writeNBT not parsing value arguments properly; resulting in NPE. Fix #109
+* Ensure entityPersistance Event is only processed ServerSide, should fix #107
+* Fix issue with not extracting the proper tags from the Optional class for SpawnListEntry PostSpawn Tags. Fixes #108 - com.google.common.base.Present cannot be cast to org.mvel2.compiler.ExecutableStatement
+
 UPDATE 01/05/2015: Just Another Spawner v0.16.13
 * Greatly increase spawn loop performance
 * Fix potential off-by-one error in Command CanSpawnHere due to rounding errors when converting position from double to int
