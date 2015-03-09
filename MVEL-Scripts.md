@@ -43,7 +43,12 @@ Access to the following fields are variables are provided and accessed in the fo
 * entity: The entity to be spawned (not always present but mostly i.e. during CreatureType spawning)
 
 #### Functions:
-Access to the following methods are provided and accessed in the form "Spawn Tag": "sky()". If a specific size array is marked with the form [N] where N is the number of values required. If unlimited it will say N. Typically 3 and that means X,Y,Z coords/range/offsets. If 2 it would mean min/max or X/Z (i.e. biomes which are same no matter Y).
+You can access the provided methods in the following form:
+>"Spawn Tag": "sky()"
+
+In this documentation a type name followed by square brackets marks an array of the length given by the character between the brackets. If this character is a specific integer number then the array must be of that length, if instead the character is an uppercase N, then the length of the array is unlimited.
+Typical values for arrays of fixed length are 3, meaning X,Y,Z coords/range/offsets, and 2, meaning min/max or X/Z (i.e. biomes which are same no matter Y).
+
 Common Functions:
 * boolean sky()
 * boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
