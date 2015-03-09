@@ -10,4 +10,5 @@
 * [[ Commands | Commands]]
 * [[ Biome Groupings | BiomeGroups]]
 * [[ Living Grouping | LivingGroups]]
+* [[ MVEL Scripts | MVEL Scripts]]
 * [[ Download]]
