@@ -40,7 +40,7 @@ There are several commands with the express purposes of providing information us
 |                  | `/jas locate <targetPlayer> <EntityName / Entity Tyep>`
 |                  | `/jas locate <EntityName / Entity Tyep> [1]`
 |                  | `/jas locate [1][2]`
-|entitypackage     | Sends message to player stating location of entities with the provided name or in the provided group. Displayed name is green if it can despawn, red if it cannot in its current state / location.
+|entitypackage     | Sends a message to the player stating the Java package that the Java class of the respective entity belongs to.
 |                  | `/jas entitypackage <EntityName>`
 
 [1]: Command sender is target player
