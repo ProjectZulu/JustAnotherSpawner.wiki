@@ -45,6 +45,8 @@ Common Elements
 
 Access to the following methods are provided and accessed in the form "Spawn Tag": "sky()". If a specific size array is marked with the form [N] where N is the number of values required. If unlimited it will say N. Typically 3 and that means X,Y,Z coords/range/offsets. If 2 it would mean min/max or X/Z (i.e. biomes which are same no matter Y).
 
+The methods listed below are in the form ReturnValue functionName(arg1Type argument1, arg2Type argument2, etc). Arguments are values provided by the user that must be of the stated type. It it used by placing the script with the functionName with the desired arguments in brackets seperated by commas. i.e. To check if 2 players are in range from 30 to 40 we would want to use the function int obj.playersInRange(int minRange, int maxRange) which in the script form would be `"obj.playersInRange(30,40)==2"`. 
+
 #### Variables
 Access to the following fields are variables are provided and accessed in the form "Spawn Tag": "posX > 200"
 * posX: X coordinate of the spawning location
