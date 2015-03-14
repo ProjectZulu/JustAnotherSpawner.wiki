@@ -32,6 +32,15 @@ Tags can be attached to [[CreatureType | JAS-Spawner]], LivingHandler, and Spawn
 
 `[***]`: Absent if empty
 
+### Examples
+
+| # | Example Tag             | Interpretation  |
+|:-:|------------------------:|----------------:|
+| 1 | "Spawn Tag": "true"     | Entity should spawn
+| 2 | "Spawn Tag": "false"    | Entity should not spawn
+| 3 | "Spawn Tag": "sky()"    | Entity should spawn unless it can see sky
+| 4 | "Spawn Tag": "!sky()"   | Entity should spawn unless it can see not sky
+
 ### MVEL Script Tags
 MVEL scripts are scripts based on Java syntax. See http://mvel.codehaus.org/Language+Guide+for+2.0 Guide for 2.0. Typically a script is composed of several of the functions listed below combined using && (AND) or || (OR). i.e. `solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})`.
 
