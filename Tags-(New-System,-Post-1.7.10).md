@@ -72,7 +72,7 @@ Access to the following fields are variables are provided and accessed in the fo
 * boolean biome(String biomeName, int[3] range, int[3] offset) // BiomeName can be G|group, A|attribute, or mapping.
 * boolean writenbt(String[] nbtOperations)
 
-#### Legacy Tags
+#### Legacy Tag Functions
 Plenty of old-style tag equivalents that are less useful now that expressions can be made on the users own
 * boolean lgcy.height(int minHeight, int maxHeight)
 * boolean lgcy.light(int minLight, int maxLight)
@@ -100,14 +100,14 @@ These do not return boolean values, but quantities of values at spawn location
 * int obj.countEntitiesInRange(String[N] searchNames, int minRange, int maxRange) // Number of players in sphere specfified by min/max range, searchName is FML name
 * int obj.countJASEntitiesInRange(String[N] searchNames, int minRange, int maxRange) // Number of players in sphere specfified by min/max range, searchName is JAS name
 
-### Utility
+#### Utility Functions
 Less useful tags used by other tags internally or by advanced users
 * boolean util.inRange(int current, int minRange, int maxRange) // Is the current value between the min and max
 * String util.material(Material material) // String name for the provided Material reference
 * int util.rand(int value) //random value between 0 and value-1
 * void util.log(String string) // Logs measage to FML log under [JAS] header. Is prepended with [TAG_LOG]
 
-#### World-Acc
+#### World-Acc Functions
 Access to certain function similar to native world functions modders have access to. Used to check arbitrary nearby blocks to spawn position.
 * int wrld.lightAt(int coordX, int coordY, int coordZ)
 * int wrld.torchlightAt(int coordX, int coordY, int coordZ)
@@ -121,7 +121,7 @@ Access to certain function similar to native world functions modders have access
 * boolean wrld.skyVisibleAt(int coordX, int coordY, int coordZ) // call to World.canBlockSeeSky(int coordX, int coordY, int coordZ)
 * int wrld.dimension() // Current Dimension, 0 == overworld
 
-#### Count-Acc
+#### Count-Acc Functions
 Access to the current entity count
 * int count.getLocalEntityTypeCount(String entityType) // Number of CreatureType in the current chunk
 * int count.getLocalEntityClassCount(String entityJasName) // Number of JAS mapping in the current chunk
