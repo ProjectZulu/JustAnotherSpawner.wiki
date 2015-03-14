@@ -27,7 +27,9 @@ Tags can be attached to [[CreatureType | JAS-Spawner]], LivingHandler, and Spawn
 |                  | "Post Spawn Tags"       | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
 
 `[*]`  : Note that writeNBT can be done during the Spawn Tag for MOST entities. MoCreatures entities were the reason this capability was added.
+
 `[**]` : LivingHandler and SpawnListEntry conditions are combined with either OR or AND depending on the value of the LivingHandler "Spawn Operand"
+
 `[***]`: Absent if empty
 
 ### MVEL Script Tags
