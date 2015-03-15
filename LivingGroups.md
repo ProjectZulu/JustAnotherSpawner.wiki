@@ -44,7 +44,7 @@ There are three valid operators which can be used to alter how the groups are co
 Living groups are generated under the livinggroups.livinggroups category. Default generation only occurs when the livinggroups.livinggroups is empty or absent. Individual groups will also be generated when new mappings are created.
 
 ### LivingHandler
-A Living Handler is created for each non-empty living group. See [[JAS-Spawner#livinghandler]]. The LivingGroup name is used when determining the modID when splitting up entity CFGs. See [[Configuration-Breakdown#entity-settings-vanillacfg--modidcfg]].
+A Living Handler is created for each non-empty living group. See [[JAS-Spawner#livinghandler]]. The LivingGroup name is used when determining the modID when splitting up entity CFGs.
 
 <a name="group"></a>
 ## Attribute Groups
