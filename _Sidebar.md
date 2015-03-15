@@ -9,5 +9,4 @@
 * [[ Tags (Old System, Before 1.7.10) | Tags (Old System, Before 1.7.10)]]
 * [[ Tags (New System, Post 1.7.10) | Tags (New System, Post 1.7.10)]]
 * [[ Commands | Commands]]
-* [[ MVEL Scripts | MVEL Scripts]]
 * [[ Download]]
