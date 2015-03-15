@@ -1,5 +1,6 @@
 ## Important Pages
 * [[ Main Page | Home]]
+* [[ Frequently Asked Questions | FAQ]]
 * [[ Introduction to Spawning | Spawning 101]]
 * [[ The JAS Spawner | JAS Spawner]]
 * [[ Biome Groupings | BiomeGroups]]
