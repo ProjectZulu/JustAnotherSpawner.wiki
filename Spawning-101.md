@@ -1,4 +1,6 @@
-`This page is a WIP.`
+```
+This article outlines the basic spawn principles users should be aware of including EntityTypes, Passive & Chunk Spawning, despawning, and persistence. For JAs specific objects to be make changes see [[the page on the JAS spawner | JAS-Spawner]].
+```
 
 "Spawning refers to players and mobs being created and placed in the game world." - Minecraft Forum Wiki
 
@@ -13,32 +15,54 @@ The spawning system works by creating a list in each biome for every spawn categ
 * [Despawning](#despawning)
 
 <a name="categories"></a>
-## Entity Categories
-The vanilla spawning system has 4 categories; Monster, Creature, Ambient, and waterCreature. It is possible for entities to not belong to any creature category.
+## Entity Types
+The vanilla spawning system has 4 types; Monster, Creature, Ambient, and WaterCreature. It is possible for entities to not belong to any creature category. JAS comes preprogrammed with the 4 vanilla types as well as Underground and OpenSky.
+
 ###Properties
-* Spawn Cap
-<br>The Spawn cap sets, obviously, the maximum number a particular amount of mobs are allowed. Whether more entities will be spawned is determined by the expression:
+#### Spawn Cap
+<br>The Spawn cap controls the maximum number mobs of a type that are allowed to spawn. Whether more entities will be spawned is determined by the expression:
 <br>`NumberOfEntity <= CategorySpawnFactor * #LoadedChunks / 256`
-<br> On a multiplayer server, it counts all chunks loaded by all players. Each chunk, however, is only counted once. If mulitple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
-* Spawn Rate
+<br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If mulitple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
+#### Spawn Rate
 <br>The Spawn rate sets how often the spawn cycle is processed for the given category.
 
-Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] |
--------------|-------------|----------------------------|
-Monster      | 70          | 20 Ticks per Second        |
-Creature     | 10          | Every 400 Ticks            |
-Ambient      | 15          | 20 Ticks per Second        |
-waterCreature| 5           | ?                          |
+#### Default Values
+
+Categories   | Spawn Cap   | Spawn Rate [Every X Ticks] | Special Condition       |
+-------------|-------------|----------------------------|-------------------------|
+Monster      | 70          | 20 Ticks per Second        | Regular
+Creature     | 10          | Every 400 Ticks            | Regular
+Ambient      | 15          | 20 Ticks per Second        | Regular
+WaterCreature| 5           | ?                          | Spawn block: at and below is liquid and above is not normal
+Underground  | 10          | 1 Ticker per Second        | Regular && Cannot See Sky
+OpenSky      | 10          | 1 Ticker per Second        | Regular && Can See Sky
+
+Regular = Spawn block: below is solid on top and opaque; block at spawn is non liquid or normal; and block above is normal;
 
 <a name="passive"></a>
 ## Passive Spawning
 Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawning spawning is:
 
-1. Random location in chunk is selected
-2. Check if creature type allows / considers location valid
-3. Random creature to spawn
-4. Check if creature thinks location is valid
-5. If Number of This creature that have been spawned in this cycle are less than max pack size, try to spawn another of this creature.
+```
+  For each ServerTick
+    Exit loop if no EntityTypes are ready to go (X ticks based on CreatureType.CFG)
+	Count Entities in World & Determine chunks for spawning; noting number of each EntityType and # of each EntityClass
+	For each EntityType
+	  If #EntityType < Type Cap
+	    For each Spawnable Chunk
+		  Select Starting Position for spawning
+		  Exit loop if EntityType spawn rules cannot spawn at position
+		  For iterationsPerChunk
+		    Select position randomly near Start Position
+			Exit loop if biome is blacklisted
+			Exit loop if within 24 blocks of server spawn or near player
+			Select entity to spawn from spawnlistentry for the current Biome and EntityType
+			If Entity LivingHandler and SpawnListEntry can spawn at location
+			  Spawn Entity in world
+			  Trigger post spawn tags
+			  Iterate entity counter
+			  GoTo next eligible chunk if Number of this entity spawned this loop greater than maxPackSize
+```
 
 ### Properties
 * Max Pack Size
@@ -46,7 +70,7 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 <a name="chunk"></a>
 ## Chunk Spawning
-Less prevalent that Passive Spawning and not to be ignored are spawns that are generated along with a new chunk. In vanilla these only occur for the Creature Spawn type. The idea is that Creatures are persistant (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not emtpy some creatures are placed into the world on creation. 
+Less prevalent than Passive Spawning as they only generate with a new chunk. In vanilla these only occur for the Creature Spawn type (though these can occur for any EntityType if configured via CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not empty some creatures are placed into the world on creation.
 
 ### Properties
 * Min and Max Chunk Pack Size
@@ -57,10 +81,10 @@ Less prevalent that Passive Spawning and not to be ignored are spawns that are g
 Most Entities in Minecraft after a certain period of time, have a chance to cease to exist: despawn. This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
 
 ### Persistence
-There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method.
+There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method. JAS utilizing a [[ tag system | Tags-(Old-System,-Before-1.7.10)]] to allow users to overwrite the modder specified despawn method.
 
 ### Despawning
-Assuming an Entity is allowed to despawn at all, its ability to do so is based on each age and distance to any player. Essentially, when an entity gets old (age > 600 ticks), and is farther than 32 blocks away, there is a 1 in 800 chance it will despawn. If the entity is within 32 blocks of a player, its age is set to 0.
+Assuming an Entity is allowed to despawn at all, its ability to do so is based on each age and distance to any player. Essentially, when an entity gets old (age > 600 ticks), and is farther than 32 blocks away, there is a 1 in 800 chance it will despawn. If the entity is within 32 blocks of a player, its age is set to 0. Most of these values can be configured via configuration files.
 ```
 if (this.entityAge > 600 && this.rand.nextInt(800) == 0 && distanceSQ > 1024.0D && this.canDespawn()) {
    this.setDead();
