@@ -1,13 +1,86 @@
-This assumes you are vanilla familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]]. For groupings see [[LivingGroups]] and [[BiomeGroups]].
+This assumes you are vanilla familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]]. For groupings see [[LivingGroups (LivingGroups.cfg) | LivingGroups]] and [[BiomeGroups (BiomeGroups.cfg) | BiomeGroups]].
 
+* [[Imported Spawnlist | JAS-Spawner#Imported-Spawnlists ]]
+* [[Global Properties | JAS-Spawner#Global-Properties ]]
+* [[Logging | JAS-Spawner#Logging ]]
+* [[Biome Blacklist | JAS-Spawner#Biome-Blacklist ]]
+* [[Save Config | JAS-Spawner#Save-Config]]
 * [[ EntityTypes | JAS-Spawner#Entity-Types]]
 * [[ EntityHandler | JAS-Spawner#EntityHandler]] 
 * [[ SpawnListEntry | JAS-Spawner#SpawnListEntry]] 
 * [[ StructureSpawns | JAS-Spawner#Structure-Spawns]] 
 
-Groupings
-* EntityGroups
-* BiomeGroups
+## Imported Spawnlists
+JAS imports settings from the vanilla spawnlist. ImportedSpawnlists.cfg is a printout of the spawnlist JAS imports to use as default values. It is an output provided for user benefit. Editing this file has not effect and will be overwritten the next time JAS loads.
+
+## Global Properties
+Found in GlobalProperties.cfg
+
+### Global Settings
+These are Global properties to set their World-Specific counterparts.
+
+```
+  "Sort entities by biome": true,
+```
+
+### Vanilla Compatibility
+As JAS is an independent spawner, these options are intended to disable the vanilla system in a desireable way.
+
+```
+  "Turn gamerule spawning off on start": false, // This will automatically upon joining a world set the gamerule doMobSpawning to true
+  "Empty vanilla spawnlists": true, // This will remove all entities from every biome spawnlist that is not blacklisted
+  "Disable Vanilla Chunk Spawning": true, // Cancels the vanilla chunkSpawn event, preventing the vanilla system from performing chunk spawning
+```
+
+### Spawning 
+These options set properties of the spawner.
+
+```
+  "Spawner Tick Spacing": 0,
+  "Distance (in Chunks) to perform entity spawning": 8,
+  "Distance (in Chunks) to perform entity counting": 8,
+  "Generate Zero-Weight Spawn Entries": true
+```
+
+## Logging
+Found in LoggingProperties.cfg
+
+```
+  "SPAWNING":		// Toggles whether spawning is logged
+  "DEBUG":			// Toggles debug logging
+  "SPAWNING_NAME":  // Toggles whether the entity name is included in the spawning log data
+  "SPAWNING_TYPE":  // Toggles whether the entity type is included in the spawning log data
+  "SPAWNING_POS":   // Toggles whether the enitty pos is included in the spawning log data
+  "SPAWNING_BIOME": // Toggles whether the biome is included in the spawning log data
+```
+
+## Biome Blacklist
+Found in BiomeBlacklist.cfg. JAS's typical use is smoothing the rough edges cause by multiple modders adding entities and biomes without regard to each other. Experiences crafted by a single author such as Twilight Forest do not usually need this and it can be desirable to mark those biomes and have JAS ignore them. Setting any biome to true will disable JAS's ability to spawn entities in those biomes. Any Biome in the blacklist will not be cleared by the "Empty Vanilla SpawnLists on Start" setting.
+```
+"BLACKLIST": {
+  "net.aetherteam.aether.worldgen.BiomeGenAether.Aether": false, // Toggles whether the named biome should be ignored by JAS
+}
+```
+
+## Save Config
+Found in SaveConfigGson.cfg in the WorldSettings folder. Controls where world data is saved for each playable world and how the data is formatted. Two worlds can have the same 'savename' (and thus share the same settings files).
+
+```
+{
+  "DefaultProfile": { 					// Default Profile
+    "Save_Folder_Name": "DEFAULT",		// Folder name under WorldSettings where configuration data is loaded/saved
+    "Use_Universal_Entity_CFG": false,	// Whether livinghandler and spawnlist entry data is stored in a single file or split based on modID
+    "Sort_Creature_By_Biome": true		// Whether spawnlist data is sorted by Biome-Type-Entity or Type-Entity-Biome
+  },
+  "WorldProfiles": {
+	  "WorldName": { // If the loaded world corresponds to this name this save data will be used instead of default
+	    "Save_Folder_Name": "CUSTOM1",		
+        "Use_Universal_Entity_CFG": false,
+        "Sort_Creature_By_Biome": true
+	  }
+  }
+}
+```
 
 ## Entity Types
 Entity Types can be customized via the CreatureType CFG located in `JustAnotherSpawner\WorldSettings\<saveName>\CreatureType.cfg`. Each field has its own line under the type name, as below.
