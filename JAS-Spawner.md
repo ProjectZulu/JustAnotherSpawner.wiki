@@ -1,14 +1,14 @@
 This assumes you are vanilla familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]]. For groupings see [[LivingGroups (LivingGroups.cfg) | LivingGroups]] and [[BiomeGroups (BiomeGroups.cfg) | BiomeGroups]].
 
-* [[Imported Spawnlist | JAS-Spawner#Imported-Spawnlists ]]
-* [[Global Properties | JAS-Spawner#Global-Properties ]]
-* [[Logging | JAS-Spawner#Logging ]]
-* [[Biome Blacklist | JAS-Spawner#Biome-Blacklist ]]
-* [[Save Config | JAS-Spawner#Save-Config]]
-* [[ EntityTypes | JAS-Spawner#Entity-Types]]
-* [[ EntityHandler | JAS-Spawner#EntityHandler]] 
-* [[ SpawnListEntry | JAS-Spawner#SpawnListEntry]] 
-* [[ StructureSpawns | JAS-Spawner#Structure-Spawns]] 
+* [[Imported Spawnlist | JAS-Spawner#imported-spawnlists ]]
+* [[Global Properties | JAS-Spawner#global-properties ]]
+* [[Logging | JAS-Spawner#logging ]]
+* [[Biome Blacklist | JAS-Spawner#biome-blacklist ]]
+* [[Save Config | JAS-Spawner#save-config]]
+* [[ EntityTypes | JAS-Spawner#entity-types]]
+* [[ EntityHandler | JAS-Spawner#entityhandler]] 
+* [[ SpawnListEntry | JAS-Spawner#spawnlistentry]] 
+* [[ StructureSpawns | JAS-Spawner#structure-spawns]] 
 
 ## Imported Spawnlists
 JAS imports settings from the vanilla spawnlist. ImportedSpawnlists.cfg is a printout of the spawnlist JAS imports to use as default values. It is an output provided for user benefit. Editing this file has not effect and will be overwritten the next time JAS loads.
