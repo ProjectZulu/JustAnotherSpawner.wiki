@@ -13,6 +13,7 @@ The spawning system works by creating a list in each biome for every spawn categ
 * [Passive Spawning](#passive)
 * [Chunk Spawning](#chunk)
 * [Despawning](#despawning)
+* [Structure Spawning](#structure)
 
 <a name="categories"></a>
 ## Entity Types
@@ -92,3 +93,9 @@ if (this.entityAge > 600 && this.rand.nextInt(800) == 0 && distanceSQ > 1024.0D 
    this.entityAge = 0;
 }
 ```
+
+<a name="structure"></a>
+## Structure Spawning
+Structure spawning is a special form of [[Passive Spawning | Spawning-101#passive-spawning]] that occurs when the location an entity is spawning is a structure. At this special locations the default biome spawnlist is overridden and replaced with the structure spawnlist. Not all world gen features in the world are valid for this type of spawning and must be specifically designed for it.
+
+This is normally used to place special entities unique to world or biome at parts of the world that are unique, i.e. Structures. The most obvious example, is in the nether. Nether fortresses have their own monster spawn list independent of the rest of the nether consisting of Blaze, Zombie Pigman, Skeleton, and Magma cubes.

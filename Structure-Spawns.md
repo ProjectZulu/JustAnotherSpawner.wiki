@@ -1,3 +1,5 @@
+[[Superseded by | JAS-Spawner]]
+
 ## Vanilla Structure Spawning
 
 In vanilla during [[Passive Spawning | Spawning-101#passive-spawning]] there are occasions where the ChunkProvider is allowed to inject entities into the spawner, overriding the default biome spawn list. This is normally used to place special entities unique to world or biome at parts of the world that are unique, i.e. Structures. The most obvious example, is in the nether. Nether fortresses have their own monster spawn list independent of the rest of the nether consisting of Blaze, Zombie Pigman, Skeleton, and Magma cubes.
