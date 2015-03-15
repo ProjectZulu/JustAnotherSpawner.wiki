@@ -1,7 +1,7 @@
 Frequently Asked Questions
 
-* [[Does this replace the Vanilla Spawn System? | does-this-replace-the-vanilla-spawn-system?]]
-* [[Why do some spawnlists show 0-0-0-0 when I know it can spawn? | why-do-some-spawnlists-show-0-0-0-0-when-i-know it-can-spawn?]]
+* [[Does this replace the Vanilla Spawn System? | FAQ#does-this-replace-the-vanilla-spawn-system]]
+* [[Why do some spawnlists show 0-0-0-0 when I know it can spawn? | FAQ#why-do-some-spawnlists-show-0-0-0-0-when-i-know-it-can-spawn]]
 
 ## Does this replace the Vanilla Spawn System?
 A. No. JAS operates in parallel with the vanilla spawner.
