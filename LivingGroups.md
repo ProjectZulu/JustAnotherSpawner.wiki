@@ -1,10 +1,8 @@
-`This page was updated for changes made in JASv0.12.0`
-
 Living Groups are, by definition, simply a list of entities. The user is allowed to define this list using a combination three constructs; mappings and/or attributes and/or groups. All of these are defined in the World Specific LivingGroups.cfg.
 
 * [Composition Rules](#rules)
 * [Living Mappings](#mapping)
-* [Living Groups](#group)
+* [Living Groups (via Living Handler)](#group)
 * [Attribute Groups](#group)
 
 <a name="rules"></a>
@@ -30,21 +28,13 @@ Thus it is recommended to only have one entity belong to a single group. A group
 
 <a name="mapping"></a>
 ## Living Mappings
-Defined in the biomegroups.packagenamemappings category. For every valid entity in minecraft, their exists a mapping from the unique package name to a user defined string which is by default the entity name. Each name must be unique. The first '.' in the name represents the modID.
+Defined in LivingGroups.cfg under the CustomEntityNames{} bracket. For every valid entity in minecraft, their exists a mapping from the unique package name to a user defined string which is by default the entity name. Each name must be unique. The first '.' in the name represents the modID.
 
 <a name="group"></a>
-# Biome Groups
-Every time a new Biome Mapping is created, a corresponding biome group is created. Thus a BiomeGroup "Forest" will be created for the biome "Forest" containing the Biome "Forest" as its biome list. Deleting a mapping and allowing it to regenerate will cause that particular biome group to be regenerated, if it is absent.
+# Living Groups
+Unlike BiomeGroups, LivingGroups exist as part of the LivingHandler construct. A LivingHandler is created every time a new Living Mapping is created. A new mapping of "Zombie" will create a LivingHandler of "Zombie". See the [[ page on the JAS-Spawner | JAS-Spawner#livinghandler]] for more information specific to LivingHandlers. Deleting a mapping and allowing it to regenerate will cause that particular living handler to be regenerated, if it is absent. The list of entities in LivingHandler, the contents field, may utilize mapping or attribute (if prefixed by an A|). They cannot reference other livinghandlers.
 
-To determine the biomes that are applicable for a biome a string is parsed for each group. These can be biomemappings or attribute names or biome groups seperated by commas. Attribute group names must be prexied by `A|` to be parsed apprriately. Biome group names must be prexied by `G|` to be parsed apprriately. 
-
-There are three valid operators which can be used to alter how the groups are combines: Addition ('+'), Subtraction ('-'), and Intersection('&'). If no operator is present addition is assumed. Addition and Subtraction are obvious. Intersection is the common elements contained in both sets being evaluated (See http://en.wikipedia.org/wiki/Intersection_%28set_theory%29). It should be noted that entities cannot "go negative", but it is not an error to try: attempting to remove a biome not in the list simply has no effect and will not throw an error.
-
-### Config Generation
-Living groups are generated under the livinggroups.livinggroups category. Default generation only occurs when the livinggroups.livinggroups is empty or absent. Individual groups will also be generated when new mappings are created.
-
-### LivingHandler
-A Living Handler is created for each non-empty living group. See [[JAS-Spawner#livinghandler]]. The LivingGroup name is used when determining the modID when splitting up entity CFGs.
+There are three valid operators which can be used to alter how the groups are combines: Addition ('+'), Subtraction ('-'), and Intersection('&'). If no operator is present addition is assumed. Addition and Subtraction are obvious. Intersection is the common elements contained in both sets being evaluated (See http://en.wikipedia.org/wiki/Intersection_%28set_theory%29). It should be noted that entities cannot "go negative", but it is not an error to try: attempting to remove a entity not in the list simply has no effect and will not throw an error.
 
 <a name="group"></a>
 ## Attribute Groups
