@@ -39,7 +39,9 @@ i.e. 'Sleep' Trigger spawns Zombie within 5 blocks of player when he attempts to
 ]
 ```
 
-# Living Death Functions
+# Functions
+
+## Living Death Functions
 Access to common functions under the 'obj', 'lgct', 'util', 'wrld', and 'time' categories.
 
 Return Value | Function Call and Arguments           	    | Purpose
@@ -53,7 +55,7 @@ Return Value | Function Call and Arguments           	    | Purpose
  boolean 	| isMagicDamage()								| Checks if the damage source was magic
  SpawnBuilder| spawn(String entityMapping)					| Create a Spawn object that JAS uses to spawn an entity must be on the last line or call 'return spawn(...'
 
-# Break Crop and Break Tree Functions
+## Break Crop and Break Tree Functions
 Access to common functions under the 'obj', 'lgct', 'util', 'wrld', and 'time' categories.
 
 Return Value | Function Call and Arguments           	    | Purpose
@@ -66,7 +68,7 @@ Return Value | Function Call and Arguments           	    | Purpose
  boolean 	 | isBlock(String blockName, int blockMeta)		| if Block is provided name and meta
  SpawnBuilder| spawn(String entityMapping)					| Create a Spawn object that JAS uses to spawn an entity must be on the last line or call 'return spawn(...'
 
-# Player Sleep Functions
+## Player Sleep Functions
 Access to common functions under the 'obj', 'lgct', 'util', 'wrld', and 'time' categories.
 
 Return Value | Function Call and Arguments           	    | Purpose
@@ -77,7 +79,7 @@ Return Value | Function Call and Arguments           	    | Purpose
  EnumStatus  | getResult()									| Sleep attempt result OK, NOT_POSSIBLE_HERE, NOT_POSSIBLE_NOW, TOO_FAR_AWAY, OTHER_PROBLEM, NOT_SAFE;
  SpawnBuilder| spawn(String entityMapping)					| Create a Spawn object that JAS uses to spawn an entity must be on the last line or call 'return spawn(...'
 
-# SpawnBuilder Functions
+## SpawnBuilder Functions
 The object returned by the spawn(...) function is a special class that allows multiple functions to be called on it in a row. i.e. in the expression spawn('Zombie').offset(5).alsoSpawn('Zombie',0,0,0) both functions offset and alsoSpawn are functions of SpawnBuilder.
 
 Return Value | Function Call and Arguments           										    | Purpose
