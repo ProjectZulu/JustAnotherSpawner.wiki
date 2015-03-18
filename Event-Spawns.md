@@ -2,6 +2,8 @@
 
 Event spawns are MVEL expressions capable of spawning entities that are triggered at particular occasions that occur while playing Minecraft. Similar to how Chunk spawning occurs whenever a new chunk generates, users may cause special spawns to occur at specific events. Chunk spawning is not considered an event spawn.
 
+Each event spawn entry consists of a TRIGGER and an EXPRESSION. The expression is an MVEL expression with different functions depending on which trigger is being called.
+
 # Triggers
 
 Trigger Value 	| Called When													|
@@ -29,10 +31,6 @@ i.e. 'Sleep' Trigger spawns Zombie within 5 blocks of player when he attempts to
   }
 ]
 ```
-
-The expression is an MVEL expression.
-
-Each trigger has its own functions.
 
 # Living Death Functions
 Access to common functions under the 'obj', 'lgct', 'util', 'wrld', and 'time' categories.
