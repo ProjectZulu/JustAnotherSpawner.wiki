@@ -4,6 +4,12 @@ Event spawns are MVEL expressions capable of spawning entities that are triggere
 
 Each event spawn entry consists of a TRIGGER and an EXPRESSION. The expression is an MVEL expression with different functions depending on which trigger is being called.
 
+* Event-Spawns#triggers
+* Event-Spawns#file-format
+* Event-Spawns#living-death-functions
+* Event-Spawns#player-sleep-functions
+* Event-Spawns#spawnbuilder-functions
+
 # Triggers
 
 Trigger Value 	| Called When													|
@@ -59,7 +65,7 @@ Return Value | Function Call and Arguments           	    | Purpose
  boolean 	 | isBlock(String blockName, int blockMeta)		| if Block is provided name and meta
  SpawnBuilder| spawn(String entityMapping)					| Create a Spawn object that JAS uses to spawn an entity must be on the last line or call 'return spawn(...'
 
-# Break Crop and Break Tree Functions
+# Player Sleep Functions
 Access to common functions under the 'obj', 'lgct', 'util', 'wrld', and 'time' categories.
 
 Return Value | Function Call and Arguments           	    | Purpose
