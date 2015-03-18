@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 03/18/2015: Just Another Spawner v0.16.16
+*     For the Air spawn medium, include implicitly a check for Material that is nonliquid and does not obstruct movements. Allows for partial blocks such as snow and tallgrass to allow entities to spawn on them.
+
 UPDATE 03/07/2015: Just Another Spawner v0.16.15
 * Fix issue with writeNBT not correctly writing values if the value is already present
 
