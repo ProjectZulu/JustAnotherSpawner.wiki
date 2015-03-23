@@ -20,11 +20,11 @@ Tags can be attached to [[CreatureType | JAS-Spawner]], LivingHandler, and Spawn
 |CreatureType      | "Spawn Tag"             | Boolean [***] | Whether Entity of the TYPE's spawning should be interrupted. i.e SPAWN entity unless EXPRESSION is TRUE
 |LivingHandler     | "Spawn Tag"             | Boolean [***] | Whether Entity's spawning should be interrupted. i.e SPAWN entity unless EXPRESSION is TRUE [**]
 |                  | "Despawn Tags"          | Boolean [***] | Whether Entity's despawning should be interrupted. i.e DESPAWN entity unless EXPRESSION is TRUE
-|                  | "Post Spawn Tags"       | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
+|                  | "PostSpawn Tags"       | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
 |                  | "Entity Tags"           | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
 |                  | "Entity Tags"           | String  [***] | Overrides what Entity this LH should spawn. Expects a String value, a JAS entity mapping.
 |SpawnListEntry    | "Spawn Tag"             | Boolean [***] | Whether Entity of the this BIOMEGROUP's spawning should be interrupted. i.e SPAWN entity unless EXPRESSION is TRUE [**]
-|                  | "Post Spawn Tags"       | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
+|                  | "PostSpawn Tags"       | Boolean [***] | Used to writeNBT data after immediately after an entity is spawned [*].
 
 `[*]`  : Note that writeNBT can be done during the Spawn Tag for MOST entities. MoCreatures entities were the reason this capability was added.
 
