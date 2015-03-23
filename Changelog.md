@@ -18,6 +18,10 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 03/22/2015: Just Another Spawner v0.16.17
+* Fix command in the form of /jas killall TYPE
+* Tweak interaction with Forge ShouldSpawn event. If JAS livinghandler OR spawnlistentry is overriden; ignore spawn event result.
+
 UPDATE 03/18/2015: Just Another Spawner v0.16.16
 *     For the Air spawn medium, include implicitly a check for Material that is nonliquid and does not obstruct movements. Allows for partial blocks such as snow and tallgrass to allow entities to spawn on them.
 
