@@ -1,7 +1,7 @@
 JAS uses a Tag system powered by MVEL scripts to allow end users to customize JAS behaviour.
 
 ### Importing Old Tags
-Tags have been replaced with MVEL expressions. These are scripts based on Java syntax. See http://mvel.codehaus.org/Language Guide for 2.0.
+Tags have been replaced with MVEL expressions. These are scripts based on Java syntax. See http://mvel.codehaus.org/Language+Guide+for+2.0.
 
 Old tags are imported from fileVersion=1.0 config files and automatically converted to the new expression format. The format is similar: `{spawn:sky}` is now just `sky()`.
 * Old CreatureType Monster Tag: `"Tags": "{spawn:!solidside,1,0,[0/-1/0]:liquid,0:normal,0:normal,0,[0/1/0]:!opaque,0,[0/-1/0]}"`
