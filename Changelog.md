@@ -18,6 +18,9 @@
 * Minecraft 1.4 was supported from v0.1.0 to v0.9.4
 
 # Just Another Spawner v0.16
+UPDATE 03/24/2015: Just Another Spawner v0.16.18
+* obj.countEntitiesInRange and obj.countJASEntitiesInRange accept wildcard (*) as an entity name indicating any entity
+
 UPDATE 03/22/2015: Just Another Spawner v0.16.17
 * Fix command in the form of /jas killall TYPE
 * Tweak interaction with Forge ShouldSpawn event. If JAS livinghandler OR spawnlistentry is overriden; ignore spawn event result.
