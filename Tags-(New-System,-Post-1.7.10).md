@@ -142,4 +142,7 @@ Access to the current entity count
 * int count.entitiesSpawnedThisPack() // Counts all entities spawned during all "Iterations Per Pack" CreatureType settings
 * int count.clodCount(String entityType) // Number of CreatureType in a 2x2 chunk radius, same area used in BiomeCap
 
+#### Time functions
 
+* long wrld.totalTime() // Total time for the world
+* long wrld.timeofDay() // The current world time in ticks, ranging from 0 to 23999. See http://minecraft.gamepedia.com/Day-night_cycle for time periods.
