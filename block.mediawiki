@@ -1,4 +1,4 @@
-# Definition
+=Definition=
 boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
 boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
 
@@ -6,7 +6,7 @@ boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Int
 ** The accepted block names are those specified in the Minecraft wiki [http://minecraft.gamepedia.com/Blocks | Blocks page]. Minecraft blocks do not need to be prefixed by minecraft.
 ** Modded blocks are accepted in their usual format **modname:blockname**.
 * Integer[3] means JAS expects to receive exactly 3 numbers--your search ranges--in an array. Do not enclose numbers in quotes.
-# Examples
+=Examples=
 * block({'glass'},{8,8,8},{0,0,0})
 ** Search for glass up to 8 blocks away in a sphere (every direction) centered on the mob (at foot level).
 * block({'fence','nether_brick_fence'},{8,1,8},{0,0,0})
