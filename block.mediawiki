@@ -3,12 +3,20 @@ boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffs
 boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
 
 * '''String[N]''' means JAS expects to receive N names (no limit, you decide) specified in an array: surround your list of block names with {}, enclose each separate name within single quotes and separate with commas. The last item should not have a comma after it. See examples below.
-* The accepted block names are those specified in the Minecraft wiki [http://minecraft.gamepedia.com/Blocks Blocks page]. Minecraft blocks do not need to be prefixed by minecraft.
-* Modded blocks are accepted in their usual format **modname:blockname**.
 
-* '''Integer[3]''' means JAS expects to receive exactly 3 numbers--your search ranges--in an array. Do not enclose numbers in quotes.
+* '''Integer[3]''' means JAS expects to receive exactly 3 numbers (your search ranges, on the X, Y and Z axes) in an array. Do not enclose numbers in quotes.
+
+* '''blockKeys''' refers to the name of any Minecraft blocks. For vanilla block names, check the Minecraft wiki [http://minecraft.gamepedia.com/Blocks Blocks page].
+* Modded blocks are also accepted in the usual format ''modname:blockname''.
+
+* '''searchRange''' is how far away you want to check ''both in forward and reverse direction'', starting centered on the mob itself (or its anticipated position at creation). For example, specifying {1,2,3} here means JAS will check 1 blocks in front and behind = total 2 on the X axis, 2 blocks up and down = 4 blocks on the Y axis, 3 blocks left and right, total 6 on the Z axis.
+
+* '''searchOffsets''' moves the search sphere defined above by a number of blocks in the direction specified. This can be useful to avoid checking belowground or aboveground, for a surface-dwelling mob.
+
 ==Examples==
 * block({'glass'},{8,8,8},{0,0,0})
-** Search for glass up to 8 blocks away in a sphere (every direction) centered on the mob (at foot level).
+** Search for glass within in a sphere 8 blocks wide (in each direction) centered on the mob.
 * block({'fence','nether_brick_fence'},{8,1,8},{0,0,0})
-** Search for those 2 types of fence up to 8 blocks away on the X and Z axes, and 1 block up/down (Y axis), again starting centered on the mob.
+** Search for those 2 types of fence up to 8 blocks away front/behind, left/right (X and Z axes), and 1 block up/down (Y axis), again starting centered on the mob.
+* block({'leaves','leaves2'},{0,3,0},{0,3,0})
+** Search for leaves up to 6 blocks ''above'' the mob: the search will occur for 3 blocks up/down as specified in searchRange (6 blocks total), but the zone being checked starts 3 blocks above the mob.
