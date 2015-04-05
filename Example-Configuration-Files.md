@@ -4,9 +4,9 @@ Keep reading for suggested configuration file downloads.
 
 * Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples)
 
-* Skip to examples for [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples)
-
 * Skip to examples for [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-examples) 
+
+* Skip to examples for [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples)
 
 ### Config fileset Downloads
 
@@ -1189,9 +1189,7 @@ Spawnlist entries will, for the most part, not automatically update to reflect c
 }
 ```
 
-### CreatureType.cfg examples
-
-### SpawnListEntries examples
+## CreatureType.cfg examples
 
 ## EntityHandler folder
 
@@ -1205,7 +1203,7 @@ An entity's default behavior (its LivingHandler) is basically: _whatever the ori
 
 This can get complicated really quickly as sometimes behavior doesn't follow an obvious logic; in some cases, no one really knows how a mob is supposed to spawn. That information is no longer necessary as JAS lets us bypass existing LivingHandlers completely if needed.
 
-Newly-generated configurations have no LivingHandler overrides, and each mob will look like this:
+Newly-generated configurations have no LivingHandler overrides, and each mob's definition will contain the following basic properties (albeit with different values):
 
 ```
     "arcticmobs.reiver": {
@@ -1216,21 +1214,23 @@ Newly-generated configurations have no LivingHandler overrides, and each mob wil
     },
 ```
 
-(The comma at the end will not be present for the last entity in the list.
+(The comma at the end will not be present for the last entity in the list.)
 
 In addition to the "Type-Enabled" and "Contents", which must always be present, JAS lets us define additional properties for an entity's spawning behavior.
 
 Each LivingHandler property is a string containing an MVEL expression. See examples further below, or check the MVEL reference for more info. By default, JAS operates on the principle that **events are allowed to happen unless certain restrictions apply**. To simplify, each condition can be negated by using the not operator: !  
 
-* "Spawn Tag" defines exceptions that influence when a mob is allowed to spawn or not.
+* **Spawn Tag** defines exceptions that influence when a mob is allowed to spawn or not.
 ** By default, those conditions will **prevent** a mob from spawning, the logic being: spawn is allowed _unless_ the mob is in a situation that meets my criteria for an exception. 
 ** Another way of putting it: "spawn when these conditions are **not** met".
-* "Despawn Tags" defines when an entity is not eligible to despawn, following the logic above. By default, entities will despawn as soon as their cycle runs.
-* "InstantDespawn Tags" is checked only if an entity is eligible to despawn in the first place, via normal LivingHandlers or the Despawn Tags above. Influences conditions leading to entities quickly being wiped out, see the Pig example below. Again, follows the rule "instantly despawn _unless_" described above.
-* "PostSpawn Tags" are useful for working with the entities in certain mobs like Mo'Creatures, which only allow certain events/conditions to be checked _after_ the mob is created (other mobs usually allow checking before creation).
-* "Despawn Age" specifies a minimum age after which the entity becomes eligible to despawn. Useful to override the  _Min_Despawn_Time_ option in WorldGlobalProperties.cfg.
-* "Despawn Rate" defines the speed, in ticks, at which this entity should despawn once eligible.
-* "Entity Cap" is the maximum number of this entity that should be allowed to spawn in loaded chunks.
+* **Despawn Tags** defines when an entity is not eligible to despawn, following the logic above. By default, entities will despawn as soon as their cycle runs.
+* **InstantDespawn Tags** is checked only if an entity is eligible to despawn in the first place, via normal LivingHandlers or the Despawn Tags above. Influences conditions leading to entities quickly being wiped out, see the Pig example below. Again, follows the rule "instantly despawn _unless_" described above.
+* **PostSpawn Tags** are useful for working with the entities in certain mobs like Mo'Creatures, which only allow certain events/conditions to be checked _after_ the mob is created (other mobs usually allow checking before creation).
+* **Despawn Age** specifies a minimum age after which the entity becomes eligible to despawn. Useful to override the  _Min_Despawn_Time_ option in WorldGlobalProperties.cfg.
+* **Despawn Rate** defines the speed, in ticks, at which this entity should despawn once eligible.
+* **Entity Cap** is the maximum number of this entity that should be allowed to spawn in loaded chunks.
+
+### Actual examples of LivingHandlers
 
 Here's a live example for the vanilla Pig.
 
@@ -1248,14 +1248,34 @@ Here's a live example for the vanilla Pig.
     }
 ```
 
-* Type-Enabled adds this entity to the CREATURE group (the 'true' is necessary).
+* **Type-Enabled** adds this entity to the CREATURE group (the 'true' is necessary).
 * Using "OR" as a spawn operand means "Tell JAS to override all of Minecraft's default spawning behavior regarding pigs."
 * Here, the Spawn Tag indicates pigs should spawn whenever they can, _except_ when the light level is below 7 (vanilla Minecraft usually spawns pigs at level 9 or above).  
 * The Despawn Tags specify that all pigs should despawn whenever they're checked for it, **unless** a wooden fence/nether block fence is located within 8 blocks of their front/back/sides. Also checks if there's a fence 1 block above/below it: helps prevent pigs from despawning when they jump around or climb/descend a level.
 * The InstantDespawn condition will only be checked if the pig is away from a fence, in the wild for example. It lets the pig despawn immediately when checked, _unless_ the ambient light level (outdoors) is above 7, or unless torchlight is above 6 (useful for indoor farms), or unless there's a player within 1-6 blocks (useful when leading a pig back home at night).
 * The EntityCap means no more than ~20 pigs total will be allowed within all chunks loaded in memory. (The actual number can be slightly more or less depending on other game variables.)
 
-### EntityHandler examples
+Here's another example that changes the behavior and color of a Mo'Creatures bird.
+```
+    "MoCreatures.Bird": {
+      "Type-Enabled": "OPENSKY-true",
+      "Spawn Operand": "OR",
+      "Spawn Tag": "!sky()||(obj.light<6)",
+      "Despawn Tags": "isTamed()||block({'iron_bars'},{8,8,8},{0,0,0})",
+      "PostSpawn Tags": "writenbt({'TypeInt/3/1'})",
+      "Contents": [
+        "MoCreatures.Bird"
+    }
+```
+
+* **Type-Enabled** adds this entity to the OPENSKY group (one of JAS's custom groups).
+* Like with the pig, the spawn operand indicates JAS must override Mo'Creatures default spawning behavior.
+* The spawn tag indicates the bird should spawn everywhere, unless it can see something else than sky, or the ambient light level is below 6.
+* The despawn tag prevents the bird from disappearing if it's tamed, or if it's caged within iron bars.
+* The PostSpawn Tags write an attribute to the bird after it's spawned, in this case changing its color to white. This forces all MoCreatures birds spawned in the game to be white. (There are ways to specify attributes per biome by changing the PostSpawn tags in SpawnListEntries, see below.)
+
+
+### Solutions to specific problems with EntityHandlers
 
 Scenario: **Is there at tag that will make creatures such as crocodiles, alligators and beavers only spawn in water?**
 
@@ -1266,3 +1286,6 @@ This reads as: spawn unless the single block below spawn point is not solid on t
 Which means spawn in liquid, water in this case, with a solid, non-opaque block below it and not a normal block or liquid above it. Even though I didn't test this, it should force these spawns to be in water that is a single cube deep. I'm not sure how air() or ground() will work with the spawn point in water so these guys will spawn underground without one of those tags. A light level tag or height tag may help.
 _Provided by AnvilPuncher_
 ***
+
+### SpawnListEntries examples
+
