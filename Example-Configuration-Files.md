@@ -4,9 +4,9 @@ Keep reading for suggested configuration file downloads.
 
 * Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples)
 
-* Skip to examples for [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-examples) 
+* Skip to the [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-folder) folder.
 
-* Skip to examples for [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples)
+* Skip to the [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-folder) folder.
 
 ### Config fileset Downloads
 
@@ -1287,5 +1287,4 @@ Which means spawn in liquid, water in this case, with a solid, non-opaque block 
 _Provided by AnvilPuncher_
 ***
 
-### SpawnListEntries examples
-
+### SpawnListEntries folder
