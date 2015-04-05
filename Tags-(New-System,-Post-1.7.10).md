@@ -66,8 +66,11 @@ Access to the following fields are variables are provided and accessed in the fo
 * entity: The entity to be spawned (not present during CreatureType processing)
 
 #### Common Functions
+
+Boolean functions check if a condition is true or false, and return that state.
+
 * boolean sky()
-* boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[block]](String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
 * boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
 * boolean blockFoot(String[N] blockKeys)
 * boolean blockFoot(String[N] blockKeys, Integer[N] metas)
