@@ -2,11 +2,11 @@ Setting up configuration files for JAS can be time consuming and confusing for t
 
 Keep reading for suggested configuration file downloads.
 
-* Skip to specific examples for [https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples CreatureType.cfg]
+* Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples CreatureType.cfg)
 
-* Skip to examples for [https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples SpawnListEntries]
+* Skip to examples for [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples)
 
-* Skip to examples for [https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-examples EntityHandlers]
+* Skip to examples for [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-examples) 
 
 ### Config fileset Downloads
 
@@ -1189,8 +1189,8 @@ Spawnlist entries will, for the most part, not automatically update to reflect c
 }
 ```
 
-# CreatureType.cfg examples
+## CreatureType.cfg examples
 
-# SpawnListEntries examples
+## SpawnListEntries examples
 
-# EntityHandler examples
+## EntityHandler examples
