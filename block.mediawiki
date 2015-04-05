@@ -2,10 +2,11 @@
 boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
 boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
 
-* String[N] means JAS expects to receive N names (no limit, you decide) specified in an array: surround your list of block names with {}, enclose each separate name within single quotes and separate with commas. The last item should not have a comma after it. See examples below.
-** The accepted block names are those specified in the Minecraft wiki [http://minecraft.gamepedia.com/Blocks | Blocks page]. Minecraft blocks do not need to be prefixed by minecraft.
-** Modded blocks are accepted in their usual format **modname:blockname**.
-* Integer[3] means JAS expects to receive exactly 3 numbers--your search ranges--in an array. Do not enclose numbers in quotes.
+* **String[N]** means JAS expects to receive N names (no limit, you decide) specified in an array: surround your list of block names with {}, enclose each separate name within single quotes and separate with commas. The last item should not have a comma after it. See examples below.
+* The accepted block names are those specified in the Minecraft wiki [http://minecraft.gamepedia.com/Blocks Blocks page]. Minecraft blocks do not need to be prefixed by minecraft.
+* Modded blocks are accepted in their usual format **modname:blockname**.
+
+* **Integer[3]** means JAS expects to receive exactly 3 numbers--your search ranges--in an array. Do not enclose numbers in quotes.
 ==Examples==
 * block({'glass'},{8,8,8},{0,0,0})
 ** Search for glass up to 8 blocks away in a sphere (every direction) centered on the mob (at foot level).
