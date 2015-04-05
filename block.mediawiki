@@ -1,5 +1,5 @@
 ==Definition==
-''boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)''
+''boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)''<br />
 ''boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)''
 
 * '''String[N]''' means JAS expects to receive N names (no limit, you decide) specified in an array: surround your list of block names with {}, enclose each separate name within single quotes and separate with commas. The last item should not have a comma after it. See examples below.
