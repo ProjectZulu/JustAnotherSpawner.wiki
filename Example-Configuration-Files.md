@@ -1189,8 +1189,18 @@ Spawnlist entries will, for the most part, not automatically update to reflect c
 }
 ```
 
-## CreatureType.cfg examples
+### CreatureType.cfg examples
 
-## SpawnListEntries examples
+### SpawnListEntries examples
 
-## EntityHandler examples
+### EntityHandler examples
+
+Scenario: **Is there at tag that will make creatures such as crocodiles, alligators and beavers only spawn in water?**
+
+"Spawn Tag" : "!solidside(1,{0,0,0},{0,-1,0})||!liquid({0,0,0},{0,0,0})||liquid({0,0,0},{0,1,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
+
+This reads as: spawn unless the single block below spawn point is not solid on the top side, the single block at spawn point is not liquid, the single block above the spawn point is liquid, the single block above the spawn point is a normal cube, or the single block below the spawn point is not opaque.
+
+Which means spawn in liquid, water in this case, with a solid, non-opaque block below it and not a normal block or liquid above it. Even though I didn't test this, it should force these spawns to be in water that is a single cube deep. I'm not sure how air() or ground() will work with the spawn point in water so these guys will spawn underground without one of those tags. A light level tag or height tag may help.
+_Provided by AnvilPuncher_
+***
