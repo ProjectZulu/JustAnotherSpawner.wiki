@@ -7,7 +7,7 @@
 * It only takes 1 argument: an array containing one string per NBT property to write. Please see [[PostSpawn Tags]] examples below to get a quick idea of how they work.
 * The usual format for the string is: 'PropertyName/N/value' where:
 ** '''PropertyName''' is whatever name the mod authors gave to the attribute
-** '''N''' is a number that defines the type of property (is PropertyName an integer? a string? a floating-point number? a boolean?) Refer to the [Minecraft NBT format](http://www.minecraftwiki.net/wiki/NBT_format) article for a list.
+** '''N''' is a number that defines the type of property (is PropertyName an integer? a string? a floating-point number? a boolean?) Refer to the [http://www.minecraftwiki.net/wiki/NBT_format Minecraft NBT format) article for a list.
 ** The '''value''' portion of the string is where you specify the property's new value.
 * Enclose each property/type/value combination within single quotes, as its own string. Separate additional strings with commas.
 
