@@ -1193,6 +1193,68 @@ Spawnlist entries will, for the most part, not automatically update to reflect c
 
 ### SpawnListEntries examples
 
+## EntityHandler folder
+
+Depending on the value of "Use_Universal_Entity_CFG" in SaveConfigGson.cfg, this folder will either contain 1 .cfg file per mob-adding mod ("Use_Universal_Entity_CFG": false), or a single file Universal.cfg with all mobs (true).
+
+### Structure (LivingHandler Fields)
+
+LivingHandler fields in JAS's configuration files are ways to complement, or override default mob spawning behavior.
+
+An entity's default behavior (its LivingHandler) is basically: _whatever the original author decided_. Most vanilla Minecraft entity spawning behaviors are documented in the Minecraft wiki (check individual mob pages), but if you're dealing with mods you will need to refer to the mod forums/documentation, ask questions and use Google to figure out how the author intended their creatures to behave.
+
+This can get complicated really quickly as sometimes behavior doesn't follow an obvious logic; in some cases, no one really knows how a mob is supposed to spawn. That information is no longer necessary as JAS lets us bypass existing LivingHandlers completely if needed.
+
+Newly-generated configurations have no LivingHandler overrides, and each mob will look like this:
+
+```
+    "arcticmobs.reiver": {
+      "Type-Enabled": "MONSTER-true",
+      "Contents": [
+        "arcticmobs.reiver"
+      ]
+    },
+```
+
+(The comma at the end will not be present for the last entity in the list.
+
+In addition to the "Type-Enabled" and "Contents", which must always be present, JAS lets us define additional properties for an entity's spawning behavior.
+
+Each LivingHandler property is a string containing an MVEL expression. See examples further below, or check the MVEL reference for more info. By default, JAS operates on the principle that **events are allowed to happen unless certain restrictions apply**. To simplify, each condition can be negated by using the not operator: !  
+
+* "Spawn Tag" defines exceptions that influence when a mob is allowed to spawn or not.
+** By default, those conditions will **prevent** a mob from spawning, the logic being: spawn is allowed _unless_ the mob is in a situation that meets my criteria for an exception. 
+** Another way of putting it: "spawn when these conditions are **not** met".
+* "Despawn Tags" defines when an entity is not eligible to despawn, following the logic above. By default, entities will despawn as soon as their cycle runs.
+* "InstantDespawn Tags" is checked only if an entity is eligible to despawn in the first place, via normal LivingHandlers or the Despawn Tags above. Influences conditions leading to entities quickly being wiped out, see the Pig example below. Again, follows the rule "instantly despawn _unless_" described above.
+* "PostSpawn Tags" are useful for working with the entities in certain mobs like Mo'Creatures, which only allow certain events/conditions to be checked _after_ the mob is created (other mobs usually allow checking before creation).
+* "Despawn Age" specifies a minimum age after which the entity becomes eligible to despawn. Useful to override the  _Min_Despawn_Time_ option in WorldGlobalProperties.cfg.
+* "Despawn Rate" defines the speed, in ticks, at which this entity should despawn once eligible.
+* "Entity Cap" is the maximum number of this entity that should be allowed to spawn in loaded chunks.
+
+Here's a live example for the vanilla Pig.
+
+```
+    "Pig": {
+      "Type-Enabled": "CREATURE-true",
+      "Spawn Operand": "OR",
+      "Spawn Tag": "obj.light<7",
+      "Despawn Tags": "block({'fence','nether_brick_fence'},{8,1,8},{0,0,0})",
+      "InstantDespawn Tags": "(obj.light>7)||(obj.torchlight>6)||(obj.playersInRange(1,6)>0)",
+      "Entity Cap": 20,
+      "Contents": [
+        "Pig"
+      ]
+    }
+```
+
+* Type-Enabled adds this entity to the CREATURE group (the 'true' is necessary).
+* Using "OR" as a spawn operand means "Tell JAS to override all of Minecraft's default spawning behavior regarding pigs."
+* Here, the Spawn Tag indicates pigs should spawn whenever they can, _except_ when the light level is below 7 (vanilla Minecraft usually spawns pigs at level 9 or above).  
+* The Despawn Tags specify that all pigs should despawn whenever they're checked for it, **unless** a wooden fence/nether block fence is located within 8 blocks of their front/back/sides. Also checks if there's a fence 1 block above/below it: helps prevent pigs from despawning when they jump around or climb/descend a level.
+* The InstantDespawn condition will only be checked if the pig is away from a fence, in the wild for example. It lets the pig despawn immediately when checked, _unless_ the ambient light level (outdoors) is above 7, or unless torchlight is above 6 (useful for indoor farms), or unless there's a player within 1-6 blocks (useful when leading a pig back home at night).
+* The EntityCap means no more than ~20 pigs total will be allowed within all chunks loaded in memory. (The actual number can be slightly more or less depending on other game variables.)
+
 ### EntityHandler examples
 
 Scenario: **Is there at tag that will make creatures such as crocodiles, alligators and beavers only spawn in water?**
