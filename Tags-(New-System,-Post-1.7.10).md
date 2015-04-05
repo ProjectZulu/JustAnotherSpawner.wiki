@@ -1,6 +1,8 @@
 JAS uses a Tag system powered by MVEL scripts to allow end users to customize JAS behaviour.
 
 ### Importing Old Tags
+This section only applies if you're converting old configurations to the new system. [Skip ahead](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29/behaviours) otherwise.
+
 Tags have been replaced with MVEL expressions. These are scripts based on Java syntax. See http://mvel.codehaus.org/Language+Guide+for+2.0.
 
 Old tags are imported from fileVersion=1.0 config files and automatically converted to the new expression format. The format is similar: `{spawn:sky}` is now just `sky()`.
