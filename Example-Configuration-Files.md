@@ -2,7 +2,7 @@ Setting up configuration files for JAS can be time consuming and confusing for t
 
 Keep reading for suggested configuration file downloads.
 
-* Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples CreatureType.cfg)
+* Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples)
 
 * Skip to examples for [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-examples)
 
