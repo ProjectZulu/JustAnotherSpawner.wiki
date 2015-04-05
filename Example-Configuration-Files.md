@@ -1,8 +1,18 @@
 Setting up configuration files for JAS can be time consuming and confusing for those who are new to the process. For many people, the first place they will want to start when setting up JAS is with BiomeGroups.cfg.  This is particularly true if using a mod that adds many biomes. Editing your BiomeGroups.cfg will allow you to group biomes together, drastically reducing the number of entries in each of your SpawnListEntries configuration files. 
 
-### Config file Downloads
+Keep reading for suggested configuration file downloads.
+
+* Skip to specific examples for [CreatureType.cfg | https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg]
+
+* Skip to examples for [SpawnListEntries | https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentriescfg]
+
+* Skip to examples for [EntityHandlers | https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentriescfg]
+
+### Config fileset Downloads
 
 Examples of working, edited configuration files have been provided by the community to help make it easier to set up your spawns. You may wish to study the configs for a visual example of how to set up your own JAS configuration, or you may just want to replace your own JustAnotherSpawner config folder entirely with these. 
+
+'''Please note some of these filesets are for previous versions of JAS and are best used to learn from and create your own. More recent sets will be provided when possible.'''
 
 [Dulciphi's](https://www.dropbox.com/s/uyag0m7kvyg7yy1/1.7.10%20new.zip?dl=0) -for Just Another Spawner 0.14.12 for Minecraft 1.7.10. Featuring BoP, Highlands, TwilightForest, Thaumcraft, ProjectZulu, MoCreatures, Animals+, Lycanites mobs and others. With a very reduced list of BiomeGroups divided very roughly along natural habitat lines. 
 
@@ -1178,3 +1188,9 @@ Spawnlist entries will, for the most part, not automatically update to reflect c
   }
 }
 ```
+
+# CreatureType.cfg examples
+
+# SpawnListEntries examples
+
+# EntityHandler examples
