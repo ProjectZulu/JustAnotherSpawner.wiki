@@ -1274,7 +1274,9 @@ Here's another example that changes the behavior and color of a Mo'Creatures bir
 * Like with the pig, the spawn operand indicates JAS must override Mo'Creatures default spawning behavior.
 * The spawn tag indicates the bird should spawn everywhere, unless it can see something else than sky, or the ambient light level is below 6.
 * The despawn tag prevents the bird from disappearing if it's tamed, or if it's caged within iron bars.
-* The PostSpawn Tags write an attribute to the bird after it's spawned, in this case changing its color to white. This forces all MoCreatures birds spawned in the game to be white. (There are ways to specify attributes per biome by changing the PostSpawn tags in SpawnListEntries, see below.)
+* The PostSpawn Tags write an attribute to the bird after it's spawned, in this case changing its color to white. This forces all MoCreatures birds spawned in the game to be white. (There are ways to specify attributes per biome by changing the PostSpawn tags in SpawnListEntries, see the specific example below.)
+
+### SpawnListEntries folder
 
 
 ### Solutions to specific problems
@@ -1289,5 +1291,3 @@ This reads as: spawn unless the single block below spawn point is not solid on t
 Which means spawn in liquid, water in this case, with a solid, non-opaque block below it and not a normal block or liquid above it. Even though I didn't test this, it should force these spawns to be in water that is a single cube deep. I'm not sure how air() or ground() will work with the spawn point in water so these guys will spawn underground without one of those tags. A light level tag or height tag may help.
 _Provided by AnvilPuncher_
 ***
-
-### SpawnListEntries folder
