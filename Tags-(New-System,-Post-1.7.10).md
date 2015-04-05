@@ -69,20 +69,20 @@ Access to the following fields are variables are provided and accessed in the fo
 
 Boolean functions check if a condition is true or false, and return that state.
 
+* boolean [[sky|ground_and_sky]]()
 * boolean [[ground|ground_and_sky]]()
 * boolean [[block]](String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
 * boolean [[block]](String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
 * boolean [[blockFoot]](String[N] blockKeys)
 * boolean [[blockFoot]](String[N] blockKeys, Integer[N] metas)
-* boolean [[normal]](Integer[3] searchRange, Integer[3] searchOffsets)
-* boolean [[liquid]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[normal|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[liquid|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[opaque|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
 * boolean [[solidside]](Integer side, Integer[3] searchRange, Integer[3] searchOffsets)
-* boolean [[opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
-* boolean [[ground|ground_and_sky]]()
 * boolean [[random]](int range, int offset, int maxValue) // True if [0, range - 1] + offset <= maxValue
 * boolean [[modspawn]]() // Calls default entity.getCanSpawnHere methods
-* boolean [[isTamed]]()
-* boolean [[isTameable]]()
+* boolean [[isTamed|tamed_tameable]]()
+* boolean [[isTameable|tamed_tameable]]()
 * boolean [[biome]](String biomeName, int[3] range, int[3] offset) // BiomeName can be G|group, A|attribute, or mapping.
 * boolean [[writenbt]](String[] nbtOperations)
 
