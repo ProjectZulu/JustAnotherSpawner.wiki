@@ -2,11 +2,13 @@ Setting up configuration files for JAS can be time consuming and confusing for t
 
 Keep reading for suggested configuration file downloads.
 
-* Skip to specific examples for [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples)
+* Skip to the [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples) file.
 
 * Skip to the [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-folder) folder.
 
 * Skip to the [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-folder) folder.
+
+* Skip to solutions and examples for [specific problems](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#solutions-to-specific-problems).
 
 ### Config fileset Downloads
 
@@ -1275,10 +1277,11 @@ Here's another example that changes the behavior and color of a Mo'Creatures bir
 * The PostSpawn Tags write an attribute to the bird after it's spawned, in this case changing its color to white. This forces all MoCreatures birds spawned in the game to be white. (There are ways to specify attributes per biome by changing the PostSpawn tags in SpawnListEntries, see below.)
 
 
-### Solutions to specific problems with EntityHandlers
+### Solutions to specific problems
 
 Scenario: **Is there at tag that will make creatures such as crocodiles, alligators and beavers only spawn in water?**
 
+In EntityHandlers, ensure the Spawn tag contains these conditions:
 "Spawn Tag" : "!solidside(1,{0,0,0},{0,-1,0})||!liquid({0,0,0},{0,0,0})||liquid({0,0,0},{0,1,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
 
 This reads as: spawn unless the single block below spawn point is not solid on the top side, the single block at spawn point is not liquid, the single block above the spawn point is liquid, the single block above the spawn point is a normal cube, or the single block below the spawn point is not opaque.
