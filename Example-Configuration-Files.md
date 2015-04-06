@@ -14,7 +14,7 @@ Keep reading for suggested configuration file downloads.
 
 Examples of working, edited configuration files have been provided by the community to help make it easier to set up your spawns. You may wish to study the configs for a visual example of how to set up your own JAS configuration, or you may just want to replace your own JustAnotherSpawner config folder entirely with these. 
 
-'''Please note some of these filesets are for previous versions of JAS and are best used to learn from and create your own. More recent sets will be provided when possible.'''
+_Please note some of these filesets are for previous versions of JAS and are best used to learn from and create your own. More recent sets will be provided when possible._
 
 [Dulciphi's](https://www.dropbox.com/s/uyag0m7kvyg7yy1/1.7.10%20new.zip?dl=0) -for Just Another Spawner 0.14.12 for Minecraft 1.7.10. Featuring BoP, Highlands, TwilightForest, Thaumcraft, ProjectZulu, MoCreatures, Animals+, Lycanites mobs and others. With a very reduced list of BiomeGroups divided very roughly along natural habitat lines. 
 
@@ -1221,6 +1221,9 @@ Newly-generated configurations have no LivingHandler overrides, and each mob's d
 In addition to the "Type-Enabled" and "Contents", which must always be present, JAS lets us define additional properties for an entity's spawning behavior.
 
 Each LivingHandler property is a string containing an MVEL expression. See examples further below, or check the MVEL reference for more info. By default, JAS operates on the principle that **events are allowed to happen unless certain restrictions apply**. To simplify, each condition can be negated by using the not operator: !  
+
+_**Note:**_ Please make sure you copy the names of each bolded property exactly as indicated below, with spaces and plural S as shown. JAS will simply ignore, and delete any lines containing properties it does not recognize.
+Also note that property names should be enclosed in double quotes, the same with their values. See examples further below.
 
 * **Spawn Tag** defines exceptions that influence when a mob is allowed to spawn or not.
 ** By default, those conditions will **prevent** a mob from spawning, the logic being: spawn is allowed _unless_ the mob is in a situation that meets my criteria for an exception. 
