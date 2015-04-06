@@ -3,8 +3,8 @@ Frequently Asked Questions
 * [[Does this replace the Vanilla Spawn System? | FAQ#does-this-replace-the-vanilla-spawn-system]]
 * [[Why do some spawnlists show 0-0-0-0 when I know it can spawn? | FAQ#why-do-some-spawnlists-show-0-0-0-0-when-i-know-it-can-spawn]]
 * [[Are there any major deviations from how the Vanilla system functions? | FAQ#are-there-any-major-deviations-from-how-the-vanilla-system-functions]]
-* [[Does JAS provide spawn eggs or mob spawners?  | FAQ#Does-jas-provide-spawn-eggs-or-mob-spawners]]
-* [[Minecraft crashes after I edit my configuration files. Why? | FAQ#Minecraft-crashes-after-i-edit-my-configuration-files-why]]
+* [[Does JAS provide spawn eggs or mob spawners?  | FAQ#does-jas-provide-spawn-eggs-or-mob-spawners]]
+* [[Minecraft crashes after I edit my configuration files. Why? | FAQ#minecraft-crashes-after-i-edit-my-configuration-files-why]]
 
 ### Does this replace the Vanilla Spawn System?
 A. No. JAS operates in parallel with the vanilla spawner.
