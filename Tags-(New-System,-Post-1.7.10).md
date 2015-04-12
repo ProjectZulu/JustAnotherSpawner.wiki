@@ -2,18 +2,18 @@ JAS uses a Tag system powered by MVEL scripts to allow end users to customize JA
 
 ## Contents
 
-[Importing Old Tags](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#importing-old-tags)
-[Behaviours](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#behaviours)
-[Behaviour examples](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#behaviour-examples)
-[MVEL script tags](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#mvel-script-tags)
-[Variables](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#variables)
-[Common functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#common-functions)
-[Legacy tag functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#legacy-tag-functions)
-[Objective functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#objective-functions)
-[Utility functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#utility-functions)
-[World access functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#world-acc-functions)
-[Count access functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#count-acc-functions)
-[Time functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#time-functions)
+[Importing Old Tags](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#importing-old-tags)<br>
+[Behaviours](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#behaviours)<br>
+[Behaviour examples](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#behaviour-examples)<br><br>
+[MVEL script tags](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#mvel-script-tags)<br>
+[Variables](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#variables)<br>
+[Common functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#common-functions)<br>
+[Legacy tag functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#legacy-tag-functions)<br>
+[Objective functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#objective-functions)<br>
+[Utility functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#utility-functions)<br>
+[World access functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#world-acc-functions)<br>
+[Count access functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#count-acc-functions)<br>
+[Time functions](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-%28New-System%2C-Post-1.7.10%29#time-functions)<br>
 
 ### Importing Old Tags
 This section only applies if you're converting old configurations to the new system. [Skip ahead](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Tags-(New-System,-Post-1.7.10)#behaviours) otherwise.
