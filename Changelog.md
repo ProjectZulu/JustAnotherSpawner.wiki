@@ -1,3 +1,4 @@
+* [[v0.17 | Changelog#just-another-spawner-v017]]
 * [[v0.16 | Changelog#just-another-spawner-v016]]
 * [[v0.15 | Changelog#just-another-spawner-v015]]
 * [[v0.14 | Changelog#just-another-spawner-v014]]
