@@ -167,4 +167,4 @@ Access to the current entity count
 #### Time functions
 
 * long wrld.totalTime() // Total time for the world
-* long wrld.timeofDay() // The current world time in ticks, ranging from 0 to 23999. See http://minecraft.gamepedia.com/Day-night_cycle for time periods.
+* long wrld.timeOfDay() // The current world time in ticks, ranging from 0 to 23999. See http://minecraft.gamepedia.com/Day-night_cycle for time periods.
