@@ -153,6 +153,8 @@ Access to certain function similar to native world functions modders have access
 * ChunkCoordinates wrld.originPos() // Server Spawn point
 * boolean wrld.skyVisibleAt(int coordX, int coordY, int coordZ) // call to World.canBlockSeeSky(int coordX, int coordY, int coordZ)
 * int wrld.dimension() // Current Dimension, 0 == overworld
+* long wrld.totalTime() // Total time for the world
+* long wrld.timeOfDay() // The current world time in ticks, ranging from 0 to 23999. See http://minecraft.gamepedia.com/Day-night_cycle for time periods.
 
 #### Count-Acc Functions
 Access to the current entity count
@@ -165,6 +167,17 @@ Access to the current entity count
 * int count.clodCount(String entityType) // Number of CreatureType in a 2x2 chunk radius, same area used in BiomeCap
 
 #### Time functions
-
-* long wrld.totalTime() // Total time for the world
-* long wrld.timeOfDay() // The current world time in ticks, ranging from 0 to 23999. See http://minecraft.gamepedia.com/Day-night_cycle for time periods.
+* int time.timeOfDay(); // Time of the day between [0, 24000) 
+* boolean time.isMidnight(); // 1 Hour before & after 18000
+* boolean time.isAfternoon(); // 1 Hour before & after 6000
+* boolean time.isDawn(); // 1 Hour before & after 0000
+* boolean time.isDusk(); // 1 Hour before & after 12000
+* int time.moonPhase(); // Moon phase from [0 == Full Moon, 7 == Waxing Gibbous]
+* boolean time.isFullMoon(); // Obvious names, otherwise see Minecraft wiki Day/Night Cycle
+* boolean time.isWaningGibbous();
+* boolean time.isLastQuarter();
+* boolean time.isWaningCrescent();
+* boolean time.isNewMoon();
+* boolean time.isWaxingCrescent();
+* boolean time.isFirstQuarter();
+* boolean time.isWaxingGibbous();
