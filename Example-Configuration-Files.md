@@ -1293,4 +1293,31 @@ This reads as: spawn unless the single block below spawn point is not solid on t
 
 Which means spawn in liquid, water in this case, with a solid, non-opaque block below it and not a normal block or liquid above it. Even though I didn't test this, it should force these spawns to be in water that is a single cube deep. I'm not sure how air() or ground() will work with the spawn point in water so these guys will spawn underground without one of those tags. A light level tag or height tag may help.
 _Provided by AnvilPuncher_
+
+### Event Spawns ###
+
+Inside the EventSpawns folder (located under config\JustAnotherSpawner\WorldSettings\BASIC\DEFAULT\EventSpawns) there is a file named "default". By default this file will not do anything because it has no file extension, however we can use this file as a template by renaming it to "default.cfg" or some other name of your choosing. 
+
+**Sleep:**  
+The following example will spawn a Zombie and a Skeleton nearby if a player tries to sleep when it is already not safe to sleep, unless there is another player close by. In other words, if clicking on the bed would return the message "You may not sleep now. There are monsters nearby." AND no other player is within 15 blocks on the x,z axes, the spawn event will be triggered. The Zombie will be spawned 2 blocks away in a random horizontal direction, and the Skeleton will spawn 5 blocks above the Zombie. It won't be so bad if you have a roof but it's best to check for lurking creepers before you attempt to sleep.
+```
+[
+  {
+    "trigger": "SLEEP",
+    "expression": "if(sleepResultNotSafe()&&obj.playersInRange(0,15)<=1){ spawn('Zombie').offset(2).alsoSpawn('Skeleton',0,5,0) }"
+  }
+]
+```  
+  
+This next example will spawn a Zombie and a Phantom nearby if a player tries to sleep prior to 8pm Minecraft time, EVEN IF it's otherwise safe to sleep, unless that player is within 200 blocks of original spawn. Note: must have Lycanite's Mobs installed in order to spawn Phantom. Also note that Lycanite's Phantoms can pass through roofs and walls.
+```
+[
+  {
+    "trigger": "SLEEP",
+    "expression": "if(sleepResultOk()&&obj.origin>200&&time.timeOfDay<14000){ spawn('Zombie').offset(2).alsoSpawn('shadowmobs.phantom',0,5,0) }"
+
+  }
+]
+```
+Be aware that [Minecraft's day/night cycle](http://minecraft.gamepedia.com/File:Day_Night_Clock_24h.png) begins and ends at sunrise (0-24000). 
 ***
