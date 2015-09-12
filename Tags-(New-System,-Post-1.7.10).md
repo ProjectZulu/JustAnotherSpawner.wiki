@@ -85,7 +85,7 @@ Access to the following fields are variables are provided and accessed in the fo
 * entity: The entity to be spawned (not present during CreatureType processing)
 
 #### Common Functions
-
+These functions are all deprecated and will eventually be removed. Equivalent functions have been created Ctrl+F the function name to find its replacement.
 Boolean functions check if a condition is true or false, and return that state.
 
 * boolean [[sky|ground_and_sky]]()
@@ -119,9 +119,10 @@ Plenty of old-style tag equivalents that are less useful now that expressions ca
 * boolean lgcy.players(int[2] searchRange, int[2] minMaxBounds)
 * boolean lgcy.entities(String[N] searchNames, int[2] searchRange, int[2] minMaxBounds)
 * boolean lgcy.difficulty(int desiredDifficulty)
+* boolean lgcy.random(int range, int offset, int maxValue) // True if [0, range - 1] + offset <= maxValue
 
 #### Objective Functions
-These do not return boolean values, but quantities of values at spawn location
+These do not generally return boolean values, but quantities of values at spawn location
 * String obj.block() // returns name of block
 * int obj.light() // returns light level
 * int obj.torchlight()
@@ -132,6 +133,8 @@ These do not return boolean values, but quantities of values at spawn location
 * int obj.playersInRange(int minRange, int maxRange) // Number of players in sphere specfified by min/max range
 * int obj.countEntitiesInRange(String[N] searchNames, int minRange, int maxRange) // Number of players in sphere specfified by min/max range, searchName is FML name
 * int obj.countJASEntitiesInRange(String[N] searchNames, int minRange, int maxRange) // Number of players in sphere specfified by min/max range, searchName is JAS name
+* boolean obj.sky()
+* boolean obj.ground()
 
 #### Utility Functions
 Less useful tags used by other tags internally or by advanced users
@@ -181,3 +184,31 @@ Access to the current entity count
 * boolean time.isWaxingCrescent();
 * boolean time.isFirstQuarter();
 * boolean time.isWaxingGibbous();
+
+#### Search functions
+* boolean [[block]](String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[block]](String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[blockFoot]](String[N] blockKeys)
+* boolean [[blockFoot]](String[N] blockKeys, Integer[N] metas)
+* boolean [[normal|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[liquid|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[opaque|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[solidside]](Integer side, Integer[3] searchRange, Integer[3] searchOffsets)
+* boolean [[biome]](String biomeName, int[3] range, int[3] offset) // BiomeName can be G|group, A|attribute, or mapping.
+
+SearchPattern can be "CUBE" or "HOLLOW". CUBE searches all blocks within the search able area. HOLLOW only searches the outer edge.
+* boolean [[block]](String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[block]](String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[normal|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[liquid|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[opaque|normal_liquid_opaque]](Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[solidside]](Integer side, Integer[3] searchRange, Integer[3] searchOffsets, String searchPattern)
+* boolean [[biome]](String biomeName, int[3] range, int[3] offset, String searchPattern) // BiomeName can be G|group, A|attribute, or mapping.
+
+#### Entity functions
+* boolean ent.modspawn() // Calls default entity.getCanSpawnHere methods
+* boolean ent.isTamed()
+* boolean ent.isTameable()
+
+#### NBT functions
+* boolean writenbt(String[] nbtOperations)
