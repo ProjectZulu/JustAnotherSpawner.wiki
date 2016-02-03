@@ -1,7 +1,7 @@
-## Important Pages
+## Table Of Contents
 * [[ Main Page | Home]]
-* [[ Frequently Asked Questions | FAQ]]
-* [[ Introduction to Spawning | Spawning 101]]
+* [[ FAQ | FAQ]]
+* [[ Spawning 101 | Spawning 101]]
 * [[ The JAS Spawner | JAS Spawner]]
 * [[ Biome Groupings | BiomeGroups]]
 * [[ Living Grouping | LivingGroups]]
