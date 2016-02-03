@@ -1,5 +1,5 @@
 ## Table Of Contents
-* [[ Forward | Home]]
+* [[ Forward | Forward]]
 * [[ FAQ | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS Spawner | JAS Spawner]]
