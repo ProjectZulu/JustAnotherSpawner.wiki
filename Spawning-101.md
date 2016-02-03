@@ -1,4 +1,4 @@
-This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS, they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts, skip to the [[JAS specific spawning system | JAS-Spawner]].
+This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS; they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts, skip to the [[JAS specific spawning system | JAS-Spawner]].
 
 Minecraft refers to spawning as placing both players and mobs into the game world. When JAS talks about spawning, it refers specifically to the part of Minecraft responsible for "Spawning" entities **WITHOUT** player interaction. This means no spawners, blocks, mod items or from other entities.
 
