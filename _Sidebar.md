@@ -2,7 +2,7 @@
 * [[ Forward | Home]]
 * [[ FAQ | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
-* [[ The JAS Spawner | JAS Spawner]]
+* [[ JAS Spawner | JAS Spawner]]
 * [[ Biome Groupings | BiomeGroups]]
 * [[ Living Grouping | LivingGroups]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
