@@ -1,13 +1,15 @@
-This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS, they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts skip to the JAS specific spawning system.[[the page on the JAS spawner | JAS-Spawner]].
+This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS, they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts, skip to the [[JAS specific spawning system | JAS-Spawner]].
 
+Minecraft refers to spawning as placing both players and mobs into the game world. When JAS talks about spawning, it refers specifically to the part of Minecraft responsible for "Spawning" entities **WITHOUT** player interaction. This means no spawners, blocks, mod items or from other entities.
 
-"Spawning refers to players and mobs being created and placed in the game world." - Minecraft Forum Wiki
+The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
 
-When talking about spawning, we need to be clear what spawning we are talking about. Spawning can refer to a wide variety of vanilla activity i.e. spawn eggs, item drops, slimes splitting, etc. What we refer to as the spawn system is that part of Minecraft that spawns entities without interaction; not through blocks, items, players, or other entities.
+**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by group an entity belongs to, which we will cover in detail in the JAS spawning system.  Second, and most importantly for understanding what spawning we are talking about is that Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
 
-The spawning system has two modes: Passive spawning and Chunk Spawning. Passive spawning occurs every so many ticks; this is what is responsible for the majority of spawning in Minecraft. For example, this is responsible for spawning zombies at night or bats underground. Chunk spawning is only done when the first time a chunk is generated.
+**Chunk spawning.** Is only done when the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the rates set to the groups or individual entities (which we cover under JAS spawning).
 
-The spawning system works by creating a list in each biome for every spawn category. Then placed entities into each of these lists with their relative spawn rates (chance to spawn). For each category spawn cycle, the biome at the location is called and an entity chosen from the list for that category is attempted to be spawned.
+The spawning system works by first creating a "spawn list" which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based on the groups spawn cap and how many already exist. Lastly, the chosen entity is attempted to be spawned, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
+
 * [Spawning Categories](#categories)
 * [Passive Spawning](#passive)
 * [Chunk Spawning](#chunk)
@@ -16,15 +18,16 @@ The spawning system works by creating a list in each biome for every spawn categ
 
 <a name="categories"></a>
 ## Entity Types
-The vanilla spawning system has 4 types; Monster, Creature, Ambient, and WaterCreature. It is possible for entities to not belong to any creature category. JAS comes preprogrammed with the 4 vanilla types as well as Underground and OpenSky.
+The vanilla spawning system has 4 groups any entity can belong to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. It is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or mod to which it belongs to taking over the spawning of the entity. JAS has 2 additional groups, **UNDERGROUND**and **OPENSKY**. Users can create their own groups as well.
 
 ###Properties
 #### Spawn Cap
-<br>The Spawn cap controls the maximum number mobs of a type that are allowed to spawn. Whether more entities will be spawned is determined by the expression:
+<br>The Spawn cap controls the maximum number mobs allowed from any given group. Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT also calculates chunks, entity specific caps and then divides by 256 (maximum distance for spawning?) determined by the expression:
 <br>`NumberOfEntity <= CategorySpawnFactor * #LoadedChunks / 256`
-<br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If mulitple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
+What this means in the real world is that using JAS allows any extra entity spawns to be negligible, so setting MOC sharks to 3 might yield 4 and if your then allowing more chunks to be GENERATED then chunk spawning will occur and you MAY get the chunk spawns added to your total until the despawn cycle occurs at which point all loaded entities will be counted and excess mobs removed as long as they are at a "despawn" range (this also covered under JAS spawning).
+<br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If multiple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
 #### Spawn Rate
-<br>The Spawn rate sets how often the spawn cycle is processed for the given category.
+<br>The Spawn rate sets how often the spawn cycle is processed for the given group.
 
 #### Default Values
 
@@ -41,10 +44,10 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="passive"></a>
 ## Passive Spawning
-Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawning spawning is:
+Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawn cycle is:
 
 ```
-  For each ServerTick
+  For each GameTick
     Exit loop if no EntityTypes are ready to go (X ticks based on CreatureType.CFG)
 	Count Entities in World & Determine chunks for spawning; noting number of each EntityType and # of each EntityClass
 	For each EntityType
