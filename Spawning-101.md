@@ -4,11 +4,11 @@ Minecraft refers to spawning as placing both players and mobs into the game worl
 
 The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
 
-**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by group an entity belongs to, which we will cover in detail in the JAS spawning system.  Second, and most importantly for understanding what spawning we are talking about is that Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to, which we will cover in detail in the JAS spawning system.  Second, and most importantly for understanding what spawning we are talking about is that Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
 
-**Chunk spawning.** Is only done when the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the rates set to the groups or individual entities (which we cover under JAS spawning).
+**Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the rates set to the groups or individual entities (which we also cover under JAS spawning).
 
-The spawning system works by first creating a "spawn list" which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based on the groups spawn cap and how many already exist. Lastly, the chosen entity is attempted to be spawned, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
+The spawning system works by first creating a "spawn list"; which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its own spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based on the groups spawn cap and how many already exist. Lastly, the chosen entity is attempted to be spawned, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
 
 * [Spawning Categories](#categories)
 * [Passive Spawning](#passive)
@@ -18,13 +18,13 @@ The spawning system works by first creating a "spawn list" which is a list of en
 
 <a name="categories"></a>
 ## Entity Types
-The vanilla spawning system has 4 groups any entity can belong to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. It is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or mod to which it belongs to taking over the spawning of the entity. JAS has 2 additional groups, **UNDERGROUND**and **OPENSKY**. Users can create their own groups as well.
+The vanilla spawning system has 4 groups any entity can belong to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. It is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in JAS spawning). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
 
 ###Properties
 #### Spawn Cap
-<br>The Spawn cap controls the maximum number mobs allowed from any given group. Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT also calculates chunks, entity specific caps and then divides by 256 (maximum distance for spawning?) determined by the expression:
+<br>The Spawn cap controls the maximum number of mobs allowed from any given group. Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT also calculates chunks, entity specific caps and then divides by 256 (maximum distance for spawning?) determined by the expression:
 <br>`NumberOfEntity <= CategorySpawnFactor * #LoadedChunks / 256`
-What this means in the real world is that using JAS allows any extra entity spawns to be negligible, so setting MOC sharks to 3 might yield 4 and if your then allowing more chunks to be GENERATED then chunk spawning will occur and you MAY get the chunk spawns added to your total until the despawn cycle occurs at which point all loaded entities will be counted and excess mobs removed as long as they are at a "despawn" range (this also covered under JAS spawning).
+What this means in the real world is that using JAS allows any extra entity spawns to be negligible, so setting MOC sharks to 3 might yield 4 and if your then also causing more chunks to be GENERATED then chunk spawning will occur as well, and you MAY get the chunk spawns added to your total until the despawn cycle occurs at which point all loaded entities will be counted and excess mobs removed as long as they are at a "despawn" range (this also covered under JAS spawning).
 <br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If multiple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
 #### Spawn Rate
 <br>The Spawn rate sets how often the spawn cycle is processed for the given group.
@@ -47,11 +47,11 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawn cycle is:
 
 ```
-  For each GameTick
+  For each **GameTick**
     Exit loop if no EntityTypes are ready to go (X ticks based on CreatureType.CFG)
 	Count Entities in World & Determine chunks for spawning; noting number of each EntityType and # of each EntityClass
 	For each EntityType
-	  If #EntityType < Type Cap
+	  If #EntityType < Group Cap
 	    For each Spawnable Chunk
 		  Select Starting Position for spawning
 		  Exit loop if EntityType spawn rules cannot spawn at position
@@ -69,19 +69,19 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 ### Properties
 * Max Pack Size
-<br> As hinted at above, this property sets the maximum amount of entity that will spawn in a single passive spawn pass. This effectively means that it controls the density of the spawned entities.
+<br> This property sets the maximum amount of entities that will spawn in a single passive spawn pass in groups called "Packs". Think of a pack of wolves, which is a certain number of wolves standing close together (a group).  This effectively controls the density of the spawned entities.
 
 <a name="chunk"></a>
 ## Chunk Spawning
-Less prevalent than Passive Spawning as they only generate with a new chunk. In vanilla these only occur for the Creature Spawn type (though these can occur for any EntityType if configured via CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not empty some creatures are placed into the world on creation.
+When a new chunk is generated, chunk spawning occurs. As stated earlier, this ONLY occurs upon a chunk being generated, not reloaded. In vanilla these only occur for the Creature Spawn Group (though these can occur for any EntityType if configured via JAS CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not empty some creatures are placed into the world on creation.
 
 ### Properties
 * Min and Max Chunk Pack Size
-<br> As with Passive spawning, this pair of properties sets the minimum and maximum amount of the entity that will spawn in a single chunk spawn pass. This effectively means that it controls the density of the spawned entities. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of iterations are performed it is not unlikely.
+<br> This pair of properties sets the minimum and maximum amount of the entity that will spawn in a single chunk spawn pass. In other words, this determines the minimum and maximum size of the PACK. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of attempts are performed it is not unlikely.
 
 <a name="despawning"></a>
 ## Persistence & Despawning
-Most Entities in Minecraft after a certain period of time, have a chance to cease to exist: despawn. This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
+Most Entities in Minecraft after a certain period of time, have a **chance** to despawn (cease to exist, poof). This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
 
 ### Persistence
 There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method. JAS utilizing a [[ tag system | Tags-(Old-System,-Before-1.7.10)]] to allow users to overwrite the modder specified despawn method.
