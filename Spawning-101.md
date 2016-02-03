@@ -73,7 +73,9 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 <a name="chunk"></a>
 ## Chunk Spawning
-When a new chunk is generated, chunk spawning occurs. As stated earlier, this ONLY occurs upon a chunk being generated, not reloaded. In vanilla these only occur for the Creature Spawn Group (though these can occur for any EntityType if configured via JAS CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20sec) so to create a world that is not empty some creatures are placed into the world on creation.
+When a new chunk is generated, chunk spawning occurs. As stated earlier, this ONLY occurs upon a chunk being generated, not reloaded. In vanilla these only occur for the Creature Spawn Group (though these can occur for any EntityType if configured via JAS CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20 sec) so to create a world that is not empty some creatures are placed into the world on creation.
+What is a chunk. A "Chunk" consists of an area 16 blocks wide, 16 blocks long and 128 blocks deep for a total of 32,768 total blocks. This is important when determining mob spawning as mobs and their respective caps are affected by how many chunks are allowed to have spawns. 
+The JAS 101 section explains its affects in greater detail, for now just remember that if you were to allow entities to spawn 8 chunks away, that would be 128 blocks away in every directions (still only 128 blocks deep).
 
 ### Properties
 * Min and Max Chunk Pack Size
@@ -82,6 +84,7 @@ When a new chunk is generated, chunk spawning occurs. As stated earlier, this ON
 <a name="despawning"></a>
 ## Persistence & Despawning
 Most Entities in Minecraft after a certain period of time, have a **chance** to despawn (cease to exist, poof). This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
+Spawning Ranges are covered under JAS 101 as they tie directly into one of the many features of JAS. Control.
 
 ### Persistence
 There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method. JAS utilizing a [[ tag system | Tags-(Old-System,-Before-1.7.10)]] to allow users to overwrite the modder specified despawn method.
