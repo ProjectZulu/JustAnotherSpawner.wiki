@@ -1,6 +1,6 @@
 ## Table Of Contents
 * [[ JAS Intro | JAS-Intro]]
-* [[ FAQ | FAQ]]
+* [[ FAQ's | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 | JAS 101]]
 * [[ Biome Groupings | BiomeGroups]]
