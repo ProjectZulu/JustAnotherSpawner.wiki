@@ -1,5 +1,5 @@
 ## Table Of Contents
-* [[ Forward | Forward]]
+* [[ JAS Intro | JAS-Intro]]
 * [[ FAQ | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 | JAS 101]]
