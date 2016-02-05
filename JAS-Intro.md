@@ -23,7 +23,7 @@ Do take time to go through the [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JA
 
 By design, it works the same as its vanilla counterpart, but allows for far greater customization and hence possibilities by exposing many of the properties that are involved in the spawning of entities and gives the user the ability to alter or manipulate those properties to allow for truly custom spawning of  your entities
 
-JAS allows you to change the way mobs spawn, where they spawn, how they spawn, what makes them spawn, combinations of any of those and much, much more
+JAS allows you to change the way mobs spawn, where they spawn, how they spawn, what makes them spawn, combinations of any of those and much, much more.
 
 ## How it wokrs.
 
