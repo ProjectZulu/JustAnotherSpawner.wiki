@@ -6,7 +6,7 @@ Minecraft refers to spawning as placing both players and mobs into the game worl
 
 The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
 
-**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to, which we will cover in detail in the [[JAS 101 | JAS-101]].  Second, and most importantly; for understanding what spawning we are talking about, is that Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to, which we will cover in detail in [[JAS 101 | JAS-101]].  Second, and most importantly; for understanding what spawning we are talking about, is that Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
 
 **Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the rates set to the groups or individual entities (which we also cover under [[JAS 101 | JAS-101]]).
 
