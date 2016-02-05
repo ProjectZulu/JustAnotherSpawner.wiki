@@ -1,7 +1,8 @@
 
 ## DON’T PANIC
 
-Sound familiar? and think how much it save Arthur Dent?
+Sound familiar? and think those very words saved the life of Arthur Dent.
+
 So many people say JAS has a high learning curve and too complicated, nonsense I say. To become a master JASser may take some practice, but it's only difficult to the untrained eye and this is where we train that eye. JAS has its share of masters, including the author of JAS whom is VERY active, and they are all willing and able to help everyone through the so-called "learning curve." how can you fret? Your toughest problems can be solved with a little patience. Of course if you complete everything in the wiki I am sure you will be answering your share of questions too. 
 
 Here you will find samples and entire config files for the most popular mods. So, if you are looking for some quick answers and help to get rolling, check out the [[ Samples | Samples]] page and the [[ Coding | Coding]] page for both samples and complete config files. Also head over to the forum, you can talk to the pros, ask questions and even post ideas for changes. Yeah, the author really does make changes you ask for just check the 129+ pages for yourself. 
