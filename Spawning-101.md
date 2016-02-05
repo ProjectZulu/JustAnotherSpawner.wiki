@@ -32,7 +32,7 @@ What this means in the real world is that using JAS allows any extra entity spaw
 <br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If multiple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
 
 #### Spawn Rate
-<br>The Spawn rate sets how often the spawn cycle is processed for the given group.
+The Spawn rate sets how often the spawn cycle is processed for the given group.
 
 #### Default Values
 
