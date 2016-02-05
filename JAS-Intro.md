@@ -9,7 +9,7 @@ Here you will find samples and entire config files for the most popular mods. So
 
 Throughout the pages of this wiki you will find helpful hints, examples and links to other sights, and other places within the wiki. It is a constant work in progress, and as such you may find links in red (broken or not finished) and you are encouraged to finish them if you can or report them in the [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14?page=128).
 
-If you love Minecraft, the exploring, the different types of things you can do, and how the creatures make and break a Minecraft experience, then you need to know how to hand the creatures. Knowing how to JAS means you can have a world so robust with creatures, monsters and yes, even ocean life that you will not know how you lived without it.
+If you love Minecraft; the exploring, the different types of things you can do, and how the creatures make and break a Minecraft experience, then you need to know how to handle those creatures. Just installing 4 or 5 mob mods and your world is easily out of control. Knowing how to JAS means you can have a world so robust with creatures, monsters and yes, even ocean life that you will not know how you lived without it.
 
 ## What JAS does not do
 
