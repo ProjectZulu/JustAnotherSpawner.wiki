@@ -7,7 +7,7 @@ Frequently Asked Questions
 * [[Minecraft crashes after I edit my configuration files. Why? | FAQ#minecraft-crashes-after-i-edit-my-configuration-files-why]]
 
 ### Does this replace the Vanilla Spawn System?
-A. No. JAS operates in parallel with the vanilla spawner.
+A. No. JAS operates in parallel with the vanilla spawner. See [[JAS 101 |JAS 101]].
 
 ### Why do some spawnlists show 0-0-0-0 when I know it can spawn?
 A. They are not set to spawn in the vanilla spawn system. This can be confirmed by looking at LoggingProperties.cfg. Either the mod uses its own spawning system or they have some other special scenario to spawn the entities i.e. from mob spawners.
