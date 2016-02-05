@@ -1,7 +1,7 @@
 
 ## DON’T PANIC
 
-Sound familiar? and think those very words saved the life of Arthur Dent.
+Sound familiar? and think those very words saved the life of Arthur Dent. well, that a towel and his friend but close enough.
 
 So many people say JAS has a high learning curve and too complicated, nonsense I say. To become a master JASser may take some practice, but it's only difficult to the untrained eye and this is where we train that eye. JAS has its share of masters, including the author of JAS whom is VERY active, and they are all willing and able to help everyone through the so-called "learning curve." how can you fret? Your toughest problems can be solved with a little patience. Of course if you complete everything in the wiki I am sure you will be answering your share of questions too. 
 
