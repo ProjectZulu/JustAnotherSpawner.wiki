@@ -10,7 +10,7 @@ JAS adds an entity spawning system that runs in parallel with the vanilla system
 
 JAS will import settings from entities that are declared in Minecraft, including those added by mods, and set them to spawn within JAS. 
 
-So pull up a chair, put your reading glasses on, grab a drink, and head over to the [JAS Intro | JAS Intro]
+So pull up a chair, put your reading glasses on, grab a drink, and head over to the [[JAS Intro | JAS Intro]] page.
 
 <a name="license"></a>
 ## What License is this under?
