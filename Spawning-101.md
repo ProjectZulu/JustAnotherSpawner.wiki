@@ -21,15 +21,16 @@ The spawning system works by first creating a "spawn list"; which is a list of e
 * [Structure Spawning](#structure)
 
 <a name="categories"></a>
-## Entity Types
-The vanilla spawning system has 4 groups any entity can belong to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. It is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in JAS spawning). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
+## Entity Types (or groups)
+The vanilla spawning system has 4 groups every entity belongs to in order to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. When adding mods it is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in JAS spawning). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
 
 ###Properties
 #### Spawn Cap
-<br>The Spawn cap controls the maximum number of mobs allowed from any given group. Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT also calculates chunks, entity specific caps and then divides by 256 (maximum distance for spawning?) determined by the expression:
-<br>`NumberOfEntity <= CategorySpawnFactor * #LoadedChunks / 256`
-What this means in the real world is that using JAS allows any extra entity spawns to be negligible, so setting MOC sharks to 3 might yield 4 and if your then also causing more chunks to be GENERATED then chunk spawning will occur as well, and you MAY get the chunk spawns added to your total until the despawn cycle occurs at which point all loaded entities will be counted and excess mobs removed as long as they are at a "despawn" range (this also covered under JAS spawning).
+<br>The Spawn cap controls the maximum number of mobs allowed from any given group. For example, the MONSTER group has a max cap of 70 (which can be changed). Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT is more of a close proximate. there could be 22 or 28. This is party due to the way mobs spawn in, different tick counts and other variants covered in JAS 101 and JAS 102.
+
+What this means in the real world is that using JAS allows any extra entity spawns to be negligible, so setting MOC sharks to 3 might yield 4 and if your then also causing more chunks to be GENERATED then chunk spawning will occur as well, and you MAY get the chunk spawns added to your total until the despawn cycle occurs at which point all loaded entities will be counted and excess mobs removed as long as they are at a "despawn" range (this also covered under JAS 101).
 <br> On a multiplayer server, it counts all chunks loaded within a certain distance of all players. Each chunk, however, is only counted once. If multiple players are standing within the same area there are fewer loaded chunks than if the players are standing far apart.
+
 #### Spawn Rate
 <br>The Spawn rate sets how often the spawn cycle is processed for the given group.
 
