@@ -54,7 +54,7 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 ```
   For each **GameTick**
     Exit loop if no EntityTypes are ready to go (X ticks based on CreatureType.CFG)
-	Count Entities in World & Determine chunks for spawning; noting number of each EntityType and # of each EntityClass
+      Count Entities in World & Determine chunks for spawning; noting number of each EntityType and # of each EntityClass
 	For each EntityType
 	  If #EntityType < Group Cap
 	    For each Spawnable Chunk
@@ -74,7 +74,7 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 
 ### Properties
 * Max Pack Size
-<br> This property sets the maximum amount of entities that will spawn in a single passive spawn pass in groups called "Packs". Think of a pack of wolves, which is a certain number of wolves standing close together (a group).  This effectively controls the density of the spawned entities.
+This property sets the maximum amount of entities that will spawn in a single passive spawn pass in groups called "Packs". Think of a pack of wolves, which is a certain number of wolves standing close together (a group).  This effectively controls the density of the spawned entities.
 
 <a name="chunk"></a>
 ## Chunk Spawning
@@ -84,7 +84,7 @@ The JAS 101 section explains its affects in greater detail, for now just remembe
 
 ### Properties
 * Min and Max Chunk Pack Size
-<br> This pair of properties sets the minimum and maximum amount of the entity that will spawn in a single chunk spawn pass. In other words, this determines the minimum and maximum size of the PACK. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of attempts are performed it is not unlikely.
+This pair of properties sets the minimum and maximum amount of the entity that will spawn in a single **CHUNK** spawn pass. In other words, this determines the minimum and maximum size of the PACK when a chunk is created, not to be confused with the MAX PACK SIZE from above which also spawns packs. This does the same thing but ONLY when the CHUNK is CREATED. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of attempts are performed it is not unlikely.
 
 <a name="despawning"></a>
 ## Persistence & Despawning
@@ -106,6 +106,6 @@ if (this.entityAge > 600 && this.rand.nextInt(800) == 0 && distanceSQ > 1024.0D 
 
 <a name="structure"></a>
 ## Structure Spawning
-Structure spawning is a special form of [[Passive Spawning | Spawning-101#passive-spawning]] that occurs when the location an entity is spawning is a structure. At this special locations the default biome spawnlist is overridden and replaced with the structure spawnlist. Not all world gen features in the world are valid for this type of spawning and must be specifically designed for it.
+Structure spawning is a special form of [[Passive Spawning | Spawning-101#passive-spawning]] that occurs when the location an entity is spawning is a structure. At this special locations the default biome spawnlist is overridden and replaced with the structure spawnlist. Not all world gen features in the world are valid for this type of spawning and must be specifically designed for it. It is considered a SPECIAL SPAWN.
 
 This is normally used to place special entities unique to world or biome at parts of the world that are unique, i.e. Structures. The most obvious example, is in the nether. Nether fortresses have their own monster spawn list independent of the rest of the nether consisting of Blaze, Zombie Pigman, Skeleton, and Magma cubes.
