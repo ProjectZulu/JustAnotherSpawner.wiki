@@ -1,4 +1,4 @@
-This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS; they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts, you may wish to skip to [[JAS 101 | JAS-101]].
+This section outlines the basic principles of spawning. Users should be aware of the following to successfully understand and use JAS: they include **EntityTypes**, **Passive Spawning**, **Chunk Spawning**, **despawning**, and **persistence**. For those that understand these concepts, you may wish to skip to [[JAS 101 | JAS-101]].
 
 For those wanting to really understand the spawning system that JAS works with, reading [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]] will provide additional base for learning give you more knowledge to work from in helping to create more samples and codes for others. It is also good reading :)
 
