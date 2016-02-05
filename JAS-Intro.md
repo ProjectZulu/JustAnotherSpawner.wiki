@@ -1,7 +1,7 @@
 
 ## DON’T PANIC
 
-So many places say JAS has a high learning curve, nonsense and untrue. To become a master JASser may take some practice, but since JAS has its share of masters, including the author of JAS whom is VERY active, all of whom provide answers to your toughest questions how can you fret? You will find samples and entire config files for the most popular mods. So, if you are looking for some quick answers and help to get rolling, check out the [[ Samples | Samples]] page and the [[ Coding | Coding]] page for both samples and complete config files.
+So many places say JAS has a high learning curve, nonsense and untrue. To become a master JASser may take some practice, but since JAS has its share of masters, including the author of JAS whom is VERY active, how can you fret? Your toughest problems can be solved with a little patience and help from them. Of course if you complete everything in the wiki I am sure you will be answering your share of questions too. Here you will find samples and entire config files for the most popular mods. So, if you are looking for some quick answers and help to get rolling, check out the [[ Samples | Samples]] page and the [[ Coding | Coding]] page for both samples and complete config files.
 
 Throughout the pages of this wiki you will find helpful hints, examples and links to other sights, and other places within the wiki. It is a constant work in progress, and as such you may find links in red (broken or not finished) and you are encouraged to finish them if you can or report them in the MCF.
 
