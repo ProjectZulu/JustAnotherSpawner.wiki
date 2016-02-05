@@ -14,7 +14,7 @@ Also, as you move back to an area once occupied and the chunks are reloaded, you
 
 The spawning system works by first creating a "spawn list"; which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its own spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based on the groups spawn cap and how many already exist. Lastly, the chosen entity is attempted to be spawned, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
 
-* [Spawning Categories](#categories)
+* [Types of Entities](#categories)
 * [Passive Spawning](#passive)
 * [Chunk Spawning](#chunk)
 * [Despawning](#despawning)
