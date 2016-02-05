@@ -37,10 +37,3 @@ Reading [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102
 
 **_*In order for JAS to produce it custom config files, you MUST enter a world. JAS needs to create its list of mobs and biomes, which can only be done as the world is loaded then entered and the spawnlists loaded thereby allowing JAS access to the mob data.**
 
-<a name="license"></a>
-## What License is this under?
-License / Legal Stuff Copyright 2012 Tarion Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
-
-http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
