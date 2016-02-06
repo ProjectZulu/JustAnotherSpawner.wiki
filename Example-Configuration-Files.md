@@ -1,14 +1,5 @@
 Setting up configuration files for JAS can be time consuming and confusing for those who are new to the process. For many people, the first place they will want to start when setting up JAS is with BiomeGroups.cfg.  This is particularly true if using a mod that adds many biomes. Editing your BiomeGroups.cfg will allow you to group biomes together, drastically reducing the number of entries in each of your SpawnListEntries configuration files. 
 
-Keep reading for suggested configuration file downloads.
-
-* Skip to the [CreatureType.cfg](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#creaturetypecfg-examples) file.
-
-* Skip to the [EntityHandlers](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#entityhandler-folder) folder.
-
-* Skip to the [SpawnListEntries](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#spawnlistentries-folder) folder.
-
-* Skip to solutions and examples for [specific problems](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#solutions-to-specific-problems).
 
 ### Config fileset Downloads
 
