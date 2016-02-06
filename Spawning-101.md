@@ -24,7 +24,7 @@ The spawning system works by first creating a "spawn list"; which is a list of e
 ### Creature Types (or groups)
 The vanilla spawning system has 4 groups every entity belongs to in order to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. When adding mods it is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in JAS spawning). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
 
-###Properties
+####Properties
 ##### Spawn Cap
 The Spawn cap controls the maximum number of mobs allowed from any given group. For example, the MONSTER group has a max cap of 70 (which can be changed). Minecraft does not use a straight forward formula for entity spawning, meaning a spawn cap of 25 for AMBIENT is more of a close proximate. there could be 22 or 28. This is party due to the way mobs spawn in, different tick counts and other variants covered in JAS 101 and JAS 102.
 
@@ -72,7 +72,7 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 			  GoTo next eligible chunk if Number of this entity spawned this loop greater than maxPackSize
 ```
 
-### Properties
+#### Properties
 * Max Pack Size
 This property sets the maximum amount of entities that will spawn in a single passive spawn pass in groups called "Packs". Think of a pack of wolves, which is a certain number of wolves standing close together (a group).  This effectively controls the density of the spawned entities.
 
@@ -82,7 +82,7 @@ When a new chunk is generated, chunk spawning occurs. As stated earlier, this ON
 What is a chunk. A "Chunk" consists of an area 16 blocks wide, 16 blocks long and 128 blocks deep for a total of 32,768 total blocks. This is important when determining mob spawning as mobs and their respective caps are affected by how many chunks are allowed to have spawns. 
 The JAS 101 section explains its affects in greater detail, for now just remember that if you were to allow entities to spawn 8 chunks away, that would be 128 blocks away in every directions (still only 128 blocks deep).
 
-### Properties
+#### Properties
 * Min and Max Chunk Pack Size
 This pair of properties sets the minimum and maximum amount of the entity that will spawn in a single **CHUNK** spawn pass. In other words, this determines the minimum and maximum size of the PACK when a chunk is created, not to be confused with the MAX PACK SIZE from above which also spawns packs. This does the same thing but ONLY when the CHUNK is CREATED. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of attempts are performed it is not unlikely.
 
