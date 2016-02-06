@@ -4,7 +4,7 @@
 * [[ FAQ's | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 | JAS 101]]
-* [[ JAS 102 | JAS 102]]
+* [[ JAS 102 CreatureType.cfg | JAS 102]]
 * [[ Biome Groupings | BiomeGroups]]
 * [[ Living Grouping | LivingGroups]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
