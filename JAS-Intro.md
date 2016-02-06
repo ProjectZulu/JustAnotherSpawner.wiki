@@ -22,7 +22,7 @@ Let me start out by stating that JAS is a POWERFUL mob spawning tool that can be
 JAS is VERY compatible with most mods and most likely, since your here, you have more than one mod that
 add mobs and probably biomes to your worlds. With that in mind, I am going to go with the assumption that you have all the correct versions of all the correct mods you are using and they are compatible with the version of Minecraft and forge needed.
 
-A few points to before we get started.
+A few points before we get started.
 
 A.)This is playable "out of the box" so to speak, but you WILL find spawns are not what you want/are used to. 
 
