@@ -3,18 +3,7 @@ Current Version - JAS 0.13.5
                   MC version 1.6+(1.6.0-1.6.4)
                   Recommended Forge version .1.965
  
- Let me start out by stating that JAS is a POWERFUL mob spawning tool that can be as simple, or as complicated as the user wants it to be. Depending on what your trying to do with it, you can be done setting it up in as little as 20 minutes. On the flip side, you could use some of the advanced abilities of JAS to tweak your spawns and literally spend DAYS setting your world up. 
 
- JAS is VERY compatible with most mods and most likely, since your here, you have more than one mod that
-add mobs and probably biomes to your worlds. With that in mind, I am going to go with the assumption that you have all the correct versions of all the correct mods you are using and they are compatible with the version of Minecraft and forge listed above.
-
- A few points to poke you with before we get started.
-A.)This is playable "out of the box" so to speak, but you WILL find spawns are not what you want/are used to. 
-
-B.)You CAN use JAS along with other spawn controllers(although some cause major issues), but I do not recommend it. It is FAR easier to get 
- JAS under control if it is the only spawn controller. 
-
-C.)Different Mods handle spawns in different ways. If you have many mob mods, expect to spend a little time adjusting your mobs spawn settings
 
 D.) 
 
