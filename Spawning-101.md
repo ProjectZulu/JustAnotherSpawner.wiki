@@ -95,14 +95,18 @@ Spawning Ranges are covered under JAS 101 as they tie directly into one of the m
 There are a few entities that do not despawn. There are two traditinal ways this is achieved. The first is using an NBTag "persistenceRequried" which can be set via an NBT editor. The second is through the entity itself by the modder via the canDespawn() method. JAS utilizing a [[ tag system | Tags-(Old-System,-Before-1.7.10)]] to allow users to overwrite the modder specified despawn method.
 
 ### Despawning
-Assuming an Entity is allowed to despawn at all, its ability to do so is based on each age and distance to any player. Essentially, when an entity gets old (age > 600 ticks), and is farther than 32 blocks away, there is a 1 in 800 chance it will despawn. If the entity is within 32 blocks of a player, its age is set to 0. Most of these values can be configured via configuration files.
+Assuming an Entity is allowed to despawn at all, its ability to do so is based on each age and distance to any player. Essentially, when an entity gets old (age > 600 ticks), and is farther than 32 blocks away, there is a 1 in 800 chance it will despawn. If the entity is within 32 blocks of a player, its age is set to 0. Most of these values can be configured via the WolrdGlobalProperties.cfg found.
+.minecraft>config>JustAnotherSpawner>WorldSettings>BASIC>DEFAULT.
 ```
-if (this.entityAge > 600 && this.rand.nextInt(800) == 0 && distanceSQ > 1024.0D && this.canDespawn()) {
-   this.setDead();
-} else if (distanceSQ < 1024.0D) {
-   this.entityAge = 0;
+{
+  "FILE_VERSION": "1.0",
+  "Min_Despawn_Distance": 32,  <---Min distance before entity is eligible for regular despawn*.
+  "Instant_Despawn_Distance": 128,  <---Min distance before entity is eligible for instant despawn*.
+  "Min_Despawn_Time": 600 <-----Time entity must be in despawn range before being eligible.
 }
 ```
+
+##### *unless entity is tamed or other special reason.
 
 <a name="structure"></a>
 ## Structure Spawning
