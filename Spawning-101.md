@@ -79,11 +79,6 @@ When a new chunk is generated, chunk spawning occurs. As stated earlier, this ON
 What is a chunk. A "Chunk" consists of an area 16 blocks wide, 16 blocks long and 128 blocks deep for a total of 32,768 total blocks. This is important when determining mob spawning as mobs and their respective caps are affected by how many chunks are allowed to have spawns. 
 The JAS 101 section explains its affects in greater detail, for now just remember that if you were to allow entities to spawn 8 chunks away, that would be 128 blocks away in every directions (still only 128 blocks deep).
 
-#### Properties
-* Min and Max Chunk Pack Size
-
-This pair of properties sets the minimum and maximum amount of the entity that will spawn in a single **CHUNK** spawn pass. In other words, this determines the minimum and maximum size of the PACK when a chunk is created, not to be confused with the MAX PACK SIZE from above which also spawns packs. This does the same thing but ONLY when the CHUNK is CREATED. The number to be spawned is a random number between the min and max. Note that the minimum is not a hard guarantee, as it is subject to being able to find a suitable location inside the chunk. Though since a fair number of attempts are performed it is not unlikely.
-
 <a name="despawning"></a>
 ## Persistence & Despawning
 Most Entities in Minecraft after a certain period of time, have a **chance** to despawn (cease to exist, poof). This allows for a variety of entities to spawn while not overwhelming the users computer and world with an infinite amount of entities.
