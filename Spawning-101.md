@@ -72,9 +72,6 @@ Passive Spawning, as noted above, accounts for almost all mobs you encounter on 
 			  GoTo next eligible chunk if Number of this entity spawned this loop greater than maxPackSize
 ```
 
-#### Properties
-* Max Pack Size
-This property sets the maximum amount of entities that will spawn in a single passive spawn pass in groups called "Packs". Think of a pack of wolves, which is a certain number of wolves standing close together (a group).  This effectively controls the density of the spawned entities.
 
 <a name="chunk"></a>
 ## Chunk Spawning
