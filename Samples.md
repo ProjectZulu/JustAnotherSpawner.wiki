@@ -38,3 +38,26 @@ Spoiler (click to hide)
 "Cow"
 ]
 },
+
+.
+.
+.
+.
+
+Personal experience, people who want to farm mobs (i.e. with fences) will want to check obj.torchlight as well or they might end up with an insta-despawning farm... :P
+
+Spoiler (click to hide)
+
+"Cow": {
+"Type-Enabled": "CREATURE-true",
+"Despawn Tags": "block({'fence','nether_brick_fence'},{6,0,6},{0,0,0})",
+"InstantDespawn Tags": "(obj.light>7)||(obj.torchlight>6)",
+"Contents": [
+"Cow"
+]
+},
+
+.
+.
+.
+.
