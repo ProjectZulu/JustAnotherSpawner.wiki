@@ -16,3 +16,25 @@ Here's another example that changes the behavior and color of a Mo'Creatures bir
 * The spawn tag indicates the bird should spawn everywhere, unless it can see something else than sky, or the ambient light level is below 6.
 * The despawn tag prevents the bird from disappearing if it's tamed, or if it's caged within iron bars.
 * The PostSpawn Tags write an attribute to the bird after it's spawned, in this case changing its color to white. This forces all MoCreatures birds spawned in the game to be white. (There are ways to specify attributes per biome by changing the PostSpawn tags in SpawnListEntries, see the specific example below.)
+
+
+.
+.
+.
+.
+
+This is an example "Spawn Tag" for Cow in order to have it spawn on Biomes O' Plenty blocks, podzol and others.
+Spoiler (click to hide)
+
+"Cow": {
+"Type-Enabled": "CREATURE-true",
+"Spawn Operand": "OR",
+"Spawn Tag": "!block({'minecraft:grass','minecraft:dirt','minecraft:dirt','minecraft:dirt','BiomesOPlenty:longGrass',
+'BiomesOPlenty:originGrass','minecraft:sand','minecraft:sand',
+'minecraft:gravel','minecraft:snow','BiomesOPlenty:hardDirt','BiomesOPlenty:cragRock'},
+{0,0,1,2,0,0,0,1,0,0,0,0},
+{0,0,0},{0,-1,0})",
+"Contents": [
+"Cow"
+]
+},
