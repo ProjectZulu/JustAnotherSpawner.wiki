@@ -17,6 +17,19 @@ Jas does NOT work with or on spawners, it works on spawning. It is not a Biome t
 
 ## What JAS does
 
+Let me start out by stating that JAS is a POWERFUL mob spawning tool that can be as simple, or as complicated as the user wants it to be. Depending on what your trying to do with it, you can be done setting it up in as little as 20 minutes. On the flip side, you could use some of the advanced abilities of JAS to tweak your spawns and literally spend DAYS setting your world up. 
+
+JAS is VERY compatible with most mods and most likely, since your here, you have more than one mod that
+add mobs and probably biomes to your worlds. With that in mind, I am going to go with the assumption that you have all the correct versions of all the correct mods you are using and they are compatible with the version of Minecraft and forge needed.
+
+A few points to before we get started.
+
+A.)This is playable "out of the box" so to speak, but you WILL find spawns are not what you want/are used to. 
+
+B.)You CAN use JAS along with other spawn controllers(although some cause major issues), but I do not recommend it. It is FAR easier to get JAS under control if it is the only spawn controller. 
+
+C.)Different Mods handle spawns in different ways. If you have many mob mods, expect to spend a little time adjusting your mobs spawn settings
+
 JAS adds an entity spawning system that runs in parallel with the vanilla system. It has the ability to control the spawning of almost any mob from almost any mod. We say “almost” because any mod maker can and sometimes does create mobs that behave in such a way that those mobs in question conflict with JAS, may not give control to JAS, or a variety of other reasons that keep JAS from giving you the control you are looking for. JAS gives you access to properties and commands that in many cases allows you to take full control of those difficult mob mods, but when you do encounter issues with mobs, we encourage you to check the [[ Samples | Samples]] page and the [[ Coding | Coding]] page, and any other relevant page in this wiki for solutions before going to the forum, but PLEASE DO go to the forum.
 
 Do take time to go through the [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102 | JAS-102]] pages as they will shed most of the light in how JAS does what it does and set you on the right path to the incredible possibilities JAS offers.
