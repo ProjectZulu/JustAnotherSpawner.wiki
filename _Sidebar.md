@@ -5,7 +5,7 @@
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 | JAS 101]]
 * [[ JAS 102 | JAS 102]]
-* [[ Biome Groupings | BiomeGroups]]
+* [[ JAS 103 | JAS 103]]
 * [[ Living Grouping | LivingGroups]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
 * [[ Tags (Old System, Before 1.7.10) | Tags (Old System, Before 1.7.10)]]
