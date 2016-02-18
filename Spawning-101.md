@@ -22,7 +22,7 @@ The spawning system works by first creating a "spawn list"; which is a list of e
 
 <a name="categories"></a>
 ### Creature Types (or groups)
-The vanilla spawning system has 4 groups every entity belongs to in order to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. When adding mods it is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in [[JAS 101 | JAS-101]]). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
+The vanilla spawning system has 4 groups every entity belongs to in order to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. When adding mods it is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in [[JAS 102 | JAS-102]]). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
 
 ####Properties
 ##### Spawn Cap
