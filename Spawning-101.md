@@ -2,7 +2,7 @@ This section outlines the basic principles of spawning, mostly vanilla but some 
 
 For those wanting to really understand the spawning system that JAS works with, reading the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]] will provide an additional base for learning and give you more knowledge to work from. It is also just good reading :)
 
-When Minecraft refers to spawning, it refers to placing both players and mobs into the game world. When JAS talks about spawning, it refers specifically to the part of Minecraft responsible for placing (called "Spawning") entities **WITHOUT** interaction. This means no spawners, blocks, mod items or from players or even other entities.
+When Minecraft refers to spawning, it refers to placing both players and mobs into the game world in various forms and in through many methods. When JAS talks about spawning, it refers specifically to the part of Minecraft responsible for placing (called "Spawning") entities **WITHOUT** interaction. This means no spawners, blocks, mod items or from players or even other entities.
 
 The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
 
