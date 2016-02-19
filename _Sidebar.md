@@ -3,7 +3,7 @@
 * [[ JAS Intro | JAS-Intro]]
 * [[ FAQ's | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
-* [[ JAS 101 | JAS 101]]
+* [[ JAS 101 - Intro | JAS 101]]
 * [[ JAS 102 | JAS 102]]
 * [[ JAS 103 | JAS 103]]
 * [[ JAS 201 | JAS 201]]
