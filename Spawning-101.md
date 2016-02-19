@@ -4,14 +4,6 @@ For those wanting to really understand the spawning system that JAS works with, 
 
 When Minecraft refers to spawning, it refers to placing both players and mobs into the game world in various forms and in through many methods. When JAS talks about spawning, it refers specifically to the part of Minecraft responsible for placing (called "Spawning") entities **WITHOUT** interaction. This means no spawners, blocks, mod items or from players or even other entities.
 
-The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
-
-
-
-**Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the tick rates set by the groups the entities belong to (which we also cover under [[JAS 101 | JAS-101]]).
-
-As you move back to an area once occupied and the chunks are reloaded, you are also moving away from other chunks causing entities to also despawn. This in turn frees up space on a given spawn list, other mobs can now spawn. As the chunks are RELOADED entities will passive spawn in them and it may appear to be chunk spawning. The importance is that there are two sets of spawning when chunks are loading. The passive spawning is done by limits to the groups the entities belong to, so as entities despawn from being to far away or despawning time limits, other entities will spawn based on free space in a given entity group. Chunk spawning is done separate from this and as a result can cause entity groups to exceed their limits.
-
 The spawning system works by first creating a "spawn list"; which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its own spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based on the groups spawn cap and how many already exist. Lastly, the chosen entity is attempted to be spawned, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
 
 * [Types of Entities](#categories)
@@ -49,8 +41,9 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="passive"></a>
 ## Passive Spawning
-**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in [[JAS 101 | JAS-101]]).  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
- The flow during a passive spawn cycle is:
+**Passive spawning.** Two major parts to passive spawning. First, spawning occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds). The number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in [[JAS 101 | JAS-101]]).  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+
+The flow during a passive spawn cycle is:
 
 ```
   For each **GameTick**
@@ -76,6 +69,10 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="chunk"></a>
 ## Chunk Spawning
+**Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the tick rates set by the groups the entities belong to (which we also cover under [[JAS 101 | JAS-101]]).
+
+As you move back to an area once occupied and the chunks are reloaded, you are also moving away from other chunks causing entities to also despawn. This in turn frees up space on a given spawn list, other mobs can now spawn. As the chunks are RELOADED entities will passive spawn in them and it may appear to be chunk spawning. The importance is that there are two sets of spawning when chunks are loading. The passive spawning is done by limits to the groups the entities belong to, so as entities despawn from being to far away or despawning time limits, other entities will spawn based on free space in a given entity group. Chunk spawning is done separate from this and as a result can cause entity groups to exceed their limits.
+
 When a new chunk is generated, chunk spawning occurs. As stated earlier, this ONLY occurs upon a chunk being generated, not reloaded. In vanilla these only occur for the Creature Spawn Group (though these can occur for any EntityType if configured via JAS CreatureType.CFG). The idea is that Creatures are persistent (never despawn) with a very slow respawn cycle (~20 sec) so to create a world that is not empty some creatures are placed into the world on creation.
 What is a chunk. A "Chunk" consists of an area 16 blocks wide, 16 blocks long and 128 blocks deep for a total of 32,768 total blocks. This is important when determining mob spawning as mobs and their respective caps are affected by how many chunks are allowed to have spawns. 
 The JAS 101 section explains its affects in greater detail, for now just remember that if you were to allow entities to spawn 8 chunks away, that would be 128 blocks away in every directions (still only 128 blocks deep).
