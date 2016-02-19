@@ -11,6 +11,7 @@ The spawning system works by first creating a "spawn list"; which is a list of e
 * [Chunk Spawning](#chunk)
 * [Despawning](#despawning)
 * [Structure Spawning](#structure)
+* [Contributers](#contributers)
 
 ### Creature Types
 Also referred to as EntityTypes.
