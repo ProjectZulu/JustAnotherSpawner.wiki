@@ -12,5 +12,5 @@
 * [[ Tags (New System, Post 1.7.10) | Tags (New System, Post 1.7.10)]]
 * [[Event Spawns | Event-Spawns]]
 * [[ Changelog | Changelog]]
-* [[ Commands | Commands]]
+* [[ in game Commands | Commands]]
 * [[ Download]]
