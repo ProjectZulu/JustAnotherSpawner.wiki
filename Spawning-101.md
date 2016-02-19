@@ -6,14 +6,14 @@ When Minecraft refers to spawning, it refers to placing both players and mobs in
 
 The spawning system works by first creating a "spawn list"; which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its own spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based the aforementioned requirements and then checks to see how many already exist. Lastly, an attempt is made to spawn the chosen entity, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
 
-* [Types of Entities](#categories)
+* [[Creature Types | Spawning-101#creature-types]
 * [Passive Spawning](#passive)
 * [Chunk Spawning](#chunk)
 * [Despawning](#despawning)
 * [Structure Spawning](#structure)
 
-<a name="categories"></a>
-### Creature Types (or groups)
+### Creature Types
+Also referred to as EntityTypes.
 The vanilla spawning system has 4 groups every entity belongs to in order to be able to spawn; **MONSTER**, **CREATURE**, **AMBIENT**, and **WATERCREATURE**. When adding mods it is possible for entities to not belong to any creature category, which would cause the entity to either not spawn or the mod to which it belongs to take over the spawning of the entity which can cause **mob spamming** (covered in [[JAS 102 | JAS-102]]). JAS has 2 additional groups, **UNDERGROUND** and **OPENSKY**. Users can also create their own groups as well.
 
 ####Properties
