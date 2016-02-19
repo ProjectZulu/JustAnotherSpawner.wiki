@@ -105,3 +105,22 @@ Assuming an Entity is allowed to despawn at all, its ability to do so is based o
 Structure spawning is a special form of [[Passive Spawning | Spawning-101#passive-spawning]] that occurs when the location an entity is spawning is a structure. At this special locations the default biome spawnlist is overridden and replaced with the structure spawnlist. Not all world gen features in the world are valid for this type of spawning and must be specifically designed for it. It is considered a SPECIAL SPAWN.
 
 This is normally used to place special entities unique to world or biome at parts of the world that are unique, i.e. Structures. The most obvious example, is in the nether. Nether fortresses have their own monster spawn list independent of the rest of the nether consisting of Blaze, Zombie Pigman, Skeleton, and Magma cubes.
+
+
+###Contributers
+
+Yeah, the people that make all this possible and a list of names you will see in the forum to get great help from.
+
+CD a.k.a. Crudedragos - The JAS man himself (that means he is the guy that made the mod)
+
+The following have contributed whether they realize it or not (129 pages of forum questions they have answered have been compiled to create the updated wiki and the example and command pages).  As I get closer to working the command and example pages there will be more stuff after their names and this sentence will be gone...still working on it 
+
+Dulciphi
+
+PitchBright
+
+AnvilPuncher
+
+LanriusH
+
+Zothen
