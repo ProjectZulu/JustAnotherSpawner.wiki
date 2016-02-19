@@ -5,7 +5,7 @@
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 - Intro | JAS 101]]
 * [[ JAS 102  - Mad Cow | JAS 102]]
-* [[ JAS 103 | JAS 103]]
+* [[ JAS 103  - Chuckenator | JAS 103]]
 * [[ JAS 201 - Spawn Tags | JAS 201]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
 * [[ Tags (Old System, Before 1.7.10) | Tags (Old System, Before 1.7.10)]]
