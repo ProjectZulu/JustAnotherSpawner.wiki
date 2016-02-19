@@ -52,7 +52,7 @@ Reading [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102
 2. Drop JAS in Mods Folder
 3. [Get Ugly](https://www.youtube.com/watch?v=S2lgnitdPdc)
 4. Enter world*
-5. Enjoy
+5. Enjoy the possibilities
 
 **_*In order for JAS to produce it custom config files, you MUST enter a world. JAS needs to create its list of mobs and biomes, which can only be done as the world is loaded then entered and the spawnlists loaded thereby allowing JAS access to the mob data.**
 
