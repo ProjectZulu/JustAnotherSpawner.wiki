@@ -61,7 +61,7 @@ The following is an overview of the tags. Beginners will want to start at the [E
 | 4 | "Spawn Tag": "!sky()"   | Entity should spawn unless it can see not sky
 
 ### MVEL Script Tags
-MVEL scripts are scripts based on Java syntax. See http://mvel.codehaus.org/Language+Guide+for+2.0 Guide for 2.0. Typically a script is composed of several of the functions listed below combined using && (AND) or || (OR). i.e. `solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})`.
+MVEL scripts are scripts based on Java syntax. See https://en.wikisource.org/wiki/MVEL_Language_Guide Guide for 2.0. Typically a script is composed of several of the functions listed below combined using && (AND) or || (OR). i.e. `solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})`.
 
 Common Elements
 * Integer elements are simply a number i.e. `1`
