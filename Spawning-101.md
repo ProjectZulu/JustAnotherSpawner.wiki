@@ -6,7 +6,7 @@ When Minecraft refers to spawning, it refers to placing both players and mobs in
 
 The spawning system works by first creating a "spawn list"; which is a list of entities allowed to spawn based on the group the entity belongs to, the biomes it can spawn in and its own spawn "weight" (how likely it will be chosen to spawn over other entities in the same group, etc). Then the spawning system checks the maximum number of allowable entities allowed based the aforementioned requirements and then checks to see how many already exist. Lastly, an attempt is made to spawn the chosen entity, and if a suitable block or set of blocks are found it will be spawned. If failed, the process is repeated the next time the Game Tick matches the group tick count, called a Spawn Cycle.
 
-* [[Creature Types | Spawning-101#creature-types]
+* [[Creature Types | Spawning-101#creature-types]]
 * [Passive Spawning](#passive)
 * [Chunk Spawning](#chunk)
 * [Despawning](#despawning)
