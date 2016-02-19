@@ -6,7 +6,7 @@ When Minecraft refers to spawning, it refers to placing both players and mobs in
 
 The spawning system has two modes: **Passive spawning** and **Chunk Spawning**. 
 
-**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in [[JAS 101 | JAS-101]]).  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+
 
 **Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the tick rates set by the groups the entities belong to (which we also cover under [[JAS 101 | JAS-101]]).
 
@@ -49,7 +49,8 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="passive"></a>
 ## Passive Spawning
-Passive Spawning, as noted above, accounts for almost all mobs you encounter on a regular basis. The flow during a passive spawn cycle is:
+**Passive spawning.** First, this occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds) and the number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in [[JAS 101 | JAS-101]]).  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+ The flow during a passive spawn cycle is:
 
 ```
   For each **GameTick**
