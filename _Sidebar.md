@@ -3,6 +3,7 @@
 * [[ JAS Intro | JAS-Intro]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS MAIN folder | JAS main folder]]
+* [[ JAS DEFAULT folder | JAS default folder]]
 * [[ JAS 102  - Mad Cow | JAS 102]]
 * [[ JAS 103  - Chuckenator | JAS 103]]
 * [[ JAS 201 - Spawn Tags | JAS 201]]
