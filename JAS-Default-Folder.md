@@ -1,9 +1,9 @@
 
-* [[Biome Blacklist | JAS main folder#biome-blacklist ]]
-* [[Global Properties | JAS main folder#global-properties ]]
-* [[Imported Spawnlist | JAS main folder#imported-spawnlists ]]
-* [[Logging | JAS main folder#logging ]]
-
+* [[Creature Types | JAS default folder#creature-types ]]
+* [[Entity Handler | JAS default folder#entity-handler ]]
+* [[BIOME groups | JAS default folder#biome-groups ]]
+* [[Living groups | JAS default folder#living-groups ]]
+* [[World Global Properties | JAS default folder#world-global-properties]]
 
 
 
