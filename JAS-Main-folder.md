@@ -13,18 +13,6 @@ Now we begin to work the the JAS spawning system. We will demonstrate how simple
 .minecraft>config>JustAnotherSpawner>WorldSettings>BASIC
 * [[Save Config | JAS main folder#save-config]]
 
-###### Found inside the DEFAULT folder 
-.minecraft>config>JustAnotherSpawner>WorldSettings>BASIC>DEFAULT
-* [[ CreatureTypes | JAS-101#creature-types]]
-* [[ EntityHandler | JAS-101#entityhandler]] 
-* [[ SpawnListEntry | JAS-101#spawnlistentry]] 
-* [[ StructureSpawns | JAS-101#structure-spawns]] 
-* [[ BIOME Groups | JAS-101#biome-groups]]
-* [[ LIVING Groups | JAS-101#living-groups]]
-* [[ World Global Properties | JAS-101#world-global-properties]]
-
-
-
 ## Biome Blacklist
 Inside the main JustAnotherSpawner folder are the first set of files, some are global in nature while others are simply informative, used internally, or there just to make you wonder why. :)
 Found in BiomeBlacklist.cfg. JAS uses this to allow users to determine if they don't want JAS to work with a biome or set of biomes.  Every Biome should be listed here. Any biome in this list set to TRUE tells JAS to NOT control spawns in that biome. So the spawnlist will NOT be emptied and whatever mods you have installed that call for entity spawning will be performed by that mods specs not JAS'. This is useful to make a biome or set of biomes behave differently or in the case of mods that don't need JAS intervention like Twilight Forest to let that mod do all the spawning.  
