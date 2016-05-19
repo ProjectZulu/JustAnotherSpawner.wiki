@@ -1,21 +1,21 @@
 
 ## DON’T PANIC
 
-Sound familiar? and think those very words saved the life of Arthur Dent. well, that a towel and his friend but close enough.
+Sound familiar? and think those very words saved the life of Arthur Dent. well, that, a towel, and his friend, but close enough.
 
-So many people say JAS has a high learning curve and too complicated, nonsense I say. To become a master JASser may take some practice, but it's only difficult to the untrained eye and this is where we train that eye. JAS has its share of masters, including the author of JAS whom is VERY active, and they are all willing and able to help everyone through the so-called "learning curve." how can you fret? Your toughest problems can be solved with a little patience. Of course if you complete everything in the wiki I am sure you will be answering your share of questions too. 
+So many people say JAS has a high learning curve and too complicated, nonsense I say. To become a master JASser may take some practice, but it's only difficult to the untrained eye and this is where we train that eye. JAS has its share of masters, including the author of JAS whom is VERY active. These masters are all willing and able to help everyone through the so-called "learning curve." how can you worry then? Your toughest problems can be solved with a little patience. Of course, if you complete everything in the wiki I am sure you will be answering your share of questions too. 
 
-Here you will find samples and entire config files for the most popular mods. So, if you are looking for some quick answers and help to get rolling, check out the [[ Samples | Samples]] page and the [[ Coding | Coding]] page for both samples and complete config files. Also head over to the forum, you can talk to the pros, ask questions and even post ideas for changes. Yeah, the author really does make changes you ask for just check the 129+ pages for yourself. 
+Here you will find samples and entire config files for the most popular mods. So, if you are looking for some quick answers and help to get rolling, check out the [[ Samples | Samples]] page and the [[ Coding | Coding]] page for both samples and complete config files. Also, head over to the forum, there you can talk to the pros, ask questions and even post ideas for changes. Yeah, the author REALLY DOES make the changes users request, just check the 134+ pages for yourself. 
 
-Throughout the pages of this wiki you will find helpful hints, examples and links to other sights, and other places within the wiki. It is a constant work in progress, and as such you may find links in red (broken or not finished) and you are encouraged to finish them if you can or report them in the [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14?page=128).
+Throughout the pages of this wiki you will find helpful hints, examples and links to other sights, and other places within the wiki. It is a constant work in progress, and as such you may find links in red (broken or not finished) and you are encouraged to finish them if you can or report them in the [Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288431-just-another-spawner-jas-v0-14?page=134).
 
 If you love Minecraft; the exploring, the different types of things you can do, and how the creatures make and break a Minecraft experience, then you need to know how to handle those creatures. Just installing 4 or 5 mob mods and your world is easily out of control. Knowing how to JAS means you can have a world so robust with creatures, monsters and yes, even ocean life that you will not know how you lived without it.
 
-## What JAS does not do
+## What JAS does NOT do
 
-Jas does NOT work with or on spawners, it works on spawning. It is not a Biome tool, but it allows you to alter spawns to specific biomes. More details in [[ Spawning 101 | Spawning-101]].
+Jas does NOT work with OR on spawners, it works on spawning. It is not a Biome tool, but it allows you to alter spawns to specific biomes. More details in [[ Spawning 101 | Spawning-101]].
 
-## What JAS does
+## What JAS does do
 
 Let me start out by stating that JAS is a POWERFUL mob spawning tool that can be as simple, or as complicated as the user wants it to be. Depending on what your trying to do with it, you can be done setting it up in as little as 20 minutes. On the flip side, you could use some of the advanced abilities of JAS to tweak your spawns and literally spend DAYS setting your world up. 
 
@@ -26,7 +26,7 @@ No matter how intense you want to get with JAS, you can start simple (following 
 
 A few points before we get started.
 
-A.)This is playable "out of the box" so to speak, but you WILL find spawns are not what you want/are used to. 
+A.)This is playable "out of the box" so to speak, but you WILL find spawns are not what you want or are used to. 
 
 B.)You CAN use JAS along with other spawn controllers(although some cause major issues), but I do not recommend it. It is FAR easier to get JAS under control if it is the only spawn controller and since it can do so much, why would you need more than one ? :)
 
