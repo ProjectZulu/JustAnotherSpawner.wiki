@@ -5,6 +5,7 @@
 * [[ JAS MAIN folder | JAS main folder]]
 * [[ JAS DEFAULT folder | JAS default folder]]
 * [[ Creature Type Explained | creature type explained]]
+* [[ Entity Handler Explained | entity handler explained]]
 * [[ JAS 103  - Chuckenator | JAS 103]]
 * [[ JAS 201 - Spawn Tags | JAS 201]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
