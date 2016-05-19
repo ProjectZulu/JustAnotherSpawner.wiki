@@ -1,7 +1,6 @@
 ## Table Of Contents
 * [[ Home | Home]]
 * [[ JAS Intro | JAS-Intro]]
-* [[ FAQ's | FAQ]]
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS 101 - Intro | JAS 101]]
 * [[ JAS 102  - Mad Cow | JAS 102]]
@@ -14,3 +13,4 @@
 * [[ Changelog | Changelog]]
 * [[ In-game Commands | In-Game Commands]]
 * [[ Download]]
+* [[ FAQ's | FAQ]]
