@@ -37,6 +37,31 @@ The following is a Global property. You can globally tell JAS to sort entities i
 ```
   "Sort entities by biome": true,
 ```
+This would be telling JAS to essentially list all of the BIOMEs separately with all entities able to spawn in that BIOME after each BIOME listed. Setting it to False tells JAS to list all the entities separately with all the BIOMEs they can spawn in after.  Sounds confusing but it equates to True being a list with each BIOME listed once and the mobs listed under each biome listed for each biome it can spawn under where a false setting would be each MOB listed only once and the BIOMES it can spawn under listed for each mob.
+
+It would look like for true:
+Forest:
+  bird
+  cow
+  zombie
+Desert:
+  zombie
+Woods:
+  Bird
+  Cow
+....
+It would look like this for False:
+Bird:
+  Forest
+  Woods
+  Hills
+Cow:
+  Forest
+  Woods
+Zombie:
+  Desert
+....
+Essentially it matters how you work with data, do you like working with the mobs in order to set BIMOEs or the other way around.
 
 **Vanilla Compatibility**
 As JAS is an independent spawner, these options are intended to disable the vanilla system in a non aggressive way.
@@ -49,6 +74,7 @@ As JAS is an independent spawner, these options are intended to disable the vani
   "Disable Vanilla Chunk Spawning": true, 
 // Cancels the vanilla chunkSpawn event, preventing the vanilla system from performing chunk spawning
 ```
+It does affect how spawn weights are done though, If you list BIOMEs  then each mob can have a different spawn weight in each BIOME it is listed under. If you list mobs then the biomes it can spawn in are all weighted different...it comes out the same by the way. 
 
 ****Spawning ****
 Spawning in Minecraft works through "ranges". 
