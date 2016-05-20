@@ -41,43 +41,19 @@ This would be telling JAS to essentially list all of the BIOMEs separately with 
 
 It would look like for true:
 
-Forest:
+Forest:  bird  cow  zombie
 
-  bird
+Desert:  zombie
 
-  cow
-
-  zombie
-
-Desert:
-
-  zombie
-
-Woods:
-
-  Bird
-
-  Cow
+Woods:  Bird  Cow
 
 It would look like this for False:
 
-Bird:
+Bird:  Forest  Woods  Hills
 
-  Forest
+Cow:  Forest  Woods
 
-  Woods
-
-  Hills
-
-Cow:
-
-  Forest
-
-  Woods
-
-Zombie:
-
-  Desert
+Zombie:  Desert
 
 Essentially it matters how you work with data, do you like working with the mobs in order to set BIMOEs or the other way around.
 
