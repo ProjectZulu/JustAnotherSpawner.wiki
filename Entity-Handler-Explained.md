@@ -11,7 +11,7 @@ LH fields in JAS's configuration files are ways to complement, or override defau
 
 While the folder is called EntityHandler, the files themselves and the data contained therein is referred to the entities LivingHandler's (or LH for short). An entity's default behavior (its LivingHandler) is basically: _whatever the original author decided_. Most of the vanilla Minecraft entity spawning behaviors are documented in the Minecraft wiki (check individual mob pages), but if you're dealing with mods you will need to refer to that mods forums/documentation to determine behaviors. You can also ask questions and use Google to figure out how the author intended their creatures to behave.
 
-Trying to figure out a mobs behavior can be frustrating at times as the behavior doesn't always follow an obvious logic pattern; in some cases, no one really knows how a mob is supposed to spawn or behave. That information is no longer necessary as JAS lets us bypass existing LivingHandlers completely and make needed or desired adjustments.
+Trying to figure out a mobs behavior can be frustrating at times as the behavior doesn't always follow any obvious logical pattern; in some cases, no one really knows how a mob is supposed to spawn or behave. That information is no longer necessary as JAS lets us bypass existing LivingHandlers completely and make needed or desired adjustments.
 
 Newly-generated configurations have no LivingHandler overrides, and each mob's definition will contain the following basic properties (albeit with different values):
 
@@ -44,11 +44,12 @@ Well, our newest buddy Pistol Pete need not be too worried as he is the only typ
     }
 ```
 
-* **"Pigboy"** we created a new pig entity called pigboy (more on this in [[ JAS Advanced | JAS-Advanced ]].
+* **"Pigboy"** we created a new pig entity called pigboy, which is one method of allowing an entity to belong to more than one group without causing conflicts with spawning. In most cases "pig" which is between the brackets following the "contents" would exist where we have typed "Pigboy". This line is actually what JAS is going to use to refer to the entity as long as we have the word "true" after "Type-Enabled". We could create more copies of "pig" and assign them to other groups by changing the line "Pigboy" to something else.
 * **Type-Enabled** adds this entity to the EDIBLE group (the 'true' is necessary to let JAS control it).
 * Using "OR" as a spawn operand means "Tell JAS to override all of Minecraft's default spawning behavior regarding pigs."
 * Here, the Spawn Tag indicates pigs should spawn whenever they can, _except_ when the light level is below 7 (vanilla Minecraft usually spawns pigs at level 9 or above).  
 * The Despawn Tags specify that all pigs should despawn whenever they're checked for it, **unless** a wooden fence/nether block fence is located within 8 blocks of their front/back/sides. Also checks if there's a fence 1 block above/below it: helps prevent pigs from despawning when they jump around or climb/descend a level.
 * The InstantDespawn condition will only be checked if the pig is away from a fence, in the wild for example. It lets the pig despawn immediately when checked, _unless_ the ambient light level (outdoors) is above 7, or unless torchlight is above 6 (useful for indoor farms), or unless there's a player within 1-6 blocks (useful when leading a pig back home at night).
 * The EntityCap means no more than ~20 pigs total will be allowed within all chunks loaded in memory. (The actual number can be slightly more or less depending on other game variables.)
+* Contents is actually referring to the actual mob. While it is at the end it really says that all the commands given between the {} belong to the entity withing the [] following the CONTENTS keyword. so the title "Pigboy" we assigned in the front is saying take the "pig" entity and make a copy now called "pigboy", which we could make other copies and assign them to other groups if we desired. This would allow us to use "Pig" with other groups or custom groups. Every entity has a CONTENTS section that refers to the actual mob, they also have a name before the {} which the CONTENTS command will be referred to by JAS in spawning.
 
