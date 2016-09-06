@@ -54,7 +54,7 @@ Reading [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102
 ## Installation Instructions
 1. Install Forge
 2. Drop JAS in Mods Folder
-3. [Get Ugly](https://www.youtube.com/watch?v=S2lgnitdPdc)
+3. [When Doves Cry](https://www.youtube.com/watch?v=RQAKjkXDHQM)
 4. Enter world*
 5. Enjoy the possibilities
 
