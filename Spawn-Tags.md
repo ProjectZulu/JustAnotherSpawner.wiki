@@ -1,6 +1,4 @@
-##Marvin and Pete escape the Chuckenator
-
-Like any good cow and pig, our friends don't want to be food for a Zombie, or spawned inside a wall, or even in the wrong biome. Really, spawn tags can make or break a Minecraft experience. Anyone that has had high hopes for a server and found only shame and ruin can understand.
+##What are spawn tags?
 
 Spawn Tags are just that "tags" about "spawning". how, where, why, when, how often, etc. You can set conditions for spawning, conditions for despawning and together they make an entire life cycle of fun or chaos.
 
@@ -12,7 +10,7 @@ It might be alien code, really! of course, anyone that understands that line mig
 
 We need to first understand the commands used, those lines, ampersands, exclamations and so on have meaning, and we want to understand how JAS interprets them.
 
-* [[Spawn Tag Elements | Editingspawntags#spawn-tag-elements ]]
+* [[Spawn Tag Elements | Editing-spawn-tags#spawn-tag-elements ]]
 * [[Behaviors | JAS-201#behaviours ]]
 * [[Blocks are Real | JAS-201#blocks-are-real ]]
 * [[BlockFoot | JAS-201#blockfoot ]]
