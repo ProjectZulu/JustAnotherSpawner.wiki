@@ -39,7 +39,7 @@ The following is a Global property. You can globally tell JAS to sort entities i
 ```
 This would be telling JAS to essentially list all of the BIOMEs separately with all entities able to spawn in that BIOME after each BIOME listed. Setting it to False tells JAS to list all the entities separately with all the BIOMEs they can spawn in after.  Sounds confusing but it equates to True being a list with each BIOME listed once and the mobs listed under each biome listed for each biome it can spawn under where a false setting would be each MOB listed only once and the BIOMES it can spawn under listed for each mob.
 
-It would look like for true:
+It would look like this for true:
 
 Forest:  bird  cow  zombie
 
@@ -55,7 +55,7 @@ Cow:  Forest  Woods
 
 Zombie:  Desert
 
-Essentially it matters how you work with data, do you like working with the mobs in order to set BIMOEs or the other way around.
+Essentially it matters only in how you like working with data, do you like working with the MOBs in order to set BIMOEs or do you prefer to work with BIOMEs and set which MOBs should go there?
 
 **Vanilla Compatibility**
 As JAS is an independent spawner, these options are intended to disable the vanilla system in a non aggressive way.
