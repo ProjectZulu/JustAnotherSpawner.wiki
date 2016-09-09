@@ -53,7 +53,7 @@ Access to the following methods are provided and accessed in the form "Spawn Tag
 
 
 ### Behaviours
-Tags can be attached to [[Creature Types | JAS-101#creature-types]], [[Living Handlers | JAS-101#entityhandler]], and [[Spawn List entries | JAS-101#spawnlistentry]]. The behaviour effected depends on the field the tag is attached to. Each entry type does not support all of the aforementioned behaviours.
+Tags can be attached to [[Creature Types | creature-type-explained#creature-types]], [[Living Handlers | creature-type-explained#entityhandler]], and [[Spawn List entries | creature-type-explained#spawnlistentry]]. The behaviour effected depends on the field the tag is attached to. Each entry type does not support all of the aforementioned behaviours.
 
 The following is an overview of the tags. Beginners will want to start at the [Example configuration files](https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files) for in-depth explanations with examples.
 
