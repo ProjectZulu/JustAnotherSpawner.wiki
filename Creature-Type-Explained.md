@@ -10,10 +10,10 @@ Of course, this rarely happens. What we usually do is load 75 mods, slap in JAS 
 We will be working with a single CreatureType we have made up. The point here is that as you understand the parts, it will not matter that they do not look like the default values, which is the point. We want you to understand not cut & paste :)
 
 * [[Creature Type | creature-type-explained#creature-type ]]
-* [[MAD COW MARVIN | JAS-102#mad-cow-marvin ]]
-* [[Entity Handler for Pistol pig Pete | JAS-102#pistol-pig-pete ]]
-* [[Spawn List Entries | JAS-102#spawn-list-entries ]]
-* [[What is Mob Spamming? | JAS-102#mob-spamming ]]
+* [[MAD COW MARVIN | creature-type-explained#mad-cow-marvin ]]
+* [[Entity Handler for Pistol pig Pete | creature-type-explained#pistol-pig-pete ]]
+* [[Spawn List Entries | creature-type-explained#spawn-list-entries ]]
+* [[What is Mob Spamming? | creature-type-explained#mob-spamming ]]
 
 ## Creature Type
 
