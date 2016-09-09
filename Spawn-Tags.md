@@ -11,11 +11,11 @@ It might be alien code, really! of course, anyone that understands that line mig
 We need to first understand the commands used, those lines, ampersands, exclamations and so on have meaning, and we want to understand how JAS interprets them.
 
 * [[Spawn Tag Elements | spawn-tags#spawn-tag-elements ]]
-* [[Behaviors | JAS-201#behaviours ]]
-* [[Blocks are Real | JAS-201#blocks-are-real ]]
-* [[BlockFoot | JAS-201#blockfoot ]]
-* [[Solidside or soggyside | JAS-201#solidside-or-soggyside ]]
-* [[Liquid, Normal, Opaque | JAS-201#liquid-normal-opaque ]]
+* [[Behaviors | spawn-tags#behaviours ]]
+* [[Blocks are Real | spawn-tags#blocks-are-real ]]
+* [[BlockFoot | spawn-tags#blockfoot ]]
+* [[Solidside or soggyside | spawn-tags#solidside-or-soggyside ]]
+* [[Liquid, Normal, Opaque | spawn-tags#liquid-normal-opaque ]]
 
 ###Spawn Tag Elements
 **Spawn Tag.**  Well, we pretty much got this from previous sections, or do we ? 
