@@ -12,7 +12,7 @@ It might be alien code, really! of course, anyone that understands that line mig
 
 We need to first understand the commands used, those lines, ampersands, exclamations and so on have meaning, and we want to understand how JAS interprets them.
 
-* [[Spawn Tag Elements | JAS-201#spawn-tag-elements ]]
+* [[Spawn Tag Elements | Editingspawntags#spawn-tag-elements ]]
 * [[Behaviors | JAS-201#behaviours ]]
 * [[Blocks are Real | JAS-201#blocks-are-real ]]
 * [[BlockFoot | JAS-201#blockfoot ]]
