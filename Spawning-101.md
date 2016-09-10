@@ -44,7 +44,7 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="passive"></a>
 ## Passive Spawning
-**Passive spawning.** Two major parts to passive spawning. First, spawning occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds). The number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in [[JAS 101 | JAS-101]]).  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+**Passive spawning.** Two major parts to passive spawning. First, spawning occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds). The number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in a later chapter.  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
 
 The flow during a passive spawn cycle is:
 
