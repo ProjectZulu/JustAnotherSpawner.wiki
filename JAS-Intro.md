@@ -46,8 +46,6 @@ JAS allows you to change the way mobs spawn, where they spawn, how they spawn, w
 
 Since it runs in parallel by default, JAS will disable the vanilla entity system by emptying all biome spawnlists. It will import settings from entities that are declared in minecraft, including those added by mods, and set them to spawn within JAS.
 
-Reading [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102 | JAS-102]] will provide a solid basis on how spawning in general works, how JAS spawning works and the layout of the JAS configuration files and settings.
-
 
 
 <a name="install"></a>
