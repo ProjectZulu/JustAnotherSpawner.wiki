@@ -108,7 +108,7 @@ The following is an overview of the tags. Beginners will want to start at the [E
 ####Examples
 
 * block({'glass'},{8,8,8},{0,0,0})
-** Search for glass within in a sphere 8 blocks wide (in each direction) centered on the mob.
+** Search for glass within 8 blocks centered on the MOB along all axis (x,y,z).
 * block({'fence','nether_brick_fence'},{8,1,8},{0,0,0})
 ** Search for those 2 types of fence up to 8 blocks away front/behind, left/right (X and Z axes), and 1 block up/down (Y axis), again starting centered on the mob.
 * block({'leaves','leaves2'},{0,3,0},{0,3,0})
@@ -133,13 +133,11 @@ The following is an overview of the tags. Beginners will want to start at the [E
 
 
 
-###Solidside or Soggyside
-That sounded so much better in my head!  
-Marvin is a cow of course and certainly wants to make sure the 2 blocks he needs to spawn on are solid and he is not 100 blocks in the air above them.
+###Solidside 
 
-There are many other commands as we will soon discover, but solidside is the most commonly used, asked about in the forum. Remember, this is in reference to spawn tag so we are creating a condition in reference to what would be the spawn point. As such all the results are in reference to that spawn point. Don't worry if that is confusing, how do you think Marvin went mad ?
+There are many other commands, but solidside is the most commonly used, and asked about command in the forum. 
 
-The format for solidside is as follows.
+The format for solidside is as follows:
 
 * boolean solidside(Integer side, Integer[3] searchRange, Integer[3] searchOffsets). 
 
