@@ -121,7 +121,7 @@ The following is an overview of the tags. Beginners will want to start at the [E
 ''boolean blockFoot(String[N] blockKeys)''<br />
 ''boolean blockFoot(String[N] blockKeys, Integer[N] metas)''
 
-* See [[Blocks are Real | JAS-201#blocks-are-real ]] for an explanation of expected parameters and types.
+* See [[Blocks are Real | spawn tags#blocks-are-real ]] for an explanation of expected parameters and types.
 
 ####Examples
 
