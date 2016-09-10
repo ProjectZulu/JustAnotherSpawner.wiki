@@ -44,7 +44,7 @@ Regular = Spawn block: below is solid on top and opaque; block at spawn is non l
 
 <a name="passive"></a>
 ## Passive Spawning
-**Passive spawning.** Two major parts to passive spawning. First, spawning occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds). The number of Game Ticks is determined by the group an entity belongs to (which we will cover in detail in a later chapter.  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
+**Passive spawning.** Two major parts to passive spawning. First, spawning occurs every so many **Game Ticks**, which is a measurement of time (.o5 seconds). The number of Game Ticks is determined by the group an entity belongs to which we will cover in detail in a later chapter.  Second, Passive Spawning is responsible for the majority of spawning in Minecraft. It is Passive Spawning that is responsible for spawning zombies at night or bats underground. 
 
 The flow during a passive spawn cycle is:
 
@@ -72,7 +72,7 @@ The flow during a passive spawn cycle is:
 
 <a name="chunk"></a>
 ## Chunk Spawning
-**Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the tick rates set by the groups the entities belong to (which we also cover under [[JAS 101 | JAS-101]]).
+**Chunk spawning.** Is only done the first time a chunk is generated, not to be confused with reloaded. So when you FIRST enter a new area and cause chunks to be generated for the FIRST time, entities are "chunk spawned". When you leave the area and return, causing Minecraft to **reload** those chunks again, NO "chunk spawning" occurs because the chunk is only reloading not **regenerating**. Passive spawning still occurs as the game ticks match the tick rates set by the groups the entities belong to which we also cover in detail in other chapters.
 
 As you move back to an area once occupied and the chunks are reloaded, you are also moving away from other chunks causing entities to also despawn. This in turn frees up space on a given spawn list, other mobs can now spawn. As the chunks are RELOADED entities will passive spawn in them and it may appear to be chunk spawning. The importance is that there are two sets of spawning when chunks are loading. The passive spawning is done by limits to the groups the entities belong to, so as entities despawn from being to far away or despawning time limits, other entities will spawn based on free space in a given entity group. Chunk spawning is done separate from this and as a result can cause entity groups to exceed their limits.
 
