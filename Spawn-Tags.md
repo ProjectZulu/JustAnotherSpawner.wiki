@@ -145,7 +145,7 @@ The format for solidside is as follows:
 
 We break the line down as follows.
 
-**boolean** - result type being looked for (true or false)
+**boolean** - The result of our search for a solidside block will be boolean (true or false)
 
 **solidside** - look for a solid side of a block
 
