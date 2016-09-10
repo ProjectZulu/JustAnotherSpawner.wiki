@@ -178,8 +178,8 @@ Now, with all that information, we are still asking a question as indicated by o
 ####Definition
 
 ''boolean normal(Integer[3] searchRange, Integer[3] searchOffsets)''<br />
-''boolean liquid(Integer[3] searchRange, Integer[3] searchOffsets)''<br />
 ''boolean opaque(Integer[3] searchRange, Integer[3] searchOffsets)''<br />
+''boolean liquid(Integer[3] searchRange, Integer[3] searchOffsets)''<br />
 
 
 * '''Normal''' is one of several block properties. By default, normal means the block is opaque, is rendered visually as a standard block, and does not supply power. This property can be changed by modders however, and its value for modded blocks may not be coherent with what it means for vanilla Minecraft.
@@ -188,7 +188,7 @@ Now, with all that information, we are still asking a question as indicated by o
 
 * '''Liquid''' checks if a block is actually a liquid: water, lava, Buildcraft oil/fuel, any other modded liquids are probably included (check with your mod documentation in case of doubt.) 
 
-* See [[Blocks are Real | Jas-201#blocks-are-real ]] for an explanation of expected parameters and types.
+* See [[Blocks are Real | spawn tags#blocks-are-real ]] for an explanation of expected parameters and types.
 
 ####Examples
 
