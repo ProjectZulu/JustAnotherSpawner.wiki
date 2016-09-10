@@ -151,12 +151,12 @@ We break the line down as follows.
 
 **Integer side**, - Which side of the block are we checking to see if it's solid (1 = up, or top)
 
-**{x,y,z} searchrange** - … How far on each axis to search (from the **spawnpoint*). 2 on the x axis, which
-                          is in both directions so a total of 4 (2 in front and 2 behind)
-                          3 on the y axis for a total of 6 (3 up and 3 down)
+**Integer[3] searchrange** - Integer[3] means [x,y,z] axis, so it really asks  "how far on each axis to search (from 
+                          the **spawnpoint*). 2 on the x axis, which is in BOTH directions so a total of 4 
+                          (2 in front and 2 behind). 3 on the y axis for a total of 6 (3 up and 3 down) and finally
                           4 on the z axis for a total of 8 (4 left and 4 right)      
 
-**{x,y,z} searchOffsets** - The offset location of the **spawnpoint** This is essentially moving the spawnpoint
+**Integer[3] searchOffsets** - The offset location of the **spawnpoint** This is essentially MOVING the spawnpoint
                             so the searchrange would actually be moved (not to spawnpoint, remember we are 
                             looking for a block with a solid top) so the spawnpoint remains the same, but
                             we are adjusting the ranged that it will be looked for by...
@@ -166,6 +166,7 @@ We break the line down as follows.
 
 So the above example would encompass 18 blocks in its search for this block with a solid top and it would not use the spawnpoint as its center but 3 blocks below the spawnpoint. 
 
+Now, with all that information, we are still asking a question as indicated by our BOOLEAN command in front. so, if our giant question resulting in finding nothing, the results would be put in the form of our first command (boolean) and since it asks for a true or false result, the result returned would be false. 
 
 
 
