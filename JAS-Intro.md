@@ -34,9 +34,9 @@ C.)Different Mods handle spawns in different ways. If you have many mob mods, ex
 
 JAS adds an entity spawning system that runs in parallel with the vanilla system. It has the ability to control the spawning of almost any mob from almost any mod including other dimensions. We say “almost” because any mod maker can and sometimes does create mobs that behave in such a way that those mobs in question conflict with JAS, may not give control to JAS, or a variety of other reasons that keep JAS from giving you the control you are looking for "out of the box". 
 
-But wait! JAS gives you access to properties and commands that in many cases allows you to take full control of those difficult mob mods. When you do encounter issues with mobs, we encourage you to check the [[ Samples | Samples]] page and the [[ Coding | Coding]] page, and any other relevant page in this wiki for solutions before going to the forum, but PLEASE DO go to the forum.
+But wait! JAS gives you access to properties and commands that in many cases allows you to take full control of those difficult mob mods. When you do encounter issues with mobs, we encourage you to check the pages in this wiki for solutions before going to the forum, but PLEASE DO go to the forum.
 
-Do take time to go through the [[ Spawning 101 | Spawning-101]], [[ JAS 101 | JAS-101]], and [[ JAS 102 | JAS-102]] pages as they will shed most of the light in how JAS does what it does and set you on the right path to the incredible possibilities JAS offers.
+Do take time to go through the entire wiki if possible as there is a lot of content and more being added which will shed much light on how JAS does what it does and set you on the right path to the incredible possibilities JAS offers.
 
 By design, it works the same as its vanilla counterpart, but allows for far greater customization and hence possibilities by exposing many of the properties that are involved in the spawning of entities and gives the user the ability to alter or manipulate those properties to allow for truly custom spawning of  your entities. Basically where vanilla spawning or other spawners give you access to only a few of the "hidden" properties, JAS says "WHAAAAAT! no give them all the control". How sweet is that ?
 
