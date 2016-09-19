@@ -9,7 +9,7 @@
 * [[ Spawn list Entries Explained | spawn list entries explained]]
 * [[ BIOMES | biomes]]
 * [[ Spawn Tags and Event Spawns| spawn tags and event spawns]]
-* [[Event Spawns | Event-Spawns]]
+* [[Tutorial w/lycancites | Tutorial with Lycancites examples]]
 * [[ NBT 101 | nbt-101]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
 * [[ Tags (Old System, Before 1.7.10) | Tags (Old System, Before 1.7.10)]]
