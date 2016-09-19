@@ -2,13 +2,11 @@
 
 Spawn Tags are just that "tags" about "spawning". how, where, why, when, how often, etc. You can set conditions for spawning, conditions for despawning and together they make an entire life cycle of fun or chaos.
 
-One of the most common themes in the forum revolves around using spawn tags, specifically the solidside as it looks like an alien transmission to the untrained eye. Just look.
+A spawn tag looks like this:
 
 "Spawn Tag": "!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
 
-It might be alien code, really! of course, anyone that understands that line might actually be wondering why CD let this idiot mess with the wiki ;)
-
-We need to first understand the commands used, those lines, ampersands, exclamations and so on have meaning, and we want to understand how JAS interprets them.
+It might seem long, at which point I say "seems?", it is long. We will dissect this line.
 
 * [[Spawn Tag Elements | spawn-tags#spawn-tag-elements ]]
 * [[Behaviors | spawn-tags#behaviours ]]
