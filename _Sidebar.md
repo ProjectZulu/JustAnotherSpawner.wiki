@@ -8,7 +8,7 @@
 * [[ Entity Handler Explained | entity handler explained]]
 * [[ Spawn list Entries Explained | spawn list entries explained]]
 * [[ BIOMES | biomes]]
-* [[ Spawn Tags | spawn tags]]
+* [[ Spawn Tags and Event Spawns| spawn tags and event spawns]]
 * [[Event Spawns | Event-Spawns]]
 * [[ NBT 101 | nbt-101]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
