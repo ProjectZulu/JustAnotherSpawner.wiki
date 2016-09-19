@@ -1,6 +1,8 @@
 This assumes you are familiar with the Vanilla Spawn system. If you are not please read [[Spawning 101]] and/or the [[Minecraft Wiki Spawning Article| http://www.minecraftwiki.net/wiki/Spawn]].
 
-Now we begin to work the the JAS spawning system. We will demonstrate how simple and complex it can be and thus begin our journey on mastering its many uses, in [[JAS 102 | JAS 102]] we will dissect files and commands along with more detailed examples.
+We are going to break down the entire file system in JAS while showing functions and commands. We will have tutorials and explain each part as we go.
+
+When we first install JAS, we have nothing populated for mobs until we first load a world. So, if your not finding config files, you clearly didn't read this line. :)
 
 ###### Found inside the main JustAnotherSpawner folder 
 .minecraft>config>JustAnotherSpawner
