@@ -11,7 +11,7 @@ Now we begin to work the the JAS spawning system. We will demonstrate how simple
 
 ###### Found inside the BASIC folder 
 .minecraft>config>JustAnotherSpawner>WorldSettings>BASIC
-* [[Save Config | JAS main folder#save-config]]
+* [[Save Config | JAS main#save-config]]
 
 ## Biome Blacklist
 Inside the main JustAnotherSpawner folder are the first set of files, some are global in nature while others are simply informative, used internally, or there just to make you wonder why. :)
