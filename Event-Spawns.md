@@ -13,6 +13,8 @@ Each event spawn entry consists of a TRIGGER and an EXPRESSION. The expression i
 
 # Triggers
 
+Triggers are what causes an action to occur, JAS recognizes a variety of triggers.
+
 Trigger Value 	| Called When													|
 ---------------:|--------------------------------------------------------------:|
  LIVING_DEATH	| any entity dies												| 
