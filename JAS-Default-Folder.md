@@ -1,3 +1,4 @@
+The default folder is where we find the CreatureType.CFG, EH, LH, and other goodies.
 
 * [[Creature Types | JAS default folder#creature-types ]]
 * [[Entity Handler | JAS default folder#entity-handler ]]
