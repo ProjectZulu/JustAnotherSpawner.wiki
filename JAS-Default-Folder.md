@@ -9,7 +9,11 @@ The default folder is where we find the CreatureType.CFG, EH, LH, and other good
 
 
 ## Creature Types
-Creature types are "groups" of creatures that have a similar function or attribute. For example, the "Ambient" creature type has creatures that are basically .
+Creature types are "groups" of creatures that have a similar function or attribute. For example, the "Ambient" creature type has creatures that basically don't interfere with game play. They don't attack or run, they don't provide food, etc. This is not ALWAYS true, but you get the idea. 
+
+Those, like myself, use so many mods we make many more custom group to satisfy our needs. Yes, you can make your own groups, you can even get rid of the standard groups. 
+
+TIP: Changing the default groups can advantageous, especially if you are using a lot of mob mods or are even new to JAS. by setting the "Spawn Cap" to 1, and create a new group, then it is easy to start testing as there should only be 1 of each group and only those you intentionally put in the custom groups can spawn. We demonstrate this in the tutorial.
 
 ```
 "TYPE_NAME": {
