@@ -216,7 +216,7 @@ Each event spawn entry consists of a TRIGGER and an EXPRESSION. The expression i
 * [[Event-Spawns#spawnbuilder-functions]]
 
 # Triggers
-
+Simply put, its something that starts an action. You pull a trigger, a bullet comes out. 
 Trigger Value 	| Called When													|
 ---------------:|--------------------------------------------------------------:|
  LIVING_DEATH	| any entity dies												| 
