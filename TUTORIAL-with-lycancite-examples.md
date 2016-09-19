@@ -7,7 +7,6 @@ In the end the combination of mods, the number of mods your using, and what mobs
 We are going to create one, but cite the reasoning itself behind our choices so you can see how certain choices can create vastly different config's even with the same mods installed. You will still understand the elements and their uses regardless. 
 
 1) Starting inside the main folder of JAS we find the GlobalProperties.cfg. we find the line:
- "Generate Zero-Weight Spawn Entries": true   <----- depending on what your doing, you might not want mobs with a weight of zero to spawn. I set mine to false just to know my weights are accurate and keep other mods build in spawners from causing havoc, but again. your needs matter. 
-It is something to know in case your having issues with spawns, esp the caps are not working right.
+ "Generate Zero-Weight Spawn Entries": true   <----- depending on what your doing, you might not want mobs with a weight of zero to spawn. If weight is zero, how does that affect total weight chances ?....sometimes you need to set true to have mobs from other mods not conflict. Again, this is something to keep in mind.
 
 2) Now we go straight to the creaturetype.cfg.
