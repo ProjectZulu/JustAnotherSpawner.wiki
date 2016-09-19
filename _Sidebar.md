@@ -2,7 +2,7 @@
 * [[ Home | Home]]
 * [[ JAS Intro | JAS-Intro]]
 * [[ Spawning 101 | Spawning 101]]
-* [[ JAS MAIN folder | JAS main folder]]
+* [[ JAS MAIN | JAS main folder]]
 * [[ JAS DEFAULT folder | JAS default folder]]
 * [[ Creature Type Explained | creature type explained]]
 * [[ Entity Handler Explained | entity handler explained]]
