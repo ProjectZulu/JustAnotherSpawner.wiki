@@ -4,7 +4,7 @@ Now we begin to work the the JAS spawning system. We will demonstrate how simple
 
 ###### Found inside the main JustAnotherSpawner folder 
 .minecraft>config>JustAnotherSpawner
-* [[Biome Blacklist | JAS main #biome-blacklist ]]
+* [[Biome Blacklist | JAS MAIN #biome-blacklist ]]
 * [[Global Properties | JAS main #global-properties ]]
 * [[Imported Spawnlist | JAS main #imported-spawnlists ]]
 * [[Logging | JAS main #logging ]]
