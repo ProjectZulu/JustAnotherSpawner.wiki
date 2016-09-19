@@ -9,7 +9,7 @@ The default folder is where we find the CreatureType.CFG, EH, LH, and other good
 
 
 ## Creature Types
-Creature Types can be customized via the CreatureType.CFG. Each field has its own line under the type name, as below.
+Creature types are "groups" of creatures that have a similar function or attribute. For example, the "Ambient" creature type has creatures that are basically .
 
 ```
 "TYPE_NAME": {
