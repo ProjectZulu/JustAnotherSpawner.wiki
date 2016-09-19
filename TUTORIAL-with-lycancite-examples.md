@@ -4,4 +4,7 @@ Mods create a certain amount of randomness as they react with the other mods ins
 
 In the end the combination of mods, the number of mods your using, and what mobs you want to turn off if any, or maybe you just want to use certain mobs, or better yet, you want to create so super special triggers. All this goes to making a "generic" set of config files almost impossible. Many variables even when using the same mods can give you different results. 
 
-We are going to create one, but cite the reasoning itself behind our choices so you can see how certain choices can create vastly different config's even with the same mods installed.
+We are going to create one, but cite the reasoning itself behind our choices so you can see how certain choices can create vastly different config's even with the same mods installed. You will still understand the elements and their uses regardless. 
+
+1) Starting inside the main folder of JAS we find the GlobalProperties.cfg. we find the line:
+ "Generate Zero-Weight Spawn Entries": false
