@@ -69,6 +69,7 @@ The flow during a passive spawn cycle is:
 			  GoTo next eligible chunk if Number of this entity spawned this loop greater than maxPackSize
 ```
 
+TIP: Remember, Passive spawning and chunk spawning are essential different engines, and it is PASSIVE SPAWNING OBEYS CAP rules, NOT CHUNK>
 
 <a name="chunk"></a>
 ## Chunk Spawning
