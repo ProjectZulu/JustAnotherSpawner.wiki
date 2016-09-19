@@ -200,7 +200,7 @@ Now, with all that information, we are still asking a question as indicated by o
 * opaque({0,0,0},{0,-1,0})
 ** Checks if the block located 1 below the mob is completely opaque.
 
-##Event Spawns
+#Event Spawns
 
 `Enabled as of Just Another Spawner v0.17.0`
 
