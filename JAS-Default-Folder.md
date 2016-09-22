@@ -13,7 +13,7 @@ Creature types are "groups" of creatures that have a similar function or attribu
 
 Those, like myself, use so many mods we make many more custom group to satisfy our needs. Yes, you can make your own groups, you can even get rid of the standard groups. 
 
-TIP: Changing the default groups can advantageous, especially if you are using a lot of mob mods or are even new to JAS. by setting the "Spawn Cap" to 1, and create a new group, then it is easy to start testing as there should only be 1 of each group and only those you intentionally put in the custom groups can spawn. We demonstrate this in the tutorial.
+TIP: Changing the default groups can be advantageous, especially if you are using a lot of mob mods or just new to JAS. by setting the "Spawn Cap" to 1, and create a new group, then it is easy to start testing as there should only be 1 of each group and only those you intentionally put in the custom groups can spawn. We demonstrate this in the tutorial.
 
 ```
 "TYPE_NAME": {
