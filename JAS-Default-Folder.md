@@ -70,25 +70,16 @@ B) Entities that belong to a group are subject to the conditions and rules that 
 
 e.g. If a skeleton belongs to 2 groups, BADGUYS and UNDEAD the skeleton is subject to the conditions and rules of both groups at the same time so if BADGUYS has a setting that says there can only be 2 skeletons in existence and UNDEAD says there can be 200 then if UNDEAD calls skeletons first it will allow 200 and then when BADGUYS calls it will then call to destroy 198 so there are 2 left. If the groups run in reverse order there will be 2 called for BADGUYS, then UNDEAD will call 198 more.
 
-The end lesson is that in saying an entity belongs to a group is in fact incorrect. To belong to a group, each entity called by that group would need the group name as part of it. E.G. BADGUY.skeleton or UNDEAD.skeleton and this is not the case. THE GROUP MERELY DETERMINES WHAT SHOULD HAPPEN TO ALL ENTITIES LISTED AS THAT GROUP.  
-Having tags to group that determine conditions like what type of weather or block is required can easily cause crashable conflicts. If one says spawn in the air and the other says spawn underwater, one will destroy the other depending on which order they are run and any multiple conditions can crash the game.
+If there are other requirement to the group like spawn medium, etc it could crash your world. 
 
-Of course, we need not mention that the skeleton belonging to multiple groups not only affects its spawning but despawning. ANY condition, requirement or rule set by the group affects all entities named by the group. 
-
-Since JAS offers such control over spawning, as you learn how to use tags, create custom groups, use weights, etc. there is no known reason to put an entity in multiple groups. EVER :)
-
-In [[JAS 102 | JAS 102]], we show you how to take a creature from MOC and change its name so it can belong to multiple groups but JAS treats each one as a different entity... Yeah, you can do that with JAS.
+That being said, we will show you how to take a creature, change its name so it can belong to multiple groups but JAS treats each one as a different entity... Yeah, you can do that with JAS.
 
 ### Fields
 
-Most of these fields are absent if empty and must be added by the user and populated with data to use.
+Most of these fields are absent and must be added by the user and populated with data to use.
 ```
 "Creeper": {
   "Type-Enabled": "MONSTER-false",
-  "Contents": [ 
-	"Creeper"  
-	           
-  ],
   "Spawn Operand": "OR", 
   "Spawn Tag": "",
   "Despawn Tags": "",
@@ -99,21 +90,26 @@ Most of these fields are absent if empty and must be added by the user and popul
   "Despawn Age": 600, 
   "Despawn Rate": 30, 
   "Entity Cap": 20,
+  "Contents": [ 
+	"Creeper" 	           
+  ],
+
 },
 ```
 **"Creeper"**  <--the name of the entity we are working with
 
 "Type-**Enabled**": "**MONSTER**-**false**",<--- enabled means JAS WILL take control. MONSTER is the group and false says don't spawn it so don't add it to spawn list for MONSTER
 
-**Spawn Operand**   **OR** <---- Whether LH Spawn Tag is && (AND) or ||(OR) with SpawnListEntry.
+**Spawn Operand**   **OR** <---- if your doing OR commands like spawn here OR spawn if this happens you need OR. Also, if
+                                 you are putting spawn commands in SpawnListEntry, it needs to be OR if its OR here.
 
-**Spawn Tag** <---Sets conditions for spawning the entity (more in JAS 102)
+**Spawn Tag** <---Sets conditions for spawning the entity 
 
-**Despawn Tags** <---Sets conditions for despawning (more in JAS 102)
+**Despawn Tags** <---Sets conditions for despawning
 
-**PostSpawn Tags**<---Some entities can't be controlled until after they spawn (more in JAS 102)
+**PostSpawn Tags**<---Some entities can't be controlled until after they spawn with NBT commands.
 
-**Entity Cap** <---Max number of this entity PERIOD, no matter how many chunks are spawned (more in JAS 102)
+**Entity Cap** <---Max number of this entity PERIOD, no matter how many chunks are spawned
 
 **Min Despawn Range** <--- Minimum range before being eligible for despawning.(more in JAS 102)
 
