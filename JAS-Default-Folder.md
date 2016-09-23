@@ -16,7 +16,7 @@ There are several groups that are of course standard with Minecraft. Since you a
 TIP: Changing the default groups can be advantageous, especially if you are using a lot of mob mods or just new to JAS. by setting the "Spawn Cap" to 1, and create a new group, then it is easy to start testing as there should only be 1 of each group and only those you intentionally put in the custom groups can spawn. We demonstrate this in the tutorial.
 
 ```
-"TYPE_NAME": {
+"TYPE_NAME": {    <---this is the name of the group
   "Spawn Rate": 1, 
   "Spawn Cap": 15, 
   "Chunk Spawn Chance": 0.0, 
@@ -28,17 +28,17 @@ TIP: Changing the default groups can be advantageous, especially if you are usin
   "Biome Caps": {} 
 },
 ```
-**"Spawn Rate"**: 1, // Integer that determines how often this type of entity will spawn in game ticks
-
-**"Spawn Cap"**: 15, // Integer that determines the max amount of this entity that can spawn passively
+**"Spawn Rate"**: 1, // Integer that determines how often all entities belonging to this GROUP will spawn in GAME ticks
+                       
+**"Spawn Cap"**: 15, // Integer that determines the max amount of this GROUP that can spawn passively
 
 **"Chunk Spawn Chance"**: 0.0, // 0 = never and 1 = always try to spawn entity on new chunk being generated.
 
 **"Spawn Medium": "air"**, // The material the spawn block must be for this entity to spawn
 
-**"Iterations Per Chunk"**: 3, // Integer that determines number of spawn attempts see [[ Iterations per Chunk | JAS-102#iterations-per-chunk ]]
+**"Iterations Per Chunk"**: 3, // Integer that determines number of spawn attempts that will be made to spawn in new chunks
 
-**"Iterations Per Pack"**: 4, // Integer that determines number of spawn attempts see  [[ Iterations per Pack | JAS-102#iterations-per-pack ]]
+**"Iterations Per Pack"**: 4, // Integer that determines number of spawn attempts that will be made to spawn in group 
 
 **"Spawn Tag"**: "!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})", // see [[spawn tags | JAS-201#spawn-ths ]]
 
@@ -46,19 +46,22 @@ TIP: Changing the default groups can be advantageous, especially if you are usin
 
 **"Biome Caps"**: {} // Set biome cap for specific biomes
 
+Don't worry if any of that was confusing, we will keep breaking it down further as we move along.
 
 ## EntityHandler
-In a previous section we covered the SaveConfigGson.cfg, in this file there is a line.
+In a previous section we covered the SaveConfigGson.cfg, file and in this file there is a line.
 "Use_Universal_Entity_CFG": **false**, <---setting this to false causes each mod with mobs to create its own separate cfg file in the EntityHandler folder. This means that animals+ will have its own cfg for its own mobs, BOP will have its own.
 
 if "Use_Universal_Entity_CFG": **True**, <---setting this to true causes ALL mods with mods to be put in a singel cfg file called **Universal.cfg**. there is NO difference in the function of the file in either format. I personally prefer the latter as it makes searching easier.
 
 EntityHandler's hold spawn data for each entity, including whether JAS should take control or if it should spawn depending on the mod it belongs to. E.g. some mods have their own spawning system built in and that means they will handle their own mobs unless you tell JAS to do it. For an EntityHandler to have JAS handle the entity (hence entityhandler) the 'shouldSpawn' field must be true and the entityType must not be set to a valid group like MONSTER.
+Some mods also require you to use a NBT tag for some or all of the mobs tow correctly be handled in JAS (like MOC), these specific issues will be discussed and why.
 
 ### Basic Entity Groupings
 Strictly speaking an entity could belong to multiple handlers. This is discouraged unless the effect is understood.
 
-1. An Entity should belong to only a single group (a group can contain any number of entities). There are two guidelines to remember
+1. An Entity should belong to only a single group (although a group can contain any number of entities). 
+
 2. If an Entity that belongs to multiple groups:
 	a. each group should have the same entity type (i.e. CREATURE, MONSTER, etc.)
 	b. tags should only be applied to one of group
