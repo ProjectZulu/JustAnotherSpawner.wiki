@@ -58,13 +58,8 @@ EntityHandler's hold spawn data for each entity, including whether JAS should ta
 Some mods also require you to use a NBT tag for some or all of the mobs tow correctly be handled in JAS (like MOC), these specific issues will be discussed and why.
 
 ### Basic Entity Groupings
-Strictly speaking an entity could belong to multiple handlers. This is discouraged unless the effect is understood.
+Each group as we see, has its own settings for CAP, where the entities can spawn, etc. If you put an entity in multiple groups it will become subject to two different group requirements and could cause issues. 
 
-1. An Entity should belong to only a single group (although a group can contain any number of entities). 
-
-2. If an Entity that belongs to multiple groups:
-	a. each group should have the same entity type (i.e. CREATURE, MONSTER, etc.)
-	b. tags should only be applied to one of group
 
 ### Advanced Entity Groupings
 It is of course possible for and entity to belong to more than one group. One must understand the purpose of both the groups and entities relationship.
