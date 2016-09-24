@@ -24,7 +24,7 @@ For example: take the squid on land, or the masses of squids spawning in a small
 
 
 # 2) EntityHandlers or Living Handlers
--EntityHandlers is the folder where the Living Handler files are.
+* -EntityHandlers is the folder where the Living Handler files are.
 Living Handler files ARE the CFG files which contain the data on ever mob from every mod. Either as individual files named after the mod they come from, or one giant file that contains all the mob from all the installed mods in one file. This depends on if you have it set to make individual files or one giant one. the outcome and use is the same either way.
 
 Spawn Tags here are also like the creature type tags in that they affect multiple mobs.
