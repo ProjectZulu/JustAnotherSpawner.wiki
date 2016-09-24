@@ -1,16 +1,7 @@
-## Welcome to Planet MAD COW
-Since we are going to start breaking the cfg files down with examples, we figured it only proper that we start by picking on our vanilla friend the Cow, but don't worry we got special plans for the pig, skeleton and zombie too.
-
-We are going to start by breaking down three files. The first is the **CreatureType.cfg**, then we will work with files inside the **EntityHandlers** and finally **SpawnListEntries** folders. Once we got a clear picture of the elements involved we can start breaking down methods and events that make JAS so much fun.
-
-Before we begin however we need to keep one rule ever present. Any Mod can cause issues or otherwise create obstacles, so understanding how the parts work helps you overcome the obstacles. So don't panic (think we said this before). The best way to experiment is by saving your config and mod folders then wipe them out, then add a few mods to work with. This will help you understand the possible obstacles as you add one entity at a time and see how it reacts to what you already have.
-
-Of course, this rarely happens. What we usually do is load 75 mods, slap in JAS and expect the results we see others have. depending on the mods and how they modified the cfg's we could end up with different results, buy hey, That's why we also have premade config files. We mention this here so as not to cause alarm if you try our samples and they don't work for you, in such a case you clearly have a mod causing a conflict. All the examples here have been tested and work as stated.
-
-We will be working with a single CreatureType we have made up. The point here is that as you understand the parts, it will not matter that they do not look like the default values, which is the point. We want you to understand not cut & paste :)
+Welcome to Creature types. Here we will delve into the Creaturetype CFG file. How it does what it does and why, which will help us understand some common issues that arise and how to resolve them easily.
 
 * [[Creature Type | creature-type-explained#creature-type ]]
-* [[MAD COW MARVIN | creature-type-explained#mad-cow-marvin ]]
+* [[Creature Sample | creature-type-explained#creature-sample ]]
 * [[Entity Handler for Pistol pig Pete | creature-type-explained#pistol-pig-pete ]]
 * [[Spawn List Entries | creature-type-explained#spawn-list-entries ]]
 * [[What is Mob Spamming? | creature-type-explained#mob-spamming ]]
@@ -41,11 +32,9 @@ The following is for the group "AMBIENT". The lines that follow it are attribute
 **NOTE:** The group AMBIENT can only have 10 entities spawned into the world, so if the bat and slug are in that group there can only be a total of 10, not 10 each.
 
 
-## MAD COW MARVIN
+## Creature Sample
 
-While our friend Marvin might be crazy mad, he is also angry mad. why, well it just so happens that our good friend Marvin belongs to a creature group called EDIBLE. Not surprising since he is steak waiting to happen, but we got some really fun things planned for Marvin.
 
-A creature group as we will see is a like a club someone might belong to, in this case we have only one member so far and that is cow. I use this group name for a few reasons, its funny of course but it also reminds me to be careful about setting spawn caps to specific creatures I would want to farm as the cap can cause farm animals to despawn unwillingly as we will see later.
 
 The opening bracket tells JAS that everything that follows are properties (or rules) about our group and any creature part of this group will have to obey all the rules for this group. 
 
