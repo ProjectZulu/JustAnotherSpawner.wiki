@@ -66,11 +66,11 @@ It is of course possible for and entity to belong to more than one group. One mu
 
 A) Groups for a common set of rules and conditions for ALL entities that belong to that group and the group settings tell the group what to do to the entity is has named.
 
-B) Entities that belong to a group are subject to the conditions and rules that affect the group but entities are NEVER "members" of a group.
+B) Entities that belong to a group are subject to the conditions and rules that affect the group but entities are NEVER "members" of a group. Meaning the group simple controls ALL mobs of that same title, its not like a certain number are "members" of a group and others are not even though they are the same mob.
 
 e.g. If a skeleton belongs to 2 groups, BADGUYS and UNDEAD the skeleton is subject to the conditions and rules of both groups at the same time so if BADGUYS has a setting that says there can only be 2 skeletons in existence and UNDEAD says there can be 200 then if UNDEAD calls skeletons first it will allow 200 and then when BADGUYS calls it will then call to destroy 198 so there are 2 left. If the groups run in reverse order there will be 2 called for BADGUYS, then UNDEAD will call 198 more.
 
-If there are other requirement to the group like spawn medium, etc it could crash your world. 
+If there are other requirements to the group like spawn medium, etc it could crash your world. 
 
 That being said, we will show you how to take a creature, change its name so it can belong to multiple groups but JAS treats each one as a different entity... Yeah, you can do that with JAS.
 
@@ -98,18 +98,18 @@ Most of these fields are absent and must be added by the user and populated with
 ```
 **"Creeper"**  <--the name of the entity we are working with
 
-"Type-**Enabled**": "**MONSTER**-**false**",<--- enabled means JAS WILL take control. MONSTER is the group and false says don't spawn it so don't add it to spawn list for MONSTER
+"Type-**Enabled**": "**MONSTER**-**false**",<--- TRUE means JAS WILL take control. MONSTER is the group and false says don't take control so whatever normally controls it (vanilla spawner in this case) that will spawn it. This in turn can affect caps JAS is controlling.
 
 **Spawn Operand**   **OR** <---- if your doing OR commands like spawn here OR spawn if this happens you need OR. Also, if
-                                 you are putting spawn commands in SpawnListEntry, it needs to be OR if its OR here.
+                                 you are putting spawn commands in SpawnListEntry with OR, then OR here as well.
 
-**Spawn Tag** <---Sets conditions for spawning the entity 
+**Spawn Tag** <---Sets conditions for spawning the entity like what block should be spawned on, how much light, should there be visible sky, etc.
 
-**Despawn Tags** <---Sets conditions for despawning
+**Despawn Tags** <---Sets conditions for despawning like if light is so high or low, if a certain time of day has occurred, etc. If you are using only instant despawn tags then you must also have despawn even if it is empty. The difference is that despawn puts the entity on a despawn list that may not occur for a while and there is still a chance that the entity will not despawn right away (persistence)
 
-**PostSpawn Tags**<---Some entities can't be controlled until after they spawn with NBT commands.
+**PostSpawn Tags**<---Some entities can't be controlled until after they spawn with NBT commands. An example would be many MOC mobs. Keep in mind that even though JAS is doing all the spawning for all mobs, JAS is NOT rewriting the code for other mods so whatever they may have for spawn conditions, etc may occur regardless of JAS. In the case of some MOC mobs this is what occurs and this allows JAS to still control the mob after it has spawned but BEFORE it has actually been placed in the world..
 
-**Entity Cap** <---Max number of this entity PERIOD, no matter how many chunks are spawned
+**Entity Cap** <---Max number of this entity PERIOD, no matter how many chunks are spawned.
 
 **Min Despawn Range** <--- Minimum range before being eligible for despawning.(more in JAS 102)
 
