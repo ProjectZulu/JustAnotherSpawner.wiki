@@ -4,7 +4,7 @@
 * [[ Spawning 101 | Spawning 101]]
 * [[ JAS Part 1 | JAS Part 1]]
 * [[ JAS Part 2 | JAS Part 2]]
-* [[ Creature Type Explained | creature type explained]]
+* [[ JAS Part 3 | JAS Part 3]]
 * [[ Entity Handler Explained | entity handler explained]]
 * [[ Spawn list Entries Explained | spawn list entries explained]]
 * [[ BIOMES | biomes]]
