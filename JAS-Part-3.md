@@ -8,10 +8,9 @@ Welcome to Creature types. Here we will delve into the Creaturetype CFG file. Ho
 
 ## Creature Type
 
-First order of business is understanding the parts of syntax. Too often we miss a coma, bracket or colon and go crazy with crash reports or worse, it simply doesn't load.
+Lets begin by going over the parts of syntax. 
 
-When in doubt use [Json Checker](http://jsonlint.com/).
-Next.
+NOTE: When in doubt use [Json Checker](http://jsonlint.com/).
 
 The comma in JAS lists is to say that there is "more coming". So, in a list of attributes as we will see, each attribute is followed by a comma to signify that there is another attribute coming. The last item will NOT have a comma to signify that it is the last attribute in the list.
 
@@ -31,10 +30,11 @@ The following is for the group "AMBIENT". The lines that follow it are attribute
 
 **NOTE:** The group AMBIENT can only have 10 entities spawned into the world, so if the bat and slug are in that group there can only be a total of 10, not 10 each.
 
+NOTE: I am a fan of total control and when working with multiple mods you never know exactly how the mod author works out mob spawning. Like Lycancites, there is normal spawning which JAS can readily resolve, but also some special spawning that MUST be turned off or controlled throw Lycancites. Total control means to remove obstacles that could cause problems now or later. Chunk Spawning is one such problem for me. It ignores all spawning rules and uses its own, this results in spiked mob numbers that can in turn result in mob spamming, etc.
+
+FDLFCS
 
 ## Creature Sample
-
-
 
 The opening bracket tells JAS that everything that follows are properties (or rules) about our group and any creature part of this group will have to obey all the rules for this group. 
 
