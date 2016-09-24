@@ -97,7 +97,7 @@ These options set properties of the spawner itself.
 **"Spawner Tick Spacing": 10,** <--How many game ticks to put in between JAS ticks.  Imagine adding the amount here 
                           to ALL tick amounts in JAS instead of going to each place and adding that amount.
                           It can help if JAS is overloading your system with tick requests or you just want to
-                          experiment by adding tick time to all entries quick and easy. More on this in JAS 103
+                          experiment by adding tick time to all entries quick and easy.
 
 **"Distance (in Chunks) to perform entity spawning": 8,**<--this would put mobs spawning at 128 blocks 
                   away which is the maximum for spawning so if you move away, any mobs that spawned 
