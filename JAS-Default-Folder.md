@@ -13,7 +13,7 @@ Creature types are "groups" of creatures that have a similar function or attribu
 
 There are several groups that are of course standard with Minecraft. Since you are using JAS we are of course assuming that a VANILLA (unchanged, unmodified, untouched) Minecraft is not what your looking for. Those, like myself, use so many mods we find it makes more sense to add custom groups to satisfy our needs. Yes, you can make your own groups, you can even get rid of the standard groups, which I highly recommend if you are starting out especially as it allows you to have a clean spawning slate to work with without removing mobs (we will discuss this at length later). 
 
-TIP: Changing the default groups can be advantageous, especially if you are using a lot of mob mods or just new to JAS. by setting the "Spawn Cap" to 1, and create a new group, then it is easy to start testing as there should only be 1 of each group and only those you intentionally put in the custom groups can spawn. We demonstrate this in the tutorial.
+TIP: Changing the default groups can be advantageous, especially if you are using a lot of mob mods or just new to JAS. by setting the "Spawn Cap" to 1, and creating a new group with the spawn cap you want (like 70) you will have almost nothing spawning. All the mobs will default to the default groups, so setting those to spawn cap 1 SHOULD cause only a few mobs to spawn and then you can determine if you have a mod conflict.
 
 ```
 "TYPE_NAME": {    <---this is the name of the group
