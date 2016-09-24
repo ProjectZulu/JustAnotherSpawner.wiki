@@ -13,7 +13,7 @@ When we first install JAS, we have nothing populated for mobs until we first loa
 
 ###### Found inside the BASIC folder 
 .minecraft>config>JustAnotherSpawner>WorldSettings>BASIC
-* [[Save Config | JAS main#save-config]]
+* [[Save Config | JAS Part 1#save-config]]
 
 ## Biome Blacklist
 Inside the main JustAnotherSpawner folder are the first set of files, some are global in nature while others are simply informative, used internally, or there just to make you wonder why. :)
