@@ -1,7 +1,7 @@
 ##What are spawn tags?
 
 Spawn tags exist in 3 locations of primary concern:
-# **1) Creaturetype.CFG ** 
+# *1) Creaturetype.CFG * 
 - this is where the mob groups are defined. where your caps are for the groups and so on. A spawn tag here would affect all the mobs with the same group name. A spawn tag here is generally setting general perimeters or requirements for the entire group. Yes they can be set in other places, it JAS .
 
 "Spawn Tag": "!liquid({0,0,0},{0,0,0})||!liquid({0,0,0},{0,-1,0})||normal({0,0,0},{0,1,0})",
