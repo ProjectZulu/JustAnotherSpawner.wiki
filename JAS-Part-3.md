@@ -71,7 +71,7 @@ Simply put, its the rate (or speed) at which entities (or mobs as they are also 
 
 Keep in mind we are using what is called Game Ticks or simply Ticks. These are 1/20th of a second or .05 seconds long. so 100 would be 5 seconds, 600 would be 30 seconds. There are many reasons you would want to set a particular timing for a group which we will get into later, for now we need only know that this will affect all mobs in the group.
 
-NOTE: when you are working with LOTS of mobs (and maybe lots o mobs), you will soon discover wanting to spawn and fill caps and replace caps every game tick could easily cause lag. 100 ticks is only 5 seconds, so it might be worth it to realize 200 mobs and 10 groups, a 5 second delay in all your groups would go unnoticed. maybe. maybe 200  ticks is better. Don't be afraid to experiment as in this case that is a LOT of ticks for 200 mobs and it could be a significant server burden your saving.
+NOTE: when you are working with LOTS of mobs (and maybe lots o mobs), you will soon discover wanting to spawn and fill caps and replace caps every game tick could easily cause lag. 100 ticks is only 5 seconds, so it might be worth it to realize for 200 mobs and 10 groups, a 5 second delay in all your groups would go unnoticed. maybe. maybe 200  ticks is better. Don't be afraid to experiment as in this case that is a LOT of ticks for 200 mobs and it could be a significant saving on the server.
 
 ### Spawn Cap
 
@@ -79,6 +79,8 @@ How many of this group are we allowing to exist at one time ? simple, yet this i
 
 1. Its a "roughly this much" cap, so our cap of 45 here might yield 50 or 40 or somewhere in between but still close
 2. Because it is more like and estimate, it does not force extras to be despawned. something a specific entity cap would do 
+
+Remember the despawn cycle runs separate from the spawn cycle. We are trying to control the world but since we don't run into every mob at once, 5 extra will go unnoticed.  Of course, if you add that to chunk spawning which worries about the pack size, you could easily be invaded. (one possible cause of squid spamming)
 
 ### Chunk Spawn Chance
 
@@ -93,7 +95,7 @@ NOTE :Yeah, chunk spawning is a separate list of spawns than passive spawning an
 
 This one might be the easiest. what medium (type of block) should the mobs that belong to this group spawn IN.
 
-Don't confuse this with ON...you are not checking to see what they are on, etc. a small little factoid is that Minecraft is 100% blocks. Meaning AIR IS A BLOCK. One issue some mods have when it comes to spawning too little, too much or not at all is spawning in water. Water biomes like ocean have so much space to spawn in with no obstacles and not the same conditions. for example, while we check to see if the blocks above the ground are air so a cow can spawn IN them, we are using the ground as a point of reference because that is what he is spawning in. We might be making sure he can also see sky so he doesn't spawn underground, or buried in the leaves of a tree, etc. With water creature there is a simple requirement of needing a water block to spawn IN.
+Don't confuse this with ON...you are not checking to see what they are on, etc. a small little factoid is that Minecraft is 100% blocks. Meaning AIR IS A BLOCK. One issue some mods have when it comes to spawning too little, too much or not at all is spawning in water. Water biomes like ocean have so much space to spawn in with no obstacles and not the same conditions. for example, while we check to see if the blocks above the ground are air so a cow can spawn IN them, we are using the ground as a point of reference because that is what he is spawning on. We might be making sure he can also see sky so he doesn't spawn underground, or buried in the leaves of a tree, etc. With water creature there is a simple requirement of needing a water block to spawn IN.
 
 
 ### Iterations per Chunk
