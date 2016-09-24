@@ -1,10 +1,10 @@
 The default folder is where we find the CreatureType.CFG, EH, LH, and other goodies.
 
-* [[Creature Types | JAS Part 2r#creature-types ]]
+* [[Creature Types | JAS Part 2#creature-types ]]
 * [[Entity Handler | JAS Part 2#entityhandler ]]
-* [[BIOME groups | JAS Part 2r#biome-groups ]]
-* [[Living groups | JAS Part 2r#living-groups ]]
-* [[World Global Properties | JAS Part 2r#world-global-properties]]
+* [[BIOME groups | JAS Part 2#biome-groups ]]
+* [[Living groups | JAS Part 2#living-groups ]]
+* [[World Global Properties | JAS Part 2#world-global-properties]]
 
 
 
