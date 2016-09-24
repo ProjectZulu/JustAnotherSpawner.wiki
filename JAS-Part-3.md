@@ -1,10 +1,10 @@
 Welcome to Creature types. Here we will delve into the Creaturetype CFG file. How it does what it does and why, which will help us understand some common issues that arise and how to resolve them easily.
 
-* [[Creature Type | creature-type-explained#creature-type ]]
-* [[Creature Sample | creature-type-explained#creature-sample ]]
-* [[Entity Handler | creature-type-explained#pistol-pig-pete ]]
-* [[Spawn List Entries | creature-type-explained#spawn-list-entries ]]
-* [[What is Mob Spamming? | creature-type-explained#mob-spamming ]]
+* [[Creature Type | JAS Part 3#creature-type ]]
+* [[Creature Sample | JAS Part 3#creature-sample ]]
+* [[Entity Handler | JAS Part 3#pistol-pig-pete ]]
+* [[Spawn List Entries | JAS Part 3#spawn-list-entries ]]
+* [[What is Mob Spamming? | JAS Part 3#mob-spamming ]]
 
 ## Creature Type
 
