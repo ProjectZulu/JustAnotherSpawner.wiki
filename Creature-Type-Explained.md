@@ -2,7 +2,7 @@ Welcome to Creature types. Here we will delve into the Creaturetype CFG file. Ho
 
 * [[Creature Type | creature-type-explained#creature-type ]]
 * [[Creature Sample | creature-type-explained#creature-sample ]]
-* [[Entity Handler for Pistol pig Pete | creature-type-explained#pistol-pig-pete ]]
+* [[Entity Handler | creature-type-explained#pistol-pig-pete ]]
 * [[Spawn List Entries | creature-type-explained#spawn-list-entries ]]
 * [[What is Mob Spamming? | creature-type-explained#mob-spamming ]]
 
