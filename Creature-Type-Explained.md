@@ -132,3 +132,12 @@ That being said, Spawn Tag is a command that tells Minecraft the Mobs belonging 
 ### Default Biome Cap
 
 This allows us to set caps for or EDIBLE group based on Biomes.  Of course the line after it "Biome Caps": {} would be the list of biomes with cap amounts were any set.
+
+As you will read in our spawn tag section later, there are 3 primary uses for the spawn tag that:
+1)set conditions for all entities in a group
+2)set conditions for a specific entity
+3)set conditions for a specific entity per biome
+default biome cap is essentially in the same place as 1 above but this allows you to select biomes to set making it 
+4)set biome caps for entities in #1. 
+this does not change conditions for groups based on biome that would simply be you needing to make another group :)
+
