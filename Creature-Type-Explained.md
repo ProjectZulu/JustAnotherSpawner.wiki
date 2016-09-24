@@ -123,7 +123,7 @@ Pack spawning involves the number of an entity that spawns in a cluster, or grou
 
 ### Spawn Tag
 
-As you grow in your understanding of how JAS really puts you in control of mobs, the Spawn Tag will be one of those tools in your arsenal you call upon frequently.  As a result, it have it's own section in [[ JAS 201 | JAS-201]] when we get into some of the methods, behaviors and properties like lgcy, solidside, and more. 
+As you grow in your understanding of how JAS really puts you in control of mobs, the Spawn Tag will be one of those tools in your arsenal you call upon frequently.  As a result, we will break it down over and over again from different vantage points to hopefully get everyone using JAS on the same page. 
 
 For our purposes here, we are defining what Spawn Tag is not the myriad of commands that can be used within it.
 
