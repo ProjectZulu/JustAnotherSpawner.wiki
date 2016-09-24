@@ -138,37 +138,46 @@ They control the biome speciifc spawnlist settings such as spawn weight, and min
 }
 ```
 
+Note: If you are wanting to make set conditions to a mob for a specific biome, this is where you would do it.
+
 ## Structure Spawns
 Structure spawns are configured via the StructureSpawns.cfg configuration file. Each structure has its own spawnlist of entities. They are edited in the same manner as biome spawn list entries. If a structure spawnlist is empty it defaults to the biome spawn list.
 
 
 ##BIOME Groups
 
-We will give this particular file special attention in later sections. For here, we need only focus on how it relates to our friends' spawning locations.
 
-Every Biome is listed here, or it should be anyway. Any mod that has a Biome will have that Biome listed here.  There are three sections to this which we cover in detail in [[JAS 103 | JAS-103#biome-groups]], they are the Biome Mappings which is the list of all biomes currently recognized by Minecraft given the mods you are running. This will show the entire biome as recognized by Minecraft.
+Every Biome is listed here, or it should be anyway. Any mod that has a Biome will have that Biome listed here.  There are three sections to this: 
+1) Biome Mappings which is the list of all biomes currently recognized by Minecraft given the mods you are running. This will show the entire biome as recognized by Minecraft.
 
 "biomesoplenty.common.biome.overridden.BiomeGenBOPForest.ForestHills": "ForestHills",
 
 Reads as ForestHills from the Biomes O Plenty mod. 
 
-The second section is "Attribute Groups": and the third is "Biome Groups": and both can contain groups of biomes you can use to reference multiple biomes at one time (a.k.a. groups).  There are differences between the two sections and only Attribute Groups is prepopulated with groups. for now, we need understand that using groups to reference multiple biomes and work with groups of entities will be essential to creating a solid Minecraft experience. As such, it gets lots of detail later. Marvin for one is happy to know he can create a group of places where cows will spawn into a nice warm climate.
+2)"Attribute Groups" which is sets of biomes in groups much like creatypes but here, the group name and the biomes belonging to that group are listed together. You can you the group name in place of the individual biome to set conditions for all the biomes in the group.
+
+3)"Biome Groups" which is also a set of biomes listed in a group format. when referencing the groups from an attribute group vs a Biome group you use a different call _____________ . Also, only Attribute Groups is prepopulated with groups. for now, we need understand that using groups to reference multiple biomes and work with groups of entities will be essential to creating a solid Minecraft experience. As such, it gets lots of detail later.
+
+Note: using groups is a great way to assign mobs to multiple biomes easily and makes for adding more later easier as well. for e.g. a bimoe group of "HOTandHOSTILE" could contain 10 biomes and "HOTandCRAZY" could contain 10 biomes, 3 of which are the same as HOTandHOSTILE, thus allowing the same mobs to spawn in the same biomes but have different conditions, etc. 
+
+WARNING: don't confuse the aforementioned with group caps, creating different conditions for the same biome and having the same mob have different conditions is not saying your putting a mob in different groups where the tags can conflict. 
 
 ##LIVING Groups
 
-Much like BIOME Groups, LIVING Groups is a list of every entity recognized by JAS. This can be an essential list to understand as it should be one of the first places to look if an entity is spawning when you think it should not. Does JAS even have control ? I know Marvin is excited to know this.
+Much like BIOME Groups, LIVING Groups is a list of every entity recognized by JAS. This can be an essential list to understand as it should be one of the first places to look if an entity is spawning when you think it should not. Does JAS even have control ? 
 
 It also reads like the BIOME Groups section Biome Mappings. i.e.  "CreeperDespair": "MonsterGirlMod.CreeperDespair"
 
 is the MonsterGirl mod for creeper called CreeperDespair.
 
-There is also a little known section at the very end called "AttributeGroups" and it has similiar usage as the Biome Attribute groups. It allows you to group entities and set attributes for them, even if those entities belong to different "spawning" groups. In this fashion, Marvin and a Creeper can share similar attributes, even though the Creeper is hostile and clearly not EDIBLE. This also will be delved into in JAS 103
+There is also a little known section at the very end called "AttributeGroups" and it has similiar usage as the Biome Attribute groups. It allows you to group entities and set attributes for them, even if those entities belong to different "spawning" groups. In this fashion, a hostile and an ambient mob could share similar attributes. of course I'm just thinking things like what makes them instant despawn, but then again I'm not the creative one around here.
 
 ##World Global Properties
 
-Our dear friend Marvin has come to the last piece of the puzzle in JAS. Not to say the other sections are not to be dissected even more, which they will be, but this is the last piece of the intoduction to JAS.
+Properties of a global nature, pretty straight forward.
+this section outlines the minimum distance a mob can be before it is up to despawn, how far before it instant despawns, etc. 
 
-Fitting that we should end with a simple one, only 3 lines but they are very critical, especially if you run lots of mobs as it can be the difference between smooth running or lag that locks your computer up!
+Note: yes, you guessed it. a mob can have individual settings for despawn etc assigned to them.
 
 ```
   "Min_Despawn_Distance": 24,
@@ -188,5 +197,5 @@ Fitting that we should end with a simple one, only 3 lines but they are very cri
                               separate despawn times, or there can be other settings or factors that can be set
                               to alter or negate this. 
 
-Now....on to [[JAS 102 | JAS-102#jas-102]]
+
 
