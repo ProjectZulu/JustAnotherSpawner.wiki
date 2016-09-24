@@ -1,5 +1,8 @@
 ##What are spawn tags?
 
+Spawn tags exist in 3 locations of primary concern:
+1) Creaturetype.CFG  - this is where the mob groups are defined. where your caps are for the groups and so on. A spawn tag here would affect all the mobs with the same group name. 
+
 Spawn Tags are just that "tags" about "spawning". how, where, why, when, how often, etc. You can set conditions for spawning, conditions for despawning and together they make an entire life cycle of fun or chaos.
 
 A spawn tag looks like this:
