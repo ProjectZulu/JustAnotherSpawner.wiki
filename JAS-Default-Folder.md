@@ -111,13 +111,13 @@ Most of these fields are absent and must be added by the user and populated with
 
 **Entity Cap** <---Max number of this entity PERIOD, no matter how many chunks are spawned.
 
-**Min Despawn Range** <--- Minimum range before being eligible for despawning.(more in JAS 102)
+**Min Despawn Range** <--- Minimum range before being eligible for despawning.
 
-**Max Despawn Range** <--- Range this entity should instantly despawn at. (more in JAS 102)
+**Max Despawn Range** <--- Range this entity should instantly despawn at. 
 
-**Despawn Age**<--- Minimum age before being eligible for despawning. (more in JAS 102)
+**Despawn Age**<--- Minimum age before being eligible for despawning. 
 
-**Despawn Rate**<---- Rate at which this entity should despawn once eligible. (more in JAS 102)
+**Despawn Rate**<---- Rate at which this entity should despawn once eligible. 
 
 ## SpawnListEntry
 They control the biome speciifc spawnlist settings such as spawn weight, and min and max chunks spawns. The configuration files are found under `JustAnotherSpawner\WorldSettings\<saveName>\SpawnListEntries\` usually divided by modID.
@@ -130,8 +130,8 @@ They control the biome speciifc spawnlist settings such as spawn weight, and min
       "Bat": {
 	    "Weight-PassivePackMax-ChunkPackMin-ChunkPackMax":0-4-0-4", (see below)
  		"Spawn Operand": "OR", // Whether SpawnListEntry SpawnTags is && or || with EntityHandler SpawnTags.
-		"Spawn Tag": "",  <---Sets conditions for spawning the entity (more in JAS 102)
-		"PostSpawn Tags": "" <---Some entities can't be controlled until after they spawn (more in JAS 102)
+		"Spawn Tag": "",  <---Sets conditions for spawning the entity like how much light is needed.
+		"PostSpawn Tags": "" <---Some entities can't be controlled until after they spawned but before they have been placed.
 	  }
     },
   }
