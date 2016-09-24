@@ -71,6 +71,8 @@ Simply put, its the rate (or speed) at which entities (or mobs as they are also 
 
 Keep in mind we are using what is called Game Ticks or simply Ticks. These are 1/20th of a second or .05 seconds long. so 100 would be 5 seconds, 600 would be 30 seconds. There are many reasons you would want to set a particular timing for a group which we will get into later, for now we need only know that this will affect all mobs in the group.
 
+NOTE: when you are working with LOTS of mobs (and maybe lots o mobs), you will soon discover wanting to spawn and fill caps and replace caps every game tick could easily cause lag. 100 ticks is only 5 seconds, so it might be worth it to realize 200 mobs and 10 groups, a 5 second delay in all your groups would go unnoticed. maybe. maybe 200  ticks is better. Don't be afraid to experiment as in this case that is a LOT of ticks for 200 mobs and it could be a significant server burden your saving.
+
 ### Spawn Cap
 
 How many of this group are we allowing to exist at one time ? simple, yet this is very different in setting a spawn cap to a specific entity. Here, the spawn cap is not shall we say "aggressive" like one for a specific entity. Here it has two pointed features
