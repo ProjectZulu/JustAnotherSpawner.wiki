@@ -56,14 +56,14 @@ So here is a fully loaded creature type called EDIBLE.
 
 Jump to
 
-* [[ Spawn Rate | creature-type-explained#spawn-rate]]
-* [[ Spawn Cap | creature-type-explained#spawn-cap]]
-* [[ Chunk Spawn Chance | creature-type-explained#chunk-spawn-chance]]
-* [[ Spawn Medium | creature-type-explained#spawn-medium]]
-* [[ Iterations per Chunk | creature-type-explained#iterations-per-chunk ]]
-* [[ Iterations per Pack | creature-type-explained#iterations-per-pack ]]
-* [[ Spawn Tag | creature-type-explained#spawn tag]]
-* [[ Default Biome Cap | creature-type-explained#default-biome-cap ]]
+* [[ Spawn Rate | JAS Part 3#spawn-rate]]
+* [[ Spawn Cap | JAS Part 3#spawn-cap]]
+* [[ Chunk Spawn Chance | JAS Part 3#chunk-spawn-chance]]
+* [[ Spawn Medium | JAS Part 3#spawn-medium]]
+* [[ Iterations per Chunk | JAS Part 3#iterations-per-chunk ]]
+* [[ Iterations per Pack | JAS Part 3#iterations-per-pack ]]
+* [[ Spawn Tag | JAS Part 3#spawn tag]]
+* [[ Default Biome Cap | JAS Part 3#default-biome-cap ]]
 
 ### Spawn Rate
 
