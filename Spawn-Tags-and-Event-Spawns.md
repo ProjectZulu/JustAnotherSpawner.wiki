@@ -24,8 +24,7 @@ For example: take the squid on land, or the masses of squids spawning in a small
 
 
 # 2) EntityHandlers or Living Handlers
-
-EntityHandlers is the folder where the Living Handler files are.
+-EntityHandlers is the folder where the Living Handler files are.
 Living Handler files ARE the CFG files which contain the data on ever mob from every mod. Either as individual files named after the mod they come from, or one giant file that contains all the mob from all the installed mods in one file. This depends on if you have it set to make individual files or one giant one. the outcome and use is the same either way.
 
 Spawn Tags here are also like the creature type tags in that they affect multiple mobs.
@@ -43,8 +42,7 @@ If that line were in the creaturetype.cfg it would affect all the mobs in that g
 We will translate that later, but here we only care that it adds to the creeper requirements it does not change it.
 
 # 3) SpawnListEntries SLE's
-
-SpawnListEntries is also the name of a folder, which has CFG files named just like the ones in the EntityHandlers folder.
+-SpawnListEntries is also the name of a folder, which has CFG files named just like the ones in the EntityHandlers folder.
 
 by default the files in here contain lines like:
 "Creeper": {
@@ -55,9 +53,15 @@ And again, you can add spawn tags here as well, in fact, you can add the same on
 
 "Spawn Tag": "(obj.light>4)||!sky()",
 
-It has the same affect as well. The difference is about 
+It has the same affect as well. The difference is in what the SLE is for. SLE entries have to do with spawn weights, passive pack spawns and chunk pack spawns FOR EACH AND EVERY BIOME it is listed in.
 
-Spawn Tags are just that "tags" about "spawning". how, where, why, when, how often, etc. You can set conditions for spawning, conditions for despawning and together they make an entire life cycle of fun or chaos.
+Here is where you decide what biomes a mob can spawn in, its weight (percent to spawn vs others in same biome) and pack numbers. so, a creeper can spawn in many biomes and if I were to add that spawn tag to the beach biome entry, the creeper would then have that requirement added for ONLY the beach biome. when it spawns in the flower field biome it has only the creaturetype (or GROUP) spawn conditions.
+
+So I could effectively make different spawn tags for every biome I want the creeper to spawn in. I can also decide what Biomes I want the creeper to spawn in. Maybe I choose only one and it has to be above 120, lol. 
+
+Making a whale need to have more water so it's really in the ocean, or keeping mobs from spawning in trees, or making sure the right color of bird from MOC spawn in the right place, or ensuring mobs don't spawn underground when you are above ground to save more resources on your cpu. All this and more are what spawn tags do.
+
+
 
 A spawn tag looks like this:
 
