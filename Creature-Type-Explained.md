@@ -84,17 +84,17 @@ How many of this group are we allowing to exist at one time ? simple, yet this i
 
 Chunk Spawning is once again, the spawning that takes place when a chunk first comes into existence.  When you move away and it unloads from memory and then you return and it reloads into memory that does not constitute coming into existence again. you can only do that once. It can be a big deal as we adventure and are spawning new chunks constantly, but when we move away and return, we can't confuse the pack spawning and other regular spawning with chunk spawning.
 
-A value of one means the EDIBLE group has a 100% chance of chunk spawning. 0 of course would be a "don't ever chunk spawn" value. we have .01, which would be a 1% chance.  Depending on your caps and the entities that make up that cap, chunk spawning can be a hindrance or just a plain waste of spawning entities into a cap and filling it up.
+A value of one means the EDIBLE group has a 100% chance of chunk spawning. 0 of course would be a "don't ever chunk spawn" value. we have .01, which would be a 1% chance.  Depending on your caps and the entities that make up that cap, chunk spawning can be a hindrance or just a plain waste of spawning as chunk spawning straight ignores caps.
 
-As stated, you still have regular spawning from our spawn rate, any special spawning you may have set (we will cover that later as well), and whatever a particular mod might be inducing that we can't or don't wish to stop like all the fun from Lycancite's mobs for example.
+NOTE :Yeah, chunk spawning is a separate list of spawns than passive spawning and if your spawning timers are set right it makes chunk spawning pointless as much as  a hindrance.
+
 
 ### Spawn Medium
 
 This one might be the easiest. what medium (type of block) should the mobs that belong to this group spawn IN.
 
-Don't confuse this with ON...you are not checking to see what they are on, etc. a small little factoid is that Minecraft is 100% blocks. Meaning AIR IS A BLOCK. One issue some mods have when it comes to spawning to little, too much or not at all is spawning in water. Water biomes like ocean have so much space to spawn in with no obstacles and not the same conditions. for example, while we check to see if the blocks above the ground are air so our friend Marvin can spawn IN them, we are using the ground as a point of reference because that is what he is spawning in. We might be making sure he can also see sky so he doesn't spawn underground, or buried in the leaves of a tree, etc. With water creature there is a simple requirement of needing a water block to spawn IN.
+Don't confuse this with ON...you are not checking to see what they are on, etc. a small little factoid is that Minecraft is 100% blocks. Meaning AIR IS A BLOCK. One issue some mods have when it comes to spawning too little, too much or not at all is spawning in water. Water biomes like ocean have so much space to spawn in with no obstacles and not the same conditions. for example, while we check to see if the blocks above the ground are air so a cow can spawn IN them, we are using the ground as a point of reference because that is what he is spawning in. We might be making sure he can also see sky so he doesn't spawn underground, or buried in the leaves of a tree, etc. With water creature there is a simple requirement of needing a water block to spawn IN.
 
-There are some issues with spawn medium like spawning in Lava, having something to do with some lava mod. This is a point made to encourage going to the forums and getting help and reporting bot bugs and issues as things like this become items the author will work to resolve in up coming updates at which point this will read "there used to be an issue with lava." 
 
 ### Iterations per Chunk
 
@@ -102,16 +102,16 @@ First we notice this has to do with the infamous "CHUNK" spawning, so it only oc
 
 * Iteration is defined as **:repetition of a mathematical or computational procedure applied to the result of a previous application, typically as a means of obtaining successively closer approximations to the solution of a problem.**
 
-Putting that right back into simple terms, it says that while our friend Marvin is mad on many levels he is glad to know there is a system to ensure more cows are spawned. He is glad he isn't the only cow to escape an otherwise undesirable fate (for him anyway).  As we mentioned in an earlier section, when spawning occurs; both chunk and passive spawning. The mobs needs are placed along with the groups requirements to find a suitable and acceptable spawn location. e.g. When Marvin came into existence in the wide world of Minecraft his spawn went something like...
+Putting that right back into simple terms, it says that while a cow would glad to know there is a system to ensure more cows are spawned. As we mentioned in an earlier section, when spawning occurs; both chunk and passive spawning. The mobs needs are placed along with the groups requirements to find a suitable and acceptable spawn location. 
 
 1. According to the EDIBLE group there can only be 45 and I'm number 22 so the group is giving me permission to join
 2. According to the rules of Minecraft's [Spawning Conditions](http://minecraft.gamepedia.com/Spawn) I have the right spawn medium, players are far enough away, etc. So I get a green light there.
 3. According to the SpawnListEntry I'm in the right biome and the weights here are set to let me spawn as well.
-4. I got all green lights, time to make and attempt to come into existence.
+4. I got all green lights, time to make an attempt to come into existence.
 
-Now an ATTEMPT is made to spawn our friend Marvin. What all those steps really amount to is in meeting the right conditions so our soon-to-be friend does not spawn 50 blocks in the air and fall to his death, spawn inside a wall and die, spawn in Lava and still die, or even under water and possible die before he gets to the surface. We also don't want him to spawn inside a bunch of leaf blocks if possible, in a cave, and a bunch of other places we think are right for a cow or under conditions that we find to be a bad fit for a quality entity like Marvin to spawn under.
+Now an ATTEMPT is made to spawn. What all those steps really amount to is in meeting the right conditions so our soon-to-be food does not spawn 50 blocks in the air and fall to its death, spawn inside a wall and die, spawn in Lava and still die, or even under water and possible die before he gets to the surface. We also don't want him to spawn inside a bunch of leaf blocks if possible, in a cave, and a bunch of other places that would kill him before we could find him and eat him :)
 
-A "pass" is made to spawn Marvin, using you as the center starting point. If it doesn't find a suitable location it makes another attempt. This is where the meaning of iteration would hit home. It isn't just another attempt to spawn, its about making mathematical adjustments in computations to SUCCEED. So whatever it did the first time in trying to select a suitable spawn location, it makes adjustments the second time, and if that fails it recomputes again and with each iteration after that based on the number of iterations it is allowed to have.
+A "pass" is made to spawn the food, using you as the center starting point. If it doesn't find a suitable location it makes another attempt. This is where the meaning of iteration would hit home. It isn't just another attempt to spawn, its about making mathematical adjustments in computations to SUCCEED. So whatever it did the first time in trying to select a suitable spawn location, it makes adjustments the second time, and if that fails it recomputes again and with each iteration after that based on the number of iterations it is allowed to have.
 
 Personally I think this is how a cow can actually spawn trapped in a bunch of leaf blocks. somewhere buried in Minecraft's code is a "need" formula, so an entity needs to spawn bad enough that after enough iterations it starts to compute spawning in a bunch of leaf blocks. It is as sound a theory as any of the theories Hawking's has on black holes. Or not.
 
