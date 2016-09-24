@@ -1,13 +1,38 @@
 ##What are spawn tags?
 
 Spawn tags exist in 3 locations of primary concern:
-1) Creaturetype.CFG  - this is where the mob groups are defined. where your caps are for the groups and so on. A spawn tag here would affect all the mobs with the same group name. 
+# **1) Creaturetype.CFG ** - this is where the mob groups are defined. where your caps are for the groups and so on. A spawn tag here would affect all the mobs with the same group name. A spawn tag here is generally setting general perimeters or requirements for the entire group. Yes they can be set in other places, it JAS .
+
+"Spawn Tag": "!liquid({0,0,0},{0,0,0})||!liquid({0,0,0},{0,-1,0})||normal({0,0,0},{0,1,0})",
+
+"This line says spawn unless NOT liquid (spawn in liquid only) at a searchable area of zero or one block directly below it, or unless normal (standard block) above it. The first three grouped numbers represent x,y, and z coordinates where x = front and behind, y represents above and below, and z represents left and right. The second group of three numbers represents the search offset (in case you don't want the search to be directly over the entity." noswanson1982
+
+That is the standard spawn tag for WATERCREATURE but some have had issues with the infamous squid spawning on land. This is most likely caused by a conflicting mod.  Since squid are vanilla mobs, something that would conflict with it spawning and cause it to become taken over by the vanilla spawn system could easily cause it to spawn out of control. So, while the standard one usually causes no issues this next one add more search to make sure there is more water blocks around.
+ 
+"Spawn Tag": "!liquid({2,1,2},{0,0,0})||!liquid({2,0,2},{0,-1,0})||normal({0,0,0},{0,1,0})",
+
+"Now, this should check 2 blocks in front, in behind, to the right, and to the left of the mob before spawning. It should also check one block above and below the mob as well. The mob shouldn't spawn if there is any other block besides liquid within two blocks horizontal to the mob." noswanson1982
+
+Even that could not work depending on your list of mods, but as you understand how the mob system works you will understand what your mods are doing and how to troubleshoot it yourself. 
+
+For example: take the squid on land, or the masses of squids spawning in a small space in the ocean.
+1) JAS uses its own spawnlist and empties the vanilla list.
+2) IF a conflict or other issue were to cause JAS to stop taking control of squids it would revert to its original mods control in this case vanilla
+3) vanilla will fill up its spawn cap with squid, which may never happen since JAS is still emptying the vanilla spawnlist but it will still spawn squid.
+4) since it only has squid under its control it will spawn masses of them.
+
+
+
 
 Spawn Tags are just that "tags" about "spawning". how, where, why, when, how often, etc. You can set conditions for spawning, conditions for despawning and together they make an entire life cycle of fun or chaos.
 
 A spawn tag looks like this:
 
 "Spawn Tag": "!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
+
+      
+    
+
 
 It might seem long, at which point I say "seems?", it is long. We will dissect this line.
 
