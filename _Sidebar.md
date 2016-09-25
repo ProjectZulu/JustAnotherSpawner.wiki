@@ -6,7 +6,7 @@
 * [[ JAS Part 2 | JAS Part 2]]
 * [[ JAS Part 3 | JAS Part 3]]
 * [[ JAS Part 4 | JAS Part 4]]
-* [[ BIOMES | biomes]]
+* [[ Walkthrough Part 1 | Walkthrough Part 1]]
 * [[ Spawn Tags and Event Spawns| spawn tags and event spawns]]
 * [[Tutorial w/lycancites | Tutorial with Lycancite examples]]
 * [[ NBT 101 | nbt-101]]
