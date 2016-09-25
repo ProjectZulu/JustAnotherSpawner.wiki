@@ -5,7 +5,7 @@ The default folder is where we find the CreatureType.CFG, EH, LH, and other good
 * [[BIOME groups | JAS Part 2#biome-groups ]]
 * [[Living groups | JAS Part 2#living-groups ]]
 * [[World Global Properties | JAS Part 2#world-global-properties]]
-* [[Goto Walkthrough Part 2 | JAS Walkthrough part 2#jas walkthrough part 2 ]]
+* [[Goto Walkthrough Part 2 | JAS Walkthrough part 2#walkthrough part 2 ]]
 
 
 
