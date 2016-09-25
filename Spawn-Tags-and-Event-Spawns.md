@@ -273,12 +273,12 @@ Event spawns are MVEL expressions capable of spawning entities that are triggere
 
 Each event spawn entry consists of a TRIGGER and an EXPRESSION. The expression is an MVEL expression with different functions depending on which trigger is being called.
 
-* [[Trigger | Event-Spawns#triggers]]
-* [[File Format | Event-Spawns#file-format]]
-* [[Living Death Functions | Event-Spawns#living-death-functions]]
-* [[Crop & Tree Break Functions | Event-Spawns#break-crop-and-break-tree-functions]]
-* [[Sleep Functions | Event-Spawns#player-sleep-functions]]
-* [[Event-Spawns#spawnbuilder-functions]]
+* [[Trigger | Spawn Tags and Event Spawns#triggers]]
+* [[File Format | Spawn Tags and Event Spawns#file-format]]
+* [[Living Death Functions | Spawn Tags and Event Spawns#living-death-functions]]
+* [[Crop & Tree Break Functions | Spawn Tags and Event Spawns#break-crop-and-break-tree-functions]]
+* [[Sleep Functions | Spawn Tags and Event Spawns#player-sleep-functions]]
+* [[Spawn Tags and Event Spawns#spawnbuilder-functions]]
 
 # Triggers
 Simply put, its something that starts an action. You pull a trigger, a bullet comes out. 
