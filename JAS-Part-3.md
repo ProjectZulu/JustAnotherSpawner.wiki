@@ -5,6 +5,7 @@ Welcome to Creature types. Here we will delve into the Creaturetype CFG file. Ho
 * [[Entity Handler | JAS Part 3#pistol-pig-pete ]]
 * [[Spawn List Entries | JAS Part 3#spawn-list-entries ]]
 * [[What is Mob Spamming? | JAS Part 3#mob-spamming ]]
+* [[Goto Walkthrough Part 3 | Walkthrough Part 3#walkthrough part 3 ]]
 
 ## Creature Type
 
