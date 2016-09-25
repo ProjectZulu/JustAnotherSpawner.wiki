@@ -1,5 +1,5 @@
 
-## Entities
+## Entity Handlers
 
 First, EntityHandler (EH for short) is not a file, its a folder full of files (cfg files of course). Each mod that has mobs gets to have space in the EH folder. BUT WAIT! in order for the mods to get space in the EH folder A WORLD MUST BE LOADED FIRST, before this there is no EH folder (makes sense yes?). As we have discussed already, there is a file called SaveConfigGson.cfg located in .minecraft>config>JustAnotherSpawner>WorldSettings>BASIC which defines whether or not there is a separate cfg file for each and every mob mod or just one cfg file with all the mobs in one place.  
 
