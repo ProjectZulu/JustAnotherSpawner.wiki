@@ -10,6 +10,7 @@ When we first install JAS, we have nothing populated for mobs until we first loa
 * [[Global Properties | JAS Part 1#global-properties ]]
 * [[Imported Spawnlist | JAS Part 1#imported-spawnlists ]]
 * [[Logging | JAS Part 1#logging ]]
+* [[Goto Walkthrough Part 1 | Walkthrough Part 1#Walkthrough Part 1]]
 
 ###### Found inside the BASIC folder 
 .minecraft>config>JustAnotherSpawner>WorldSettings>BASIC
