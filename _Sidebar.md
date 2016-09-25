@@ -8,9 +8,9 @@
 * [[ JAS Part 4 | JAS Part 4]]
 * [[ Walkthrough Part 1 | Walkthrough Part 1]]
 * [[ Walkthrough Part 2 | Walkthrough Part 2]]
+* [[ Walkthrough Part 3 | Walkthrough Part 3]]
 * [[ Spawn Tags and Event Spawns| spawn tags and event spawns]]
 * [[Tutorial w/lycancites | Tutorial with Lycancite examples]]
-* [[ NBT 101 | nbt-101]]
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
 * [[ Tags (Old System, Before 1.7.10) | Tags (Old System, Before 1.7.10)]]
 * [[ Tags (New System, Post 1.7.10) | Tags (New System, Post 1.7.10)]]
