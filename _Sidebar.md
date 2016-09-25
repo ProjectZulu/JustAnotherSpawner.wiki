@@ -6,7 +6,6 @@
 * [[ JAS Part 2 | JAS Part 2]]
 * [[ JAS Part 3 | JAS Part 3]]
 * [[ JAS Part 4 | JAS Part 4]]
-* [[ Spawn list Entries Explained | spawn list entries explained]]
 * [[ BIOMES | biomes]]
 * [[ Spawn Tags and Event Spawns| spawn tags and event spawns]]
 * [[Tutorial w/lycancites | Tutorial with Lycancite examples]]
