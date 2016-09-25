@@ -13,7 +13,7 @@ MOC embodies features that require the use of NBT tags as well as having to turn
 
 Father Toast is just a solid end to the mob cycle that can add infinite options on top of JAS's infinite control of spawning.
 
-* [[Creature Types | Creature Types#Walkthrough Part 5 ]]
+* [[Creature Types | Walkthrough Part 5#Creature types ]]
 
 
 
