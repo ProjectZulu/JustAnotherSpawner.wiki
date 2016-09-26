@@ -73,9 +73,9 @@ A spawn tag looks like this:
 
 It might seem long, at which point I say "seems?", it is long. We will dissect this line.
 
-* [[Spawn Tag Elements | spawn-tags-and-event-spawns#spawn-tag-elements ]]
-* [[Behaviors | spawn-tags-and-event-spawns#behaviours ]]
-* [[Blocks are Real | spawn-tags-and-event-spawns#blocks-are-real ]]
+* [[Spawn Tag Elements | JAS Part 5#spawn-tag-elements ]]
+* [[Behaviors | JAS Part 5#behaviours ]]
+* [[Blocks are Real | JAS Part 5#blocks-are-real ]]
 * [[BlockFoot | spawn-tags-and-event-spawns#blockfoot ]]
 * [[Solidside or soggyside | spawn-tags-and-event-spawns#solidside-or-soggyside ]]
 * [[Liquid, Normal, Opaque | spawn-tags-and-event-spawns#liquid-normal-opaque ]]
