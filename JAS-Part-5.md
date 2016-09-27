@@ -1,4 +1,4 @@
-Spawntages, Blocks, Foot, solidside and more.
+Spawntags, Blocks, Foot, solidside, liquid, and more.
 
 ##What are spawn tags?
 
