@@ -11,13 +11,48 @@ Lycancite embodies features that must be halted in his config to have JAS have c
 
 MOC embodies features that require the use of NBT tags as well as having to turn things off in his config for JAS to have control.
 
-Father Toast is just a solid end to the mob cycle that can add infinite options on top of JAS's infinite control of spawning.
+Father Toast is just a solid end to the mob cycle that can add infinite options on top of JAS's infinite control of spawning. 
 
-* [[Creature Types | Walkthrough Part 5#Creature types ]]
-
-
+* [[Spawntag | Walkthrough Part 5#Spawntag ]]
 
 
 
 
-## Creature Types
+
+
+## Spawntag
+
+its all about stuff like:
+"Spawn Tag": "!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
+
+lets get busy...
+
+
+LanariusH: 
+
+solidside(1,{0,0,0},{0,-1,0})
+
+Can someone tell me what each individual element of this represents? It's by far the least clearly documented part of the whole thing.. I can't find anything that really explains it properly. (I get the || and && functions, that basic logic I'm following... But what are (1,{0,0,0},{0,-1,0})?
+
+PitchBright:
+
+boolean solidside(Integer side, Integer[3] searchRange, Integer[3] searchOffsets)
+
+So basically… what you're doing is defining which side of the block (I'm assuming side 1 is the Top)… and (as I understand it)… the center point on the entity, and finally the offset of that center point.
+
+
+So I think if it were in English… it would read: "Here is a solidblock top 1 block below the entity's center"
+
+LanariusH:
+
+Let me see if I got this:
+
+**boolean** - result type being looked for)
+**solidside** - look for a solid side of a block)
+**Integer side,** - Which side of the block are we checking to see if it's solid?
+**{x,y,z} searchrange** - ... What does this do? I definitely DON'T understand this one.
+**{x,y,z} searchOffsets** - Where to check for conditions relative to spawnpoint.
+
+So searchOffsets{0,-1,0} says to check -1y from spawn, or just below the spawnpoint, yes?
+
+So far all of that is making sense to me... But what about searchrange? What is that actually doing?
