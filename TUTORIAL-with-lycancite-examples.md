@@ -16,7 +16,7 @@ We are going to create one, but cite the reasoning itself behind our choices so 
  
 3) In the case of a mod like Lycan, you need to turn off its spawning power to let JAS do it. whether you still want to keep seasonal or other special spawning is up to you, I like the specials myself.
 
-##How to kill a LYCAN
+## How to kill a LYCAN
 
 disabling lycan so JAS has all the control is possible...
 
@@ -27,7 +27,7 @@ Yeah, it a can be a hassle to turn off Lycanite's spawning. Fortunately, his mod
 -------------------Spawning configurations for all lycanites mobs. 
 lycanitesmobs-spawning.cfg
 
-Spoiler (click to hide)
+```
 
 "global spawning" {
 # If true, all mobs from this mod will not spawn at all.
@@ -52,9 +52,11 @@ B:"UNDEATH Spawn Enabled"=false
 B:"UNDERGROUND Spawn Enabled"=false
 B:"WATER Spawn Enabled"=false
 }
+```
+
 ----------------Will need to disable events (unless you want events)
 lycanitesmobs-mobevents.cfg
-Spoiler (click to hide)
+
 
 # If false, all mob events will be completely disabled.
 B:"Mob Events Enabled Overworld (0)"=false
@@ -62,17 +64,19 @@ B:"Mob Events Enabled Overworld (0)"=false
 ---------------Will need to disable seasonal drops because they include "presents" that spawn mobs. 
 lycanitesmobs-general.cfg
 
-Spoiler (click to hide)
 
+```
 "seasonal item drop chance" {
 # The chance of seasonal items dropping such as Winter Gifts. Can be 0-1, 0.25 would be 25%. Set to 0 to disable these drops all together.
 D:Seasonal=0.0
 }
+```
+
 ------------------Here is an example of the specific mob type configurations:
 For Infernomobs: 
 infernomobs-spawning.cfg
-Spoiler (click to hide)
 
+```
 "spawn chances" {
 D:"Afrit Spawn Chance"=1.0
 D:"Cephignis Spawn Chance"=1.0
@@ -93,6 +97,7 @@ B:"Khalk Spawns In Light"=false
 B:"Lobber Spawns In Dark"=true
 B:"Lobber Spawns In Light"=false
 }
+```
 
 I hope this helps
 
