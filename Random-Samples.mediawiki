@@ -1,8 +1,4 @@
-* [[ Villagers | Random Samples#villagers ]]
-* [[BlockFoot | JAS Part 5#blockfoot ]]
-* [[Solidside or soggyside | JAS Part 5#solidside ]]
-* [[Liquid, Normal, Opaque | JAS Part 5#liquid-normal-opaque ]]
-* [[Event Spawns | JAS Part 5#event-spawns ]]
+* [[Villagers | Random Samples#Villagers ]]
 
 
 Villagers
