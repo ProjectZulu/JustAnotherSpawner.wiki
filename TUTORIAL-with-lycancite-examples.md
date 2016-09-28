@@ -13,4 +13,83 @@ We are going to create one, but cite the reasoning itself behind our choices so 
  
 3) In the case of a mod like Lycan, you need to turn off its spawning power to let JAS do it. whether you still want to keep seasonal or other special spawning is up to you, I like the specials myself.
 
-Ok, lets 
+##How to kill a LYCAN
+disabling lycan so JAS has all the control is possible...
+
+AnvilPuncher:
+
+Yeah, it a can be a hassle to turn off Lycanite's spawning. Fortunately, his mod is full of many configurations (even the ability to keep monsters from spawning in the light). What I have might be overkill but has enabled me to not see any of Lycanite's mobs that I didn't explicitly spawn through JAS. 
+
+-------------------Spawning configurations for all lycanites mobs. 
+lycanitesmobs-spawning.cfg
+
+Spoiler (click to hide)
+
+"global spawning" {
+# If true, all mobs from this mod will not spawn at all.
+B:"Disable Spawning"=true
+
+"spawners enabled" {
+B:"CROP Spawn Enabled"=false
+B:"DARKNESS Spawn Enabled"=false
+B:"DEATH Spawn Enabled"=false
+B:"FIRE Spawn Enabled"=false
+B:"FROSTFIRE Spawn Enabled"=false
+B:"LAVA Spawn Enabled"=false
+B:"LUNAR Spawn Enabled"=false
+B:"OOZE Spawn Enabled"=false
+B:"PORTAL Spawn Enabled"=false
+B:"ROCK Spawn Enabled"=false
+B:"SKY Spawn Enabled"=false
+B:"SLEEP Spawn Enabled"=false
+B:"STORM Spawn Enabled"=false
+B:"TREE Spawn Enabled"=false
+B:"UNDEATH Spawn Enabled"=false
+B:"UNDERGROUND Spawn Enabled"=false
+B:"WATER Spawn Enabled"=false
+}
+----------------Will need to disable events (unless you want events)
+lycanitesmobs-mobevents.cfg
+Spoiler (click to hide)
+
+# If false, all mob events will be completely disabled.
+B:"Mob Events Enabled Overworld (0)"=false
+
+---------------Will need to disable seasonal drops because they include "presents" that spawn mobs. 
+lycanitesmobs-general.cfg
+
+Spoiler (click to hide)
+
+"seasonal item drop chance" {
+# The chance of seasonal items dropping such as Winter Gifts. Can be 0-1, 0.25 would be 25%. Set to 0 to disable these drops all together.
+D:Seasonal=0.0
+}
+------------------Here is an example of the specific mob type configurations:
+For Infernomobs: 
+infernomobs-spawning.cfg
+Spoiler (click to hide)
+
+"spawn chances" {
+D:"Afrit Spawn Chance"=1.0
+D:"Cephignis Spawn Chance"=1.0
+D:"Cinder Spawn Chance"=1.0
+D:"Khalk Spawn Chance"=1.0
+D:"Lobber Spawn Chance"=1.0
+}
+
+"spawn conditions" {
+B:"Afrit Spawns In Dark"=true
+B:"Afrit Spawns In Light"=false
+B:"Cephignis Spawns In Dark"=false
+B:"Cephignis Spawns In Light"=true
+B:"Cinder Spawns In Dark"=true
+B:"Cinder Spawns In Light"=false
+B:"Khalk Spawns In Dark"=true
+B:"Khalk Spawns In Light"=false
+B:"Lobber Spawns In Dark"=true
+B:"Lobber Spawns In Light"=false
+}
+
+I hope this helps
+
+***
