@@ -6,7 +6,7 @@ When we first install JAS, we have nothing populated for mobs until we first loa
 
 ###### Found inside the main JustAnotherSpawner folder 
 .minecraft>config>JustAnotherSpawner
-* [[Biome Blacklist | JAS Part 1#Biome-Blacklist ]]
+* [[Biome Blacklist | JAS Part 1#biome-blacklist ]]
 * [[Global Properties | JAS Part 1#global-properties ]]
 * [[Imported Spawnlist | JAS Part 1#imported-spawnlists ]]
 * [[Logging | JAS Part 1#logging ]]
