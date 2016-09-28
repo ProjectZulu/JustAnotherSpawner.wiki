@@ -1,5 +1,5 @@
-*[[Spawning Villagers | Random Samples#Villagers ]]
-*[[
+*[[Spawning Villagers | Random Samples#villagers ]]
+*[[Create the Same Mob Twice | Random Samples#creating the same mob twice ]]
 
 
 
@@ -77,3 +77,7 @@ The VillagerGolem were made much more likely to spawn because they have a predet
 Of course now with these guys being able to spawn on their own, placement of vanilla wood doors and beds need to be carefully placed. In the particular games I run, there are many, many doors to choose from and vanilla wood doors are rarely used.
 
 I hope this can help anyone.
+
+##Creating the Same Mob Twice
+
+Yes you can create multiple copies of the same mob, put them in different groups so you can create different spawn tags for them and JAS won't crash!
