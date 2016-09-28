@@ -1,5 +1,13 @@
 Spawntags, Blocks, Foot, solidside, liquid, and more.
 
+* [[Spawn Tag Elements | JAS Part 5#spawn-tag-elements ]]
+* [[Behaviors | JAS Part 5#behaviours ]]
+* [[Blocks are Real | JAS Part 5#blocks-are-real ]]
+* [[BlockFoot | JAS Part 5#blockfoot ]]
+* [[Solidside or soggyside | JAS Part 5#solidside ]]
+* [[Liquid, Normal, Opaque | JAS Part 5#liquid-normal-opaque ]]
+* [[Event Spawns | JAS Part 5#event-spawns ]]
+
 #What are spawn tags?
 
 Spawn tags exist in 3 locations of primary concern:
@@ -69,19 +77,8 @@ A spawn tag looks like this:
 
 "Spawn Tag": "!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})"
 
-      
-    
-
-
 It might seem long, at which point I say "seems?", it is long. We will dissect this line.
 
-* [[Spawn Tag Elements | JAS Part 5#spawn-tag-elements ]]
-* [[Behaviors | JAS Part 5#behaviours ]]
-* [[Blocks are Real | JAS Part 5#blocks-are-real ]]
-* [[BlockFoot | JAS Part 5#blockfoot ]]
-* [[Solidside or soggyside | JAS Part 5#solidside-or-soggyside ]]
-* [[Liquid, Normal, Opaque | JAS Part 5#liquid-normal-opaque ]]
-* [[Event Spawns | JAS Part 5#event-spawns ]]
 
 ###Spawn Tag Elements
 **Spawn Tag.**  Well, we pretty much got this from previous sections, or do we ? 
