@@ -57,6 +57,11 @@ So searchOffsets{0,-1,0} says to check -1y just below the spawnpoint, yes?
 
 So far all of that is making sense to me... But what about searchrange? What is that actually doing?
 
-### 
-***
 Pitchbright:
+
+* {x,y,z} searchrange - … How far on each axis to search (from the spawnpoint)
+* {x,y,z} searchOffsets - The offset location of the spawnpoint
+So searchOffsets{0,-1,0} says to check -1y just below the spawnpoint, yes? ### YES
+-Yes
+solidside(1,{0,0,0},{0,-1,0}) 
+search 0,0,0 in each direction from 0,-1,0 from the spawnpoint… which ends up being "that one exact block (nothing more or less) that is 1 block below the spawnpoint
