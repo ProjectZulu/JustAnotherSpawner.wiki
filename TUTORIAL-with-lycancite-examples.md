@@ -1,3 +1,6 @@
+*[[Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
+
+
 We are going to run through a setup scenario and do a "sort of" tutorial.  JAS is a spawning system, but it relies on being able to have control and some mods have their own system does not need JAS to intervene (like Twilight), and still others have so much to them that you need to turn off a lot and risk other issues.
 
 Mods create a certain amount of randomness as they react with the other mods installed. JAS can be super reactive to other mods because it is attempting to take over all spawning which might not work well with a mod. In the case of Lycancites mobs, there are individual folders for the sets of mobs (like arctic, plains, etc), and there or other "SPECIAL EVENTS" that can create "SPECIAL" obstacles. 
