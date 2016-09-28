@@ -57,4 +57,6 @@ So searchOffsets{0,-1,0} says to check -1y just below the spawnpoint, yes?
 
 So far all of that is making sense to me... But what about searchrange? What is that actually doing?
 
-###Pitchbright:
+### 
+***
+Pitchbright:
