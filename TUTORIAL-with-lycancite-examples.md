@@ -16,8 +16,7 @@ We are going to create one, but cite the reasoning itself behind our choices so 
  
 3) In the case of a mod like Lycan, you need to turn off its spawning power to let JAS do it. whether you still want to keep seasonal or other special spawning is up to you, I like the specials myself.
 
-# How to kill a LYCAN
-
+## How to kill a Lycan
 disabling lycan so JAS has all the control is possible...
 
 AnvilPuncher:
