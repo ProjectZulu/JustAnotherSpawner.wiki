@@ -10,8 +10,7 @@ Hi,
 
 I was working on some things with spawning and I thought I would share what I have done. I was interested in making Villagers and VillagerGolems spawn in empty "villages." Some mods such as those that create structures may not be able to spawn a villager without some mob spawner, which is messy. I had to make some definitions such as what would count as a village and where and under what conditions should the denizens spawn in. The VILLAGE spawner was created in CreatureType.cfg:
 
-Spoiler (click to hide)
-
+```
 "VILLAGE": {
 "Spawn Rate": 50,
 "Spawn Cap": 64,
@@ -23,13 +22,13 @@ Spoiler (click to hide)
 "Default Biome Cap": -1,
 "Biome Caps": {}
 },
+```
 
 Most notably, it allows for spawning of this type within the Y levels specified and within 16 meters of a regular wood door.
 
 Next, spawn conditions for the actual Villager is in the Entity Handler folder's file Vanilla.cfg:
 
-Spoiler (click to hide)
-
+```
 "Villager": {
 "Type-Enabled": "VILLAGE-true",
 "Spawn Operand": "OR",
@@ -39,13 +38,13 @@ Spoiler (click to hide)
 "Villager"
 ]
 },
+```
 
 These tags make Villagers only spawn close to a bed and inside with a light level 10 or higher. They also constrain Villager generation to a maximum of 2 in a close area and 10 in a larger area. This is because (as far as I can tell) JAS doesn't have a way to actually count the number or doors in an area so this is made to make sure that smaller towns in an area don't create too many villagers. Of course, vanilla villages don't have beds generate within them, so one can make adjustments to these constraints as necessary for their tastes.
 
 Also, I want VillagerGolems to generate. I cooked up these tags to constrain them but also to make villages more defensible. Inside the EntityHandler folder's Vanilla.cfg this was placed:
 
-Spoiler (click to hide)
-
+```
 "VillagerGolem": {
 "Type-Enabled": "VILLAGE-true",
 "Spawn Operand": "OR",
@@ -55,13 +54,13 @@ Spoiler (click to hide)
 "VillagerGolem"
 ]
 },
+```
 
 This one is a bit hairier and requires there to be a furnace nearby, again adjust to one's taste. The rest of the spawn tag relates to being able to generate if there are at least 5 villagers per golem. Both counts have a maximum of 64, which is the same as the spawn cap in CreatureType. The golem also becomes despawnable if he is immersed in water.
 
 And last, the SpawnListEntries folder's file Vanilla.cfg must be populated with direction for these spawns by biome. Since they are considered under the VILLAGE spawner, they will need their own listing. The entry below will need to be placed in each biome (group) villagers are expected to spawn.
 
-Spoiler (click to hide)
-
+```
 "VILLAGE": {
 "Villager": {
 "Weight-PassivePackMax-ChunkPackMin-ChunkPackMax": "10-1-0-0"
@@ -70,6 +69,7 @@ Spoiler (click to hide)
 "Weight-PassivePackMax-ChunkPackMin-ChunkPackMax": "100-1-0-0"
 }
 },
+```
 
 The VillagerGolem were made much more likely to spawn because they have a predetermined caps.
 
