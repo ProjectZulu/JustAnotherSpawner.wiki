@@ -47,8 +47,8 @@ LanariusH:
 
 Let me see if I got this:
 
-* **boolean** - result type being looked for)
-* **solidside** - look for a solid side of a block)
+* **boolean** - result type being looked for
+* **solidside** - look for a solid side of a block
 * **Integer side,** - Which side of the block are we checking to see if it's solid?
 * **{x,y,z} searchrange** - ... What does this do? I definitely DON'T understand this one.
 * **{x,y,z} searchOffsets** - Where to check for conditions relative to spawnpoint.
