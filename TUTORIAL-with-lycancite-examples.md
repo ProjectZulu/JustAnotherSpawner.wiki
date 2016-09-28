@@ -1,4 +1,4 @@
-*[[Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
+* [[Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
 
 
 We are going to run through a setup scenario and do a "sort of" tutorial.  JAS is a spawning system, but it relies on being able to have control and some mods have their own system does not need JAS to intervene (like Twilight), and still others have so much to them that you need to turn off a lot and risk other issues.
@@ -17,6 +17,7 @@ We are going to create one, but cite the reasoning itself behind our choices so 
 3) In the case of a mod like Lycan, you need to turn off its spawning power to let JAS do it. whether you still want to keep seasonal or other special spawning is up to you, I like the specials myself.
 
 ##How to kill a LYCAN
+
 disabling lycan so JAS has all the control is possible...
 
 AnvilPuncher:
