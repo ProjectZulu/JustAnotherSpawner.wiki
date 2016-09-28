@@ -59,7 +59,7 @@ Now, the next part of the logic goes into the EntityHandlers folder inside the a
 
 
 
-
+```
 "Chicken": {
 "Type-Enabled": "CREATURE-true",
 "Despawn Tags": "!biome('A|a_DEEPWATER',{0,0,0},{0,0,0})||!block({'minecraft:water'},{0,0,0},{0,0,0})||solidside(1,{0,2,0},{0,-2,0})",
@@ -68,6 +68,7 @@ Now, the next part of the logic goes into the EntityHandlers folder inside the a
 "Chicken"
 ]
 },
+```
 
 The "InstantDespawn Tags" is very aggressive to despawn and simply removing that line and just having the "Despawn Tags" line allows for the Chickens to despawn after being in the deeper waters of the ocean for too long.
 
