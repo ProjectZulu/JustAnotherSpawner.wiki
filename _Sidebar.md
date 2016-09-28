@@ -12,6 +12,7 @@
 * [[ Walkthrough Part 3 | Walkthrough Part 3]]
 * [[ Walkthrough Part 4 | Walkthrough Part 4]]
 * [[ Walkthrough Part 5 | Walkthrough Part 5]]
+* [[ Random Samples | Random Samples]]
 * [[Tutorial w/lycancites | Tutorial with Lycancite examples]]
 * [[Tutorial w/MOC and NBT | Tutorial with MOC examples and NBT]]  
 * [Example Configuration Files](https://github.com/Crudedragos/JustAnotherSpawner/wiki/Example-Configuration-Files)
