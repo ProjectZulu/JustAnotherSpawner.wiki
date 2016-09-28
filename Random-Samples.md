@@ -1,5 +1,5 @@
-*[[Spawning Villagers | Random Samples#villagers ]]
-*[[Create the Same Mob Twice | Random Samples#creating the same mob twice ]]
+* [[Spawning Villagers | Random Samples#villagers ]]
+* [[Create the Same Mob Twice | Random Samples#creating the same mob twice ]]
 
 
 
