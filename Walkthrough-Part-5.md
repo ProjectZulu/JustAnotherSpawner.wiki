@@ -53,6 +53,8 @@ Let me see if I got this:
 * **{x,y,z} searchrange** - ... What does this do? I definitely DON'T understand this one.
 * **{x,y,z} searchOffsets** - Where to check for conditions relative to spawnpoint.
 
-So searchOffsets{0,-1,0} says to check -1y from spawn, or just below the spawnpoint, yes?
+So searchOffsets{0,-1,0} says to check -1y just below the spawnpoint, yes?
 
 So far all of that is making sense to me... But what about searchrange? What is that actually doing?
+
+####Pitchbright:
