@@ -1,4 +1,4 @@
-* [[Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
+* [[How to Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
 
 
 We are going to run through a setup scenario and do a "sort of" tutorial.  JAS is a spawning system, but it relies on being able to have control and some mods have their own system does not need JAS to intervene (like Twilight), and still others have so much to them that you need to turn off a lot and risk other issues.
@@ -58,7 +58,7 @@ B:"WATER Spawn Enabled"=false
 lycanitesmobs-mobevents.cfg
 
 
-# If false, all mob events will be completely disabled.
+'# If false, all mob events will be completely disabled.
 B:"Mob Events Enabled Overworld (0)"=false
 
 ---------------Will need to disable seasonal drops because they include "presents" that spawn mobs. 
