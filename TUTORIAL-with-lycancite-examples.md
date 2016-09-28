@@ -1,4 +1,4 @@
-* [[How to Kill a Lycan | Tutorial with lycancite examples#How to kill a lycan ]]
+* [[How to Kill a Lycan | Tutorial with lycancite examples#How-to-kill-a-lycan]]
 
 
 We are going to run through a setup scenario and do a "sort of" tutorial.  JAS is a spawning system, but it relies on being able to have control and some mods have their own system does not need JAS to intervene (like Twilight), and still others have so much to them that you need to turn off a lot and risk other issues.
@@ -16,7 +16,7 @@ We are going to create one, but cite the reasoning itself behind our choices so 
  
 3) In the case of a mod like Lycan, you need to turn off its spawning power to let JAS do it. whether you still want to keep seasonal or other special spawning is up to you, I like the specials myself.
 
-## How to kill a LYCAN
+# How to kill a LYCAN
 
 disabling lycan so JAS has all the control is possible...
 
@@ -69,33 +69,6 @@ lycanitesmobs-general.cfg
 "seasonal item drop chance" {
 # The chance of seasonal items dropping such as Winter Gifts. Can be 0-1, 0.25 would be 25%. Set to 0 to disable these drops all together.
 D:Seasonal=0.0
-}
-```
-
-------------------Here is an example of the specific mob type configurations:
-For Infernomobs: 
-infernomobs-spawning.cfg
-
-```
-"spawn chances" {
-D:"Afrit Spawn Chance"=1.0
-D:"Cephignis Spawn Chance"=1.0
-D:"Cinder Spawn Chance"=1.0
-D:"Khalk Spawn Chance"=1.0
-D:"Lobber Spawn Chance"=1.0
-}
-
-"spawn conditions" {
-B:"Afrit Spawns In Dark"=true
-B:"Afrit Spawns In Light"=false
-B:"Cephignis Spawns In Dark"=false
-B:"Cephignis Spawns In Light"=true
-B:"Cinder Spawns In Dark"=true
-B:"Cinder Spawns In Light"=false
-B:"Khalk Spawns In Dark"=true
-B:"Khalk Spawns In Light"=false
-B:"Lobber Spawns In Dark"=true
-B:"Lobber Spawns In Light"=false
 }
 ```
 
