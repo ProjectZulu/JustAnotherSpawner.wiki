@@ -35,7 +35,7 @@ I hope I can help you with what you want to get done For the use of the "Instant
 
 For the conditions you want, I am going to assume that you want to have CREATURES such as Cows and Chickens and others despawn instantly when they are have managed to stray out to sea. For this, I'm going to restrict this despawning behavior to a collection of biomes using an attribute group (a very powerful way to select biomes within or outside a biome group.) The attribute groups are found in the BiomeGroups.cfg. Since I use Biomes O' Plenty (BOP), I have the following biomes to be related to the sea. I define the attribute group name as a_DEEPWATER so I can remember why I made it in the first place. Here is the attribute code below:
 
-`
+```
 "Attribute Groups": {
 "": {
 "a_DEEPWATER": {
@@ -54,7 +54,7 @@ For the conditions you want, I am going to assume that you want to have CREATURE
 }
 }
 },
-`
+```
 Now, the next part of the logic goes into the EntityHandlers folder inside the appropriate file in this case Vanilla.cfg because I will modify this for Chickens. I want the Chickens to despawn when they are inside one of the specified biome groups in the attribute group a_DEEPWATER. I also need them to be actually in the water (I could say any liquid but the sea is full of minecraft:water). Last, I want the water to be deep (4 meters) but also to be without any blocks between the Chicken and the 4th meter of water. I told it to use solidside because there may be kelp or other plants in the water. So the Entity Handler for Chicken should look like this inside Vanilla.cfg:
 
 
