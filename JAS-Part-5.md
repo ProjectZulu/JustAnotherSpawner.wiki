@@ -247,9 +247,9 @@ on that side of the voxel. Otherwise not solid.
 	
 	Otherwise it is a call to isNormalCube which by default means(material IS Opaque*) && (renderAsNormal**) && (does NOT provide power***)
 
-	* Obviously can be set by material. Generally though, False if translucent, is True if NOT Translucent & material blocks movement (So if you cannot see through it and it blocks movements, note TNT is considered translucent and thus not Normal)
-	**renderAsNormal=If this block doesn't render as an ordinary block it will return False (examples: signs, buttons, stairs, etc)
-	***Can this block provide power. Only wire currently seems to have this change based on its state.
+* 	* Obviously can be set by material. Generally though, False if translucent, is True if NOT Translucent & material blocks movement (So if you cannot see through it and it blocks movements, note TNT is considered translucent and thus not Normal)
+* 	**renderAsNormal=If this block doesn't render as an ordinary block it will return False (examples: signs, buttons, stairs, etc)
+* 	***Can this block provide power. Only wire currently seems to have this change based on its state.
 
 
 
