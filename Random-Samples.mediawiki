@@ -1,25 +1,76 @@
-==Definition==
-''boolean block(String[N] blockKeys, Integer[3] searchRange, Integer[3] searchOffsets)''<br />
-''boolean block(String[N] blockKeys, Integer[N] metas, Integer[3] searchRange, Integer[3] searchOffsets)''
 
-* '''String[N]''' means JAS expects to receive N names (no limit, you decide) specified in an array: surround your list of block names with {}, enclose each separate name within single quotes and separate with commas. The last item should not have a comma after it. See examples below.
 
-* '''Integer[3]''' means JAS expects to receive exactly 3 numbers (your search ranges, on the X, Y and Z axes) in an array. Do not enclose numbers in quotes.
 
-* '''blockKeys''' refers to the name of any Minecraft blocks. For vanilla block names, check the Minecraft wiki [http://minecraft.gamepedia.com/Blocks Blocks page].
-** Modded blocks are also accepted in the usual format ''modname:blockname''.
 
-* '''metas[N]''': optional. If you need to refer to a specific block value via its metadata, specify it in an array; put down 1 value required per block name, in the same order.
+AnvilPuncher:
 
-* '''searchRange''' is how far away you want to check ''both in forward and reverse direction''. For example, specifying {1,2,3} here means JAS will check 1 blocks in front and behind = total 2 on the X axis, 2 blocks up and down = 4 blocks on the Y axis, 3 blocks left and right, total 6 on the Z axis.
-** searchRange can be 0 for all 3 axes, which tells JAS to only check the single block in which a mob is located.
-* '''searchOffsets''' moves the search sphere defined above by a number of blocks in the direction specified. This can be useful to avoid checking belowground or aboveground, for a surface-dwelling mob.
-** searchOffsets can be 0 for all 3 axes, which tells JAS to center the check on the mob itself.
+Hi,
 
-==Examples==
-* block({'glass'},{8,8,8},{0,0,0})
-** Search for glass within in a sphere 8 blocks wide (in each direction) centered on the mob.
-* block({'fence','nether_brick_fence'},{8,1,8},{0,0,0})
-** Search for those 2 types of fence up to 8 blocks away front/behind, left/right (X and Z axes), and 1 block up/down (Y axis), again starting centered on the mob.
-* block({'leaves','leaves2'},{0,3,0},{0,3,0})
-** Search for leaves up to 6 blocks ''above'' the mob: the search will occur for 3 blocks up/down as specified in searchRange (6 blocks total), but the zone being checked starts 3 blocks above the mob.
+I was working on some things with spawning and I thought I would share what I have done. I was interested in making Villagers and VillagerGolems spawn in empty "villages." Some mods such as those that create structures may not be able to spawn a villager without some mob spawner, which is messy. I had to make some definitions such as what would count as a village and where and under what conditions should the denizens spawn in. The VILLAGE spawner was created in CreatureType.cfg:
+
+Spoiler (click to hide)
+
+"VILLAGE": {
+"Spawn Rate": 50,
+"Spawn Cap": 64,
+"Chunk Spawn Chance": 0.0,
+"Spawn Medium": "air",
+"Iterations Per Chunk": 20,
+"Iterations Per Pack": 4,
+"Spawn Tag": "posY>180||posY<30||!block({'minecraft:wooden_door'},{16,5,16},{0,0,0})||!solidside(1,{0,0,0},{0,-1,0})||liquid({0,0,0},{0,0,0})||normal({0,0,0},{0,0,0})||normal({0,0,0},{0,1,0})||!opaque({0,0,0},{0,-1,0})||block({'minecraft:air'},{0,0,0},{0,-1,0})",
+"Default Biome Cap": -1,
+"Biome Caps": {}
+},
+
+Most notably, it allows for spawning of this type within the Y levels specified and within 16 meters of a regular wood door.
+
+Next, spawn conditions for the actual Villager is in the Entity Handler folder's file Vanilla.cfg:
+
+Spoiler (click to hide)
+
+"Villager": {
+"Type-Enabled": "VILLAGE-true",
+"Spawn Operand": "OR",
+"Spawn Tag": "!block({'minecraft:bed'},{10,0,10},{0,0,0})||obj.sky()||obj.light<9||!(util.inRange(obj.countJASEntitiesInRange({'Villager'}, 0, 8), 0, 1))||!(util.inRange(obj.countJASEntitiesInRange({'Villager'}, 0, 32), 0, 9))",
+"Despawn Tags": "true",
+"Contents": [
+"Villager"
+]
+},
+
+These tags make Villagers only spawn close to a bed and inside with a light level 10 or higher. They also constrain Villager generation to a maximum of 2 in a close area and 10 in a larger area. This is because (as far as I can tell) JAS doesn't have a way to actually count the number or doors in an area so this is made to make sure that smaller towns in an area don't create too many villagers. Of course, vanilla villages don't have beds generate within them, so one can make adjustments to these constraints as necessary for their tastes.
+
+Also, I want VillagerGolems to generate. I cooked up these tags to constrain them but also to make villages more defensible. Inside the EntityHandler folder's Vanilla.cfg this was placed:
+
+Spoiler (click to hide)
+
+"VillagerGolem": {
+"Type-Enabled": "VILLAGE-true",
+"Spawn Operand": "OR",
+"Spawn Tag": "!obj.sky||!block({'minecraft:furnace'},{8,3,8},{0,0,0})||!(util.inRange(obj.countJASEntitiesInRange({'Villager'}, 0, 64), (((obj.countJASEntitiesInRange({'VillagerGolem'}, 0, 64))*5)+5), 64))",
+"Despawn Tags": "!liquid({0,0,0},{0,1,0})",
+"Contents": [
+"VillagerGolem"
+]
+},
+
+This one is a bit hairier and requires there to be a furnace nearby, again adjust to one's taste. The rest of the spawn tag relates to being able to generate if there are at least 5 villagers per golem. Both counts have a maximum of 64, which is the same as the spawn cap in CreatureType. The golem also becomes despawnable if he is immersed in water.
+
+And last, the SpawnListEntries folder's file Vanilla.cfg must be populated with direction for these spawns by biome. Since they are considered under the VILLAGE spawner, they will need their own listing. The entry below will need to be placed in each biome (group) villagers are expected to spawn.
+
+Spoiler (click to hide)
+
+"VILLAGE": {
+"Villager": {
+"Weight-PassivePackMax-ChunkPackMin-ChunkPackMax": "10-1-0-0"
+},
+"VillagerGolem": {
+"Weight-PassivePackMax-ChunkPackMin-ChunkPackMax": "100-1-0-0"
+}
+},
+
+The VillagerGolem were made much more likely to spawn because they have a predetermined caps.
+
+Of course now with these guys being able to spawn on their own, placement of vanilla wood doors and beds need to be carefully placed. In the particular games I run, there are many, many doors to choose from and vanilla wood doors are rarely used.
+
+I hope this can help anyone.
