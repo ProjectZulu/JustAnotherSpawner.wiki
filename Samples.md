@@ -26,6 +26,7 @@ Here's another example that changes the behavior and color of a Mo'Creatures bir
 This is an example "Spawn Tag" for Cow in order to have it spawn on Biomes O' Plenty blocks, podzol and others.
 Spoiler (click to hide)
 
+```
 "Cow": {
 "Type-Enabled": "CREATURE-true",
 "Spawn Operand": "OR",
@@ -38,6 +39,7 @@ Spoiler (click to hide)
 "Cow"
 ]
 },
+```
 
 .
 .
@@ -46,7 +48,7 @@ Spoiler (click to hide)
 
 Personal experience, people who want to farm mobs (i.e. with fences) will want to check obj.torchlight as well or they might end up with an insta-despawning farm... :P
 
-Spoiler (click to hide)
+```
 
 "Cow": {
 "Type-Enabled": "CREATURE-true",
@@ -56,6 +58,7 @@ Spoiler (click to hide)
 "Cow"
 ]
 },
+```
 
 .
 .
