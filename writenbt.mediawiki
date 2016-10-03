@@ -16,7 +16,7 @@
 * writenbt({'TypeInt/3/6'})
 ** This is a Mo'Creatures-specific example. 
 ** Within that mod, the authors have a custom property named 'TypeInt'; they chose that name so it's easy to remember that it's a ''regular integer value'', which Minecraft refers to with number 3.
-** We are assigning a value of 6 to the property. Whatever that means depends entirely on how the mob authors intended it; see [https://github.com/ProjectZulu/JustAnotherSpawner/wiki/Example-Configuration-Files#actual-examples-of-livinghandlers the example regarding the Mo'Creatures bird].
+** We are assigning a value of 6 to the property. Whatever that means depends entirely on how the mob authors intended it; see [https://github.com/ProjectZulu/JustAnotherSpawner/wiki/samples#samples the example regarding the Mo'Creatures bird].
 
 * writenbt({'TypeInt/3/6','Edad/3/20'})
 ** This is a Mo'Creatures-specific example. 
